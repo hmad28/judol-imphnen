@@ -1,0 +1,257 @@
+{
+ "BET2SLOT": {
+  "ok": true,
+  "seed": "bet2slot.xyz",
+  "claims": 10,
+  "points": 19,
+  "members": 6,
+  "pdf": "work/out/BET2SLOT/dossier.pdf",
+  "size": 2170174,
+  "secs": 40
+ },
+ "NUSABET": {
+  "ok": true,
+  "seed": "nusabet.one",
+  "claims": 11,
+  "points": 22,
+  "members": 10,
+  "pdf": "work/out/NUSABET/dossier.pdf",
+  "size": 1322439,
+  "secs": 59
+ },
+ "HOKBET": {
+  "ok": true,
+  "seed": "hokbet.win",
+  "claims": 11,
+  "points": 25,
+  "members": 4,
+  "pdf": "work/out/HOKBET/dossier.pdf",
+  "size": 841343,
+  "secs": 37
+ },
+ "ORIBET": {
+  "ok": false,
+  "err": "^^^^^^^^^^^^^^^\n  File \"D:\\Projects\\judol-imphnen\\work\\render.py\", line 220, in render\n    str(r_.get(\"expires\") or \"—\")[:10], \", \".join((r_.get(\"status\") or [])[:2]) or \"—\"))\n                                                  ~~~~~~~~~~~~~~~~~~~~~~~~^^^^\nTypeError: 'int' object is not subscriptable\n",
+  "secs": 56
+ },
+ "SUPRASLOT": {
+  "ok": false,
+  "err": "^^^^^^^^^^^^^^^\n  File \"D:\\Projects\\judol-imphnen\\work\\render.py\", line 220, in render\n    str(r_.get(\"expires\") or \"—\")[:10], \", \".join((r_.get(\"status\") or [])[:2]) or \"—\"))\n                                                  ~~~~~~~~~~~~~~~~~~~~~~~~^^^^\nTypeError: 'int' object is not subscriptable\n",
+  "secs": 52
+ },
+ "TOYOSLOT": {
+  "ok": true,
+  "seed": "toyoslot.net",
+  "claims": 13,
+  "points": 28,
+  "members": 14,
+  "pdf": "work/out/TOYOSLOT/dossier.pdf",
+  "size": 4341102,
+  "secs": 60
+ },
+ "EZEBET": {
+  "ok": false,
+  "err": "^^^^^^^^^^^^^^^\n  File \"D:\\Projects\\judol-imphnen\\work\\render.py\", line 220, in render\n    str(r_.get(\"expires\") or \"—\")[:10], \", \".join((r_.get(\"status\") or [])[:2]) or \"—\"))\n                                                  ~~~~~~~~~~~~~~~~~~~~~~~~^^^^\nTypeError: 'int' object is not subscriptable\n",
+  "secs": 44
+ },
+ "PURISLOT": {
+  "ok": false,
+  "err": "^^^^^^^^^^^^^^^\n  File \"D:\\Projects\\judol-imphnen\\work\\render.py\", line 220, in render\n    str(r_.get(\"expires\") or \"—\")[:10], \", \".join((r_.get(\"status\") or [])[:2]) or \"—\"))\n                                                  ~~~~~~~~~~~~~~~~~~~~~~~~^^^^\nTypeError: 'int' object is not subscriptable\n",
+  "secs": 49
+ },
+ "ASTONBET": {
+  "ok": false,
+  "err": "^^^^^^^^^^^^^^^\n  File \"D:\\Projects\\judol-imphnen\\work\\render.py\", line 220, in render\n    str(r_.get(\"expires\") or \"—\")[:10], \", \".join((r_.get(\"status\") or [])[:2]) or \"—\"))\n                                                  ~~~~~~~~~~~~~~~~~~~~~~~~^^^^\nTypeError: 'int' object is not subscriptable\n",
+  "secs": 38
+ },
+ "AGENT855": {
+  "ok": true,
+  "seed": "agent855.org",
+  "claims": 7,
+  "points": 10,
+  "members": 1,
+  "pdf": "work/out/AGENT855/dossier.pdf",
+  "size": 1548633,
+  "secs": 34
+ },
+ "AONCASH": {
+  "ok": true,
+  "seed": "aoncash.win",
+  "claims": 9,
+  "points": 17,
+  "members": 5,
+  "pdf": "work/out/AONCASH/dossier.pdf",
+  "size": 176521,
+  "secs": 37
+ },
+ "GOODBOLA": {
+  "ok": true,
+  "seed": "goodbola.biz",
+  "claims": 9,
+  "points": 16,
+  "members": 2,
+  "pdf": "work/out/GOODBOLA/dossier.pdf",
+  "size": 4904121,
+  "secs": 42
+ },
+ "LIGA855": {
+  "ok": true,
+  "seed": "liga855.net",
+  "claims": 9,
+  "points": 16,
+  "members": 3,
+  "pdf": "work/out/LIGA855/dossier.pdf",
+  "size": 1374229,
+  "secs": 165
+ },
+ "SLOTKING69": {
+  "ok": true,
+  "seed": "slotking69.com",
+  "claims": 9,
+  "points": 17,
+  "members": 5,
+  "pdf": "work/out/SLOTKING69/dossier.pdf",
+  "size": 1305666,
+  "secs": 37
+ },
+ "BANDAR55": {
+  "ok": true,
+  "seed": "bandar55.org",
+  "claims": 12,
+  "points": 27,
+  "members": 6,
+  "pdf": "work/out/BANDAR55/dossier.pdf",
+  "size": 814511,
+  "secs": 36
+ },
+ "INTERWIN": {
+  "ok": true,
+  "seed": "interwin.org",
+  "claims": 12,
+  "points": 24,
+  "members": 15,
+  "pdf": "work/out/INTERWIN/dossier.pdf",
+  "size": 1746347,
+  "secs": 43
+ },
+ "IDOLA188": {
+  "ok": true,
+  "seed": "idola188.id",
+  "claims": 10,
+  "points": 22,
+  "members": 2,
+  "pdf": "work/out/IDOLA188/dossier.pdf",
+  "size": 1094608,
+  "secs": 35
+ },
+ "IBET44": {
+  "ok": true,
+  "seed": "ibet44.online",
+  "claims": 11,
+  "points": 25,
+  "members": 8,
+  "pdf": "work/out/IBET44/dossier.pdf",
+  "size": 658234,
+  "secs": 51
+ },
+ "MABOSBET": {
+  "ok": false,
+  "err": "^^^^^^^^^^^^^^^\n  File \"D:\\Projects\\judol-imphnen\\work\\render.py\", line 220, in render\n    str(r_.get(\"expires\") or \"—\")[:10], \", \".join((r_.get(\"status\") or [])[:2]) or \"—\"))\n                                                  ~~~~~~~~~~~~~~~~~~~~~~~~^^^^\nTypeError: 'int' object is not subscriptable\n",
+  "secs": 49
+ },
+ "MAHA168": {
+  "ok": true,
+  "seed": "maha168.net",
+  "claims": 12,
+  "points": 24,
+  "members": 19,
+  "pdf": "work/out/MAHA168/dossier.pdf",
+  "size": 2261652,
+  "secs": 45
+ },
+ "BETBERRY": {
+  "ok": true,
+  "seed": "betberry.net",
+  "claims": 11,
+  "points": 21,
+  "members": 8,
+  "pdf": "work/out/BETBERRY/dossier.pdf",
+  "size": 1520101,
+  "secs": 45
+ },
+ "DEPO168": {
+  "ok": true,
+  "seed": "depo168.net",
+  "claims": 11,
+  "points": 22,
+  "members": 11,
+  "pdf": "work/out/DEPO168/dossier.pdf",
+  "size": 1296451,
+  "secs": 38
+ },
+ "DEPOXITO": {
+  "ok": false,
+  "err": "^^^^^^^^^^^^^^^\n  File \"D:\\Projects\\judol-imphnen\\work\\render.py\", line 220, in render\n    str(r_.get(\"expires\") or \"—\")[:10], \", \".join((r_.get(\"status\") or [])[:2]) or \"—\"))\n                                                  ~~~~~~~~~~~~~~~~~~~~~~~~^^^^\nTypeError: 'int' object is not subscriptable\n",
+  "secs": 40
+ },
+ "MABOSWAY": {
+  "ok": false,
+  "err": "^^^^^^^^^^^^^^^\n  File \"D:\\Projects\\judol-imphnen\\work\\render.py\", line 220, in render\n    str(r_.get(\"expires\") or \"—\")[:10], \", \".join((r_.get(\"status\") or [])[:2]) or \"—\"))\n                                                  ~~~~~~~~~~~~~~~~~~~~~~~~^^^^\nTypeError: 'int' object is not subscriptable\n",
+  "secs": 44
+ },
+ "USERSLOT": {
+  "ok": false,
+  "err": "^^^^^^^^^^^^^^^\n  File \"D:\\Projects\\judol-imphnen\\work\\render.py\", line 220, in render\n    str(r_.get(\"expires\") or \"—\")[:10], \", \".join((r_.get(\"status\") or [])[:2]) or \"—\"))\n                                                  ~~~~~~~~~~~~~~~~~~~~~~~~^^^^\nTypeError: 'int' object is not subscriptable\n",
+  "secs": 48
+ },
+ "VIRTUSPLAY": {
+  "ok": true,
+  "seed": "virtusplay.com",
+  "claims": 11,
+  "points": 21,
+  "members": 5,
+  "pdf": "work/out/VIRTUSPLAY/dossier.pdf",
+  "size": 68010,
+  "secs": 47
+ },
+ "HOBI188": {
+  "ok": false,
+  "err": "^^^^^^^^^^^^^^^\n  File \"D:\\Projects\\judol-imphnen\\work\\render.py\", line 220, in render\n    str(r_.get(\"expires\") or \"—\")[:10], \", \".join((r_.get(\"status\") or [])[:2]) or \"—\"))\n                                                  ~~~~~~~~~~~~~~~~~~~~~~~~^^^^\nTypeError: 'int' object is not subscriptable\n",
+  "secs": 33
+ },
+ "ICONWIN": {
+  "ok": true,
+  "seed": "iconwin.one",
+  "claims": 10,
+  "points": 21,
+  "members": 5,
+  "pdf": "work/out/ICONWIN/dossier.pdf",
+  "size": 1155581,
+  "secs": 40
+ },
+ "BOLA99": {
+  "ok": true,
+  "seed": "bola99.com",
+  "claims": 9,
+  "points": 17,
+  "members": 8,
+  "pdf": "work/out/BOLA99/dossier.pdf",
+  "size": 1558315,
+  "secs": 55
+ },
+ "ROYALSLOT": {
+  "ok": false,
+  "err": "^^^^^^^^^^^^^^^\n  File \"D:\\Projects\\judol-imphnen\\work\\render.py\", line 220, in render\n    str(r_.get(\"expires\") or \"—\")[:10], \", \".join((r_.get(\"status\") or [])[:2]) or \"—\"))\n                                                  ~~~~~~~~~~~~~~~~~~~~~~~~^^^^\nTypeError: 'int' object is not subscriptable\n",
+  "secs": 56
+ },
+ "TOGEL86": {
+  "ok": true,
+  "seed": "togel86.com",
+  "claims": 12,
+  "points": 25,
+  "members": 6,
+  "pdf": "work/out/TOGEL86/dossier.pdf",
+  "size": 1513143,
+  "secs": 40
+ }
+}

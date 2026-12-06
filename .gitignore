@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Raw crawl / bulky, regenerable evidence
+work/html/
+work/shots/*
+!work/shots/ast_home.png
+!work/shots/ast_linkalt.png
+!work/shots/ast_footer.png
+work/deep/
+work/final/
+work/out/
+work/profile/
+work/pages/
+work/fp/
+work/raw/
+work/aston/*.apk
+work/aston/*.html
+work/aston/*.bin
+work/*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

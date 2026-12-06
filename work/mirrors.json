@@ -1,0 +1,107 @@
+{
+ "AONCASH": {
+  "seed": "aoncash.win",
+  "mirrors": {}
+ },
+ "BANDAR55": {
+  "seed": "bandar55.asia",
+  "mirrors": {}
+ },
+ "BET2SLOT": {
+  "seed": "bet2slot.xyz",
+  "mirrors": {}
+ },
+ "BOLA99": {
+  "seed": "bola99.net",
+  "mirrors": {}
+ },
+ "DEPO168": {
+  "seed": "depo168.app",
+  "mirrors": {}
+ },
+ "EZEBET": {
+  "seed": "ezebet.io",
+  "mirrors": {
+   "rebutan.ezebet-io.online": {
+    "status": 200,
+    "kw": 6
+   }
+  }
+ },
+ "HOBI188": {
+  "seed": "hobi188.co",
+  "mirrors": {}
+ },
+ "HOKBET": {
+  "seed": "hokbet.win",
+  "mirrors": {}
+ },
+ "IBET44": {
+  "seed": "ibet44.app",
+  "mirrors": {}
+ },
+ "ICONWIN": {
+  "seed": "iconwin.one",
+  "mirrors": {}
+ },
+ "INTERWIN": {
+  "seed": "interwin.im",
+  "mirrors": {}
+ },
+ "LIGA855": {
+  "seed": "liga855.pro",
+  "mirrors": {}
+ },
+ "MABOSBET": {
+  "seed": "mabosbet.vip",
+  "mirrors": {}
+ },
+ "MABOSWAY": {
+  "seed": "mabosway.id",
+  "mirrors": {}
+ },
+ "MAHA168": {
+  "seed": "maha168.app",
+  "mirrors": {}
+ },
+ "NUSABET": {
+  "seed": "nusabet.app",
+  "mirrors": {}
+ },
+ "ORIBET": {
+  "seed": "oribet.fun",
+  "mirrors": {}
+ },
+ "PURISLOT": {
+  "seed": "purislot.co",
+  "mirrors": {}
+ },
+ "ROYALSLOT": {
+  "seed": "royalslot.im",
+  "mirrors": {}
+ },
+ "SLOTKING69": {
+  "seed": "slotking69.id",
+  "mirrors": {}
+ },
+ "SUPRASLOT": {
+  "seed": "supraslot.im",
+  "mirrors": {}
+ },
+ "TOGEL86": {
+  "seed": "togel86.win",
+  "mirrors": {}
+ },
+ "TOYOSLOT": {
+  "seed": "toyoslot.win",
+  "mirrors": {}
+ },
+ "USERSLOT": {
+  "seed": "userslot.co",
+  "mirrors": {}
+ },
+ "VIRTUSPLAY": {
+  "seed": "virtusplay.win",
+  "mirrors": {}
+ }
+}

@@ -1,0 +1,365 @@
+{
+ "brand": "MABOSBET",
+ "seed": "mabosbet.org",
+ "members": [
+  {
+   "domain": "mabosbet.bet",
+   "signals": {
+    "ns": {
+     "value": [
+      "julio.ns.cloudflare.com",
+      "magdalena.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "bandar55.club",
+      "bola99.pro",
+      "depoxito.bet",
+      "hobi188.club",
+      "ibet44.bet",
+      "mabosway.bet"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "mabosbet.cc",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "wa.me",
+      "api.qrserver.com"
+     ],
+     "shared_with": [
+      "bandar55.net",
+      "betberry.net",
+      "ezebet.app",
+      "ezebet.com",
+      "ezebet.xyz",
+      "interwin.info"
+     ]
+    },
+    "ns": {
+     "value": [
+      "maxine.ns.cloudflare.com",
+      "tim.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "mabosbet.co",
+      "mabosbet.com"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "mabosbet.club",
+   "signals": {
+    "ns": {
+     "value": [
+      "denver.ns.cloudflare.com",
+      "jill.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "iconwin.club"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "mabosbet.co",
+   "signals": {
+    "ns": {
+     "value": [
+      "maxine.ns.cloudflare.com",
+      "tim.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "mabosbet.cc",
+      "mabosbet.com"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "mabosbet.com",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "linkku.vip"
+     ],
+     "shared_with": [
+      "depo168.com",
+      "mabosway.cc",
+      "mabosway.net",
+      "mabosway.pro"
+     ]
+    },
+    "ns": {
+     "value": [
+      "maxine.ns.cloudflare.com",
+      "tim.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "mabosbet.cc",
+      "mabosbet.co"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "mabosbet.net",
+   "signals": {
+    "favicon": {
+     "value": 624962861,
+     "shared_with": [
+      "mabosbet.org"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "ambengine.com"
+     ],
+     "shared_with": [
+      "mabosway.pro"
+     ]
+    },
+    "ns": {
+     "value": [
+      "destiny.ns.cloudflare.com",
+      "theo.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "depo168.net",
+      "maha168.co",
+      "maha168.live",
+      "maha168.online"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "mabosbet.org",
+   "signals": {
+    "favicon": {
+     "value": 624962861,
+     "shared_with": [
+      "mabosbet.net"
+     ]
+    },
+    "tracker": {
+     "value": [
+      "1048294223511789"
+     ],
+     "shared_with": [
+      "betberry.com",
+      "depo168.com",
+      "mabosway.com",
+      "userslot.org"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "via.placeholder.com"
+     ],
+     "shared_with": [
+      "betberry.com",
+      "depo168.com",
+      "interwin.one",
+      "mabosway.co",
+      "mabosway.com",
+      "userslot.co"
+     ]
+    },
+    "ns": {
+     "value": [
+      "sydney.ns.cloudflare.com",
+      "trey.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "betberry.co",
+      "betberry.com",
+      "betberry.net",
+      "depo168.com",
+      "mabosbet.xyz",
+      "maha168.biz"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "mabosbet.vip",
+   "signals": {
+    "ns": {
+     "value": [
+      "irma.ns.cloudflare.com",
+      "jasper.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "depo168.vip",
+      "hobi188.vip",
+      "ibet44.vip",
+      "liga855.pro",
+      "maha168.vip",
+      "oribet.fun"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "mabosbet.xyz",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "api.whatsapp.com"
+     ],
+     "shared_with": [
+      "ezebet.gg",
+      "supraslot.app",
+      "supraslot.asia",
+      "toyoslot.gg",
+      "toyoslot.me"
+     ]
+    },
+    "ns": {
+     "value": [
+      "sydney.ns.cloudflare.com",
+      "trey.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "betberry.co",
+      "betberry.com",
+      "betberry.net",
+      "depo168.com",
+      "mabosbet.org",
+      "maha168.biz"
+     ]
+    }
+   }
+  }
+ ],
+ "home": {
+  "url": "https://mabosbet.org/",
+  "status": 200,
+  "path": "work/shots/mabosbet.org_home.png",
+  "text": "Skip to content\nSLOT GACOR\nShop\nSLOT777\nMobile\nSLOT GACOR HARI INI\nSLOT GACOR MALAM INI\nSITUS SLOT GACOR\nSLOTGACOR\nSLOT GACOR MAXWIN\nSLOT GACOR TERBARU\nSLOT ONLINE\nSLOT777\nLOGIN\nDAFTAR\nCari\nCari\nTroli\nLogin/Sign-Up\nBuka Info Lebih Lanjut\nUpdate Terbaru: 1 Juni Sampai 30 Juni 2026\n1.777.168 Komentar Member\nRating Pengguna 5/5\n168.777.883 Aktif\nLayanan Support 24 Jam Non-Stop\n+4 lebih banyak\nMABOSBET - Agen Slot Online Server Thailand No 1 Gampang Menang\nINFORMASI SITUS SLOT GACOR MABOSBET\nPenilaian Pengguna\n168.777.883\nMinimal Deposit\nRp 10.000\nMinimal Withdraw\nRp 50.000\nLayanan Support\n24 Jam Non-Stop\nPlatform\nDesktop & Mobile\nPROMO & PENAWARAN SPESIAL MABOSBET\n\nSlot Minimal Deposit 10K\n\nBonus New Member 100%\n\nRTP Live Winrate Tertinggi\n\nSlot Server Thailand Super Gacor\n\nLOGIN\nDAFTAR\nLayer Popup Close\nLIVE RTP MABOSBET\nLIVE 03:26:40\nHARI INI\n6 Des\n92.81%\nNORMAL\nSEN\n7 Des\n90.82%\nNORMAL\nSEL\n8 Des\n97.07%\nHOT\nRAB\n9 Des\n92.21%\nNORMAL\nKAM\n10 Des\n96.89%\nSTABIL\nJUM\n11 Des\n94.10%\nSTABIL\nSAB\n12 Des\n96.54%\nSTABIL\nRTP Live Game Slot Gacor Hari Ini\n? LIVE RTP\nMahjong Ways 2\n88%\nSweet Bonanza\n89%\nStarlight Princess\n87%\nGates of Olympus\n90%\nSpaceman\n86%\nMahjong Ways\n92%\nGates of Olympus 1000\n93%\nJumlah Pemain Aktif Saat Ini\n? UPDATE TIAP MENIT\nJakarta\n82.450\n? PADAT\nSurabaya\n67.320\n? PADAT\nBandung\n45.890\n? RAMAI\nMedan\n39.200\n? RAMAI\nSemarang\n28.750\n? RAMAI\nMakassar\n25.430\n? RAMAI\nDenpasar\n19.870\n? NORMAL\nPalembang\n16.540\n? NORMAL\nYogyakarta\n14.320\n? NORMAL\nMalang\n12.100\n? NORMAL\nMABOSBET - Agen Slot Online Server Thailand No 1 Gampang Menang\nPENILAIAN PENGGUNA\n168.777.883\nMINIMAL DEPOSIT\nRp 10.000\nMINIMAL WITHDRAW\nRp 50.000\nLAYANAN SUPPORT\n24 Jam Non-Stop\nPLATFORM\nDesktop & Mobile\n\nMABOSBET hadir sebagai situs slot gacor pilihan terbaik yang menggunakan Server Thailand No 1 Terpercaya. Platform ini dirancang khusus untuk mengatasi masalah koneksi lambat, game macet, atau error di tengah permainan yang sering terjadi di situs-situs standar. Dengan sistem yang modern, MABOSBET memberikan jaminan tempat taruhan yang adil, aman, dan langsung terhubung ke pusat data server pusat tanpa perantara.\n\nBukti Kualitas dan Keunggulan Server Thailand\n\nMengapa Server Thailand di MABOSBET menjadi buruan utama para pemain saat ini? Berikut adalah bukti kualitas teknis yang dihadirkan demi menjaga kepercayaan Anda:\n\nKoneksi Super Ringan Anti-Lag: Infrastruktur server ini memiliki kapasitas besar yang memastikan setiap putaran berjalan sangat lancar. Ini sangat penting agar putaran gratis tidak terputus saat perkalian besar sedang turun.\n\nSistem Putaran Adil RNG Resmi: Menggunakan sistem acakan angka otomatis Random Number Generator yang sudah lolos uji klinis badan pengawas internasional, sehingga tidak ada setingan atau manipulasi dari pihak dalam.\n\nPerlindungan Data Berlapis: Seluruh data pendaftaran, nomor rekening, dan privasi saldo Anda dikunci dengan sistem enkripsi tingkat tinggi yang tidak bisa ditembus oleh pihak luar.\n\nTransparansi Akun: Cek Pola Gacor Lewat Slot Online Server Thailand\n\nSebagai situs yang mengutamakan kenyamanan dan transparansi kepada pemain, MABOSBET menyediakan pilihan permainan slot online terlengkap yang terhubung langsung ke server pusat. Saat mulai bermain, Anda bisa menguji beberapa hal penting untuk memaksimalkan kemenangan:\n\nMelihat Karakter Game: Memetakan seberapa sering simbol Wild atau Scatter keluar di game favorit Anda.\n\nMemantau RTP Live: Mencocokkan data persentase kemenangan yang sedang aktif langsung dari server pusat Thailand.\n\nMenguji Ketahanan Modal: Mengatur strategi taruhan bet kecil atau bet besar untuk melihat pola mana yang paling menghasilkan jackpot.\n\nJaminan Keamanan Transaksi dan Layanan Finansial\n\nSitus terpercaya wajib memberikan kenyamanan penuh dalam urusan uang. MABOSBET menerapkan standar operasional yang sangat ketat untuk menjaga likuiditas dana Anda:\n\nProses Deposit Instan: Transfer lewat bank lokal terbesar maupun e-wallet diproses otomatis oleh sistem dalam waktu kurang dari 3 menit.\n\nPenarikan Dana Kemenangan 100% Aman: Berapapun kemenangan Jackpot atau Maxwin yang Anda dapatkan, dijamin akan ditransfer utuh ke rekening Anda tanpa potongan biaya sepeser pun.\n\nBantuan Customer Service 24 Jam: Tim penasihat dan bantuan teknis selalu siaga seharian penuh untuk membantu jika Anda mengalami kendala saat login atau transaksi.\n\nInformasi Akses Resmi dan Dokumen Legal\n\nUntuk memastikan Anda terhindar dari situs tiruan atau penipuan, pastikan Anda hanya mengakses alamat resmi kami. MABOSBET sangat mendukung penuh kampanye taruhan yang sehat dan bertanggung jawab.\n\nPeringatan Penting Responsible Gambling: Permainan taruhan online ini hanya diperuntukkan bagi pengguna yang telah berusia 18 tahun ke atas. Harap bermain dengan bijak dan gunakan modal dingin.\n\nKesimpulan\n\nMemilih platform taruhan yang tepat bukan hanya soal mengejar kemenangan, melainkan juga tentang keamanan teknis dan jaminan pembayaran. MABOSBET telah membuktikan kapasitasnya sebagai situs slot online terpercaya lewat integrasi Server Thailand No 1 yang super stabil, sistem taruhan yang adil untuk transparansi algoritma, serta komitmen penuh pada perlindungan data pemain. Dengan segala keunggulan infrastruktur dan sistem operasional yang transparan ini, MABOSBET merupakan pilihan investasi hiburan yang solid, aman, dan paling potensial bagi para pemain judi online saat ini.\n\nFAQ — MABOSBET\nApa itu MABOSBET Server Thailand?\nSitus slot resmi yang menggunakan server berkecepatan tinggi dari Thailand untuk menjamin permainan lancar dan bebas macet.\nMengapa Server Thailand lebih unggul?\nKarena memiliki kapasitas jaringan besar yang membuat putaran mesin ringan, stabil, dan anti-lag setiap saat.\nApakah hasil permainan di sini adil?\nYa. Semua game menggunakan sistem acakan otomatis Random Number Generator resmi yang menjamin hasil murni tanpa setingan.\nApakah data akun dan rekening saya aman?\nSangat aman. Seluruh data pendaftaran dan saldo dikunci dengan sistem enkripsi tingkat tinggi yang tidak bisa ditembus pihak luar.\nBerapa lama proses deposit dan penarikan dana?\nProses deposit via bank atau e-wallet selesai kurang dari 3 menit, dan penarikan dana kemenangan dijamin cair utuh tanpa potongan.\nKe mana harus melapor jika ada kendala?\nHubungi Customer Service lewat layanan bantuan yang siaga 24 jam penuh untuk mendapatkan solusi instan.\nTESTIMONI MEMBER SETIA MABOSBET\nAndi Pratama\n\n\"Sudah coba banyak situs, tapi baru di MABOSBET saya merasa paling nyaman. Proses deposit cepat, withdraw juga lancar banget. Slot gacornya sering kasih bonus dan customer service responsif 24 jam.\"\n\nBandung, 12 Mei 2026\nRian Saputra\n\n\"Awalnya coba-coba modal kecil, ternyata menang terus di game slot dan sportsbook. Yang saya suka dari MABOSBET adalah tampilannya ringan dan gampang dimainkan lewat HP.\"\n\nSurabaya, 10 Mei 2026\nDedi Kurniawan\n\n\"walnya ragu mau pindah lapak, tapi pas nyoba daftar dan deposit di MABOSBET ternyata beneran cepet banget gak nyampe 3 menit saldo udah masuk. Penarikan dana wd gede juga langsung ditransfer utuh tanpa ribet. Pertahankan terus pelayanannya ya!\"\n\nBandung, 10 Mei 2026\nFajar Hidayat\n\n\"Saya paling suka bagian live casino di MABOSBET. Dealernya itu profesional, koneksi stabil, dan transaksi tidak pernah bermasalah. Withdraw malam pun tetap diproses cepat.\"\n\nMedan, 5 Mei 2026\nIlham Maulana\n\n\"Jarang ada website yang support semua jenis game seperti MABOSBET. Dari slot, togel, sampai taruhan bola lengkap semua. Sangat cocok buat pemain yang suka variasi permainan.\"\n\nMakassar, 3 Mei 2026\nKevin Wijaya\n\n\"Sudah hampir dua tahun bermain di MABOSBET dan sejauh ini pengalaman saya sangat positif. Server stabil, bonus rutin, dan peluang jackpot memang terasa nyata.\"\n\nSemarang, 1 Mei 2026\n© 2026 MABOSBET. All rights reserved.\nSLOT >\n \nSLOT GACOR >\n \nSITUS SLOT GACOR\n\nFooter Navigation\n\nProducts\n\nSLOT\nSLOT GACOR GAMPANG MENANG\nSLOT ONLINE\nLINK SLOT GACOR\nSITUS SLOT GACOR\nSLOT GACOR MAXWIN\nSLOT GACOR HARI INI\nMABOSBET\n\nServices\n\nPromo & Bonus Harian\nTurnamen & Event\nProgram VIP & Cashback\nMetode Pembayaran\nFitur Deposit\nFitur Withdraw\nProgram Referral\n\nSupport\n\nPusat Bantuan\nLive Chat 24/7\nWhatsApp Support\nFAQ\nKebijakan Privasi\nSyarat & Ketentuan\nResponsible Gaming\n\nAccount\n\nMABOSBET Login\nDaftar MABOSBET\nLupa Password\nRiwayat Transaksi\nFitur Verifikasi\nProgram VIP MABOSBET\n\nInformation\n\nFitur Akses\nFitur Pemula\nAturan & Kebijakan\nKontak Resmi\n\nAbout MABOSBET\n\nTentang MABOSBET\nKenapa Pilih MABOSBET\nPartner & Affiliate\nBrand & Identitas\n\n© 2026 MABOSBET. All rights reserved.\n\nIndonesia / Bahasa Indonesia\nPrivasi\n \nLegal\n \nPeta Situs\nIngin Tetap Terhubung?\t\n \n \n \n<\nLOGIN\nDAFTAR\nMABOSBET - Agen Slot Online Server Thailand No 1 Gampang Menang\n© COPYRIGHT 2026 | MABOSBET\nHackathon 303 | https://www.mabosbet.org/ | 6/12/2026, 03.26.39 WIB | 2026-12-05T20:26:39.812Z\nHackathon 303 | https://www.mabosbet.org/ | 6/12/2026, 03.26.39 WIB | 2026-12-05T20:26:39.827Z"
+ },
+ "pay": null,
+ "alt": null,
+ "pay_url": null,
+ "alt_url": null,
+ "alt_doms": [],
+ "headers": "GET https://mabosbet.org/ HTTP/1.1\nHost: mabosbet.org\n\nHTTP/1.1 200 OK\nDate: Sat, 05 Dec 2026 20:26:23 GMT\nContent-Type: text/html\nServer: cloudflare\nVary: Accept-Encoding\nNel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}\ncf-cache-status: DYNAMIC\nCF-RAY: a655c9176c1fa3ec-SIN\nalt-svc: h3=\":443\"; ma=86400",
+ "inf": {
+  "domain": "mabosbet.org",
+  "a": [
+   "104.21.92.113",
+   "172.67.192.24"
+  ],
+  "ns": [
+   "sydney.ns.cloudflare.com",
+   "trey.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "190d4b1c36d94c5e3e797a6f55fafb0f91d796687b86e17419ba6cff7c9e5e63",
+   "san": [
+    "*.mabosbet.org",
+    "mabosbet.org"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-20",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "en": {
+  "domain": "mabosbet.org",
+  "status": 200,
+  "server": "cloudflare",
+  "powered": "",
+  "cf_ray": "a655516b98caa3ec-SIN",
+  "title": "MABOSBET - Agen Slot Online Server Thailand No 1 Gampang Menang",
+  "desc": "MABOSBET adalah situs slot gacor no.1 pilihan terbaik pemain judi online untuk mencari tempat taruhan di server thailand. Daftar sekarang di jamin gampang jackpot.",
+  "asset_hosts": [
+   "images.samsung.com",
+   "via.placeholder.com",
+   "www.samsung.com",
+   "mabosbet-org.pages.dev",
+   "shop.samsung.com",
+   "cdn.decibelinsight.net"
+  ],
+  "ga": [],
+  "gtm": [],
+  "adsense": [],
+  "pixel": [
+   "1048294223511789"
+  ],
+  "tiktok": [],
+  "judol": [
+   "slot",
+   "gacor",
+   "rtp",
+   "deposit",
+   "withdraw",
+   "wd",
+   "bonus",
+   "togel",
+   "maxwin",
+   "jackpot",
+   "casino",
+   "sportsbook",
+   "scatter"
+  ],
+  "legal": [
+   "syarat",
+   "ketentuan",
+   "terms",
+   "privacy",
+   "kebijakan privasi",
+   "copyright",
+   "resmi"
+  ],
+  "mirrors": [
+   "ads-twitter.com",
+   "afterlogin.id",
+   "afterlogout.id",
+   "akamaihd.net",
+   "apple.com",
+   "beusable.net",
+   "btn.id",
+   "cloudflare.com",
+   "creativecdn.com",
+   "criteo.com",
+   "decibelinsight.net",
+   "emailactivationurl.id",
+   "facebook.com",
+   "facebook.net",
+   "go-mpulse.net",
+   "gomakethings.com",
+   "google.com",
+   "googleapis.com",
+   "group.id",
+   "instagram.com",
+   "invol.co",
+   "it.com",
+   "linkku.vip",
+   "omguk.com",
+   "panel.id",
+   "placeholder.com",
+   "pricewrapper.info",
+   "qualtrics.com",
+   "s-gift.app",
+   "samsung.com"
+  ],
+  "favicon": {
+   "url": "https://mabosbet.org/images/mabosbet-favicon.png",
+   "mmh3": 624962861,
+   "sha": "d588120df5aeccb9677b6597",
+   "size": 3614
+  },
+  "has_linkalt": false
+ },
+ "status": 200,
+ "fetched_at": "2026-12-06T03:26:41+07:00"
+}

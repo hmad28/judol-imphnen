@@ -1,0 +1,360 @@
+{
+ "brand": "DEPOXITO",
+ "seed": "depoxito.co",
+ "members": [
+  {
+   "domain": "depoxito.app",
+   "signals": {
+    "ns": {
+     "value": [
+      "ophelia.ns.cloudflare.com",
+      "tom.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.im",
+      "bola99.app",
+      "depo168.app",
+      "hokbet.bet",
+      "iconwin.bet",
+      "liga855.bet"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "depoxito.bet",
+   "signals": {
+    "ns": {
+     "value": [
+      "julio.ns.cloudflare.com",
+      "magdalena.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "bandar55.club",
+      "bola99.pro",
+      "hobi188.club",
+      "ibet44.bet",
+      "mabosbet.bet",
+      "mabosway.bet"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "depoxito.cc",
+   "signals": {
+    "tracker": {
+     "value": [
+      "GTM-KL7BC3L"
+     ],
+     "shared_with": [
+      "depo168.cc",
+      "depo168.org",
+      "interwin.me",
+      "interwin.site",
+      "nusabet.store"
+     ]
+    },
+    "ns": {
+     "value": [
+      "henrik.ns.cloudflare.com",
+      "sonia.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "depoxito.org",
+      "mabosway.co",
+      "maha168.top",
+      "userslot.cc",
+      "userslot.org"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "depoxito.co",
+   "signals": {
+    "tracker": {
+     "value": [
+      "G-0LSM1YJSPZ",
+      "GTM-W5P9CP"
+     ],
+     "shared_with": [
+      "bandar55.net",
+      "betberry.net",
+      "depo168.net",
+      "depoxito.com",
+      "interwin.info",
+      "interwin.today"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "t.co",
+      "imgstore.io",
+      "bat.bing.com",
+      "www.yesstyle.comhttps"
+     ],
+     "shared_with": [
+      "agent855.org",
+      "depo168.net",
+      "depoxito.com",
+      "ezebet.co",
+      "mabosway.cc",
+      "maha168.cc"
+     ]
+    },
+    "ns": {
+     "value": [
+      "celine.ns.cloudflare.com",
+      "yahir.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "mabosway.cc",
+      "maha168.cc"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "depoxito.com",
+   "signals": {
+    "favicon": {
+     "value": 432236596,
+     "shared_with": [
+      "depoxito.net",
+      "depoxito.org"
+     ]
+    },
+    "tracker": {
+     "value": [
+      "GTM-W5P9CP"
+     ],
+     "shared_with": [
+      "depo168.net",
+      "depoxito.co",
+      "maha168.cc",
+      "maha168.live",
+      "maha168.net"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "t.co",
+      "bat.bing.com",
+      "www.yesstyle.comhttps"
+     ],
+     "shared_with": [
+      "agent855.org",
+      "depo168.net",
+      "depoxito.co",
+      "ezebet.co",
+      "maha168.cc",
+      "maha168.live"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "depoxito.net",
+   "signals": {
+    "favicon": {
+     "value": 432236596,
+     "shared_with": [
+      "depoxito.com",
+      "depoxito.org"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "www.footlocker.id",
+      "fledge.as.criteo.com",
+      "twitter.com",
+      "www.instagram.com"
+     ],
+     "shared_with": [
+      "bet2slot.cc",
+      "bet2slot.info",
+      "betberry.co",
+      "depo168.live",
+      "depo168.store",
+      "nusabet.vip"
+     ]
+    },
+    "ns": {
+     "value": [
+      "adaline.ns.cloudflare.com",
+      "tanner.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "mabosway.id",
+      "mabosway.net",
+      "mabosway.vip",
+      "userslot.co"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "depoxito.org",
+   "signals": {
+    "favicon": {
+     "value": 432236596,
+     "shared_with": [
+      "depoxito.com",
+      "depoxito.net"
+     ]
+    },
+    "ns": {
+     "value": [
+      "henrik.ns.cloudflare.com",
+      "sonia.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "depoxito.cc",
+      "mabosway.co",
+      "maha168.top",
+      "userslot.cc",
+      "userslot.org"
+     ]
+    }
+   }
+  }
+ ],
+ "home": {
+  "url": "https://depoxito.co/",
+  "status": 200,
+  "path": "work/shots/depoxito.co_home.png",
+  "text": "Login\nDaftar\nDEPOXITO\nSLOT DEPOXITO\nSITUS DEPOXITO\nAKSES SLOT DEPOXITO\nLINK SLOT DEPOXITO\nPERMAINAN SLOT ONLINE\nFree Express Shipping with any US$ 59 purchase\nNew Bundle Drop: Snag more, save more\n🔥\nDownload YS App & Get 50 YS Points\nHome\nBeauty\nDevices & Tools\nMakeup Tools\nMakeup Sponges\nMilleFee\nMOST POPULAR\nView Gallery\nVideo\n1\nDepoxito : Platform Slot Gacor Scatter Hitam Bet Kecil\n133\nRp 10.000\nRp 50.00020% OFF3d 19:53:07\n1 set\nIn-Stock\nLogin Disini\nSAVE\nEnjoy EXTRA 15% OFF your first order (See details)\nIndonesia\nFree Express Shipping with any US$ 59 purchase ( 3 - 5 business days )\nReturns and Exchanges\nSave with the 5-pack!\nUS$ 19.19 – You save US$ 1.01!\nSave with the 10-pack!\nUS$ 35.55 – You save US$ 4.85!\nBestseller Rank\n#8 in\nMakeup Sponges\n#34 in\nMakeup Tools\n#60 in\nDevices & Tools\nINFORMASI LENGKAP DEPOXITO\nNama Situs\nDEPOXITO\nJenis Situs\nSitus Slot Online dengan Pilihan Game Lengkap dan RTP Live\nMinimal Deposit\nIDR 10,000\nMinimal Withdraw\nIDR 50,000\nTransaksi Pembayaran\nTransfer Bank Lokal • E-wallet • QRIS\nRating\n9.6 / 10\nPromo & Bonus Menarik\nDetails\n100% SatisfactionCustoms Fee RefundsShopping Notes\n[ SYSTEM_RTP_LIVE_ONLINE_DEPOXITO ]\n\n> AI ENGINE: REAL-TIME SLOT FREQUENCY DETECTOR <\n\nGates of Olympus\nPRAGMATIC PLAY\nRTP LIVE:\n92.9%\n> POLA_GACOR_[ON]\nStarlight Princess\nPRAGMATIC PLAY\nRTP LIVE:\n92.8%\n> POLA_GACOR_[ON]\nMahjong Ways 2\nPG SOFT\nRTP LIVE:\n95.2%\n> POLA_GACOR_[ON]\nSweet Bonanza\nPRAGMATIC PLAY\nRTP LIVE:\n84.4%\n> POLA_GACOR_[ON]\nAztec Gems\nPRAGMATIC PLAY\nRTP LIVE:\n89.9%\n> POLA_GACOR_[ON]\nGreat Rhino Megaways\nPRAGMATIC PLAY\nRTP LIVE:\n93.6%\n> POLA_GACOR_[ON]\nMahjong Ways\nPG SOFT\nRTP LIVE:\n90.8%\n> POLA_GACOR_[ON]\nLucky Neko\nPG SOFT\nRTP LIVE:\n91.9%\n> POLA_GACOR_[ON]\nWild West Gold\nPRAGMATIC PLAY\nRTP LIVE:\n84.6%\n> POLA_GACOR_[ON]\nSpaceman\nPRAGMATIC PLAY\nRTP LIVE:\n87.6%\n> POLA_GACOR_[ON]\nKoi Gate\nHABANERO\nRTP LIVE:\n94.3%\n> POLA_GACOR_[ON]\nGates of Gatot Kaca\nPRAGMATIC PLAY\nRTP LIVE:\n96.3%\n> POLA_GACOR_[ON]\nSimilar items\nDEPOXITO\nUS$ 10.00\nDEPOXITO LINK\nUS$ 2.82\nUS$ 3.13\n272\nDEPOXITO ALTERNATIF\nUS$ 3.72\nUS$ 4.65\n1078\nSLOT ONLINE\nUS$ 11.80\nUS$ 14.75\n94\nDEPOXITO BANDAR SLOT\nUS$ 4.44\nUS$ 5.56\n93\nDEPOXITO SLOT ONLINE\nUS$ 4.44\nUS$ 5.56\n129\nDepoxito : Platform Slot Gacor Scatter Hitam Bet Kecil\n\nDEPOXITO menyajikan Promo slot gacor scatter hitam bet kecil paling stabil bagi para pecinta game online. Fitur scatter hitam kini menjadi incaran utama karena kemampuannya memicu mode free spins dan melipatgandakan nilai kemenangan secara fantastis, bahkan hanya dengan modal taruhan receh.\n\nMelalui platform Depoxito, pemain pemula maupun mahir dapat menikmati deretan game gampang menang dengan performa server yang sangat lancar. Cukup dengan bet kecil, Anda sudah memiliki peluang besar untuk meraih Sensasi Maxwin tanpa harus merogoh kocek dalam-dalam.\n\nSelain akses permainan yang stabil dan transparan, Depoxito juga menyediakan bonus melimpah seperti promo deposit harian dan cashback mingguan. Nikmati kemudahan transaksi yang cepat, aman, dan tanpa hambatan. Akses Depoxito sekarang juga untuk membuktikan keseruan berburu scatter hitam dan raih kemenangan maksimal setiap hari!\n\nFAQ Situs DEPOXITO\nApa itu DEPOXITO?\nBagaimana cara login di DEPOXITO?\nBagaimana cara daftar di DEPOXITO?\nApa itu situs DEPOXITO?\nApa fungsi DEPOXITO LINK TERPERCAYA?\nREVIEW PEMAIN DEPOXITO\nDEPOXITO - Jakarta\n\nDepoxito menyajikan platform slot gacor scatter hitam bet kecil paling stabil. Akses sekarang untuk nikmati game gampang menang dan bonus melimpah.\n\nDEPOXITO - Surabaya\n\nDEPOXITO login menyediakan akses cepat melalui BANDAR SLOT ONLINE yang aman, mudah digunakan, dan tersedia 24 jam nonstop.\n\nDEPOXITO - Bandung\n\nDEPOXITO merupakan bandar slot online yang sangat lengkap, dengan pilihan game resmi, proses transaksi yang cepat, akses masuk yang mudah, RTP akurat, membuat DEPOXITO menjadi bandar slot online no 1.\n\nEXTRA 15% OFF & FREE SHIPPING*\nFREE GIFT WITH FIRST PURCHASE\n*Minimum purchase required\nREGISTER\nBy clicking the 'REGISTER' button, you confirm that you are aged 18 years or above and agree to be bound by our Privacy Policy and Terms of Use.\nFollow us\nDownload our app and earn 50 YS Points\nDEPOXITO\nSITUS DEPOXITO\nSLOT DEPOXITO\nAKSES SLOT DEPOXITO\nPROGRAMS\nLINK SLOT DEPOXITO\nFriend Rewards\nStudent Program\nPARTNERSHIPS\nDEPOXITO\nAffiliate Program\nSITEMAP\nCategory Sitemap\nProduct Sitemap\nABOUT US\n20 Years of YES!\nTentang DEPOXITO\nInvestor Relations\nWholesale\nJobs & Business Opportunities\nEnglish\nFrançais\nDeutsch\nEspañol\nItaliano\nNederlands\nPolski\nPortuguês\nРусский\nعربي\nTerms of Use Privacy Policy Cookie Preferences\nCopyright © 2006-2026 DEPOXITO. All rights reserved.\nHackathon 303 | https://www.slotdepoxito.com/slots | 6/12/2026, 03.29.25 WIB | 2026-12-05T20:29:25.779Z\nHackathon 303 | https://www.slotdepoxito.com/slots | 6/12/2026, 03.29.25 WIB | 2026-12-05T20:29:25.836Z"
+ },
+ "pay": null,
+ "alt": {
+  "url": "https://depoxito.co/alternatif",
+  "status": 200,
+  "path": "work/shots/depoxito.co_alt.png",
+  "text": "Login\nDaftar\nDEPOXITO\nSLOT DEPOXITO\nSITUS DEPOXITO\nAKSES SLOT DEPOXITO\nLINK SLOT DEPOXITO\nPERMAINAN SLOT ONLINE\nFree Express Shipping with any US$ 59 purchase\nNew Bundle Drop: Snag more, save more\n🔥\nDownload YS App & Get 50 YS Points\nHome\nBeauty\nDevices & Tools\nMakeup Tools\nMakeup Sponges\nMilleFee\nMOST POPULAR\nView Gallery\nVideo\n1\nDepoxito : Platform Slot Gacor Scatter Hitam Bet Kecil\n133\nRp 10.000\nRp 50.00020% OFF3d 19:53:07\n1 set\nIn-Stock\nLogin Disini\nSAVE\nEnjoy EXTRA 15% OFF your first order (See details)\nIndonesia\nFree Express Shipping with any US$ 59 purchase ( 3 - 5 business days )\nReturns and Exchanges\nSave with the 5-pack!\nUS$ 19.19 – You save US$ 1.01!\nSave with the 10-pack!\nUS$ 35.55 – You save US$ 4.85!\nBestseller Rank\n#8 in\nMakeup Sponges\n#34 in\nMakeup Tools\n#60 in\nDevices & Tools\nINFORMASI LENGKAP DEPOXITO\nNama Situs\nDEPOXITO\nJenis Situs\nSitus Slot Online dengan Pilihan Game Lengkap dan RTP Live\nMinimal Deposit\nIDR 10,000\nMinimal Withdraw\nIDR 50,000\nTransaksi Pembayaran\nTransfer Bank Lokal • E-wallet • QRIS\nRating\n9.6 / 10\nPromo & Bonus Menarik\nDetails\n100% SatisfactionCustoms Fee RefundsShopping Notes\n[ SYSTEM_RTP_LIVE_ONLINE_DEPOXITO ]\n\n> AI ENGINE: REAL-TIME SLOT FREQUENCY DETECTOR <\n\nGates of Olympus\nPRAGMATIC PLAY\nRTP LIVE:\n88.3%\n> POLA_GACOR_[ON]\nStarlight Princess\nPRAGMATIC PLAY\nRTP LIVE:\n89.4%\n> POLA_GACOR_[ON]\nMahjong Ways 2\nPG SOFT\nRTP LIVE:\n93.1%\n> POLA_GACOR_[ON]\nSweet Bonanza\nPRAGMATIC PLAY\nRTP LIVE:\n85.0%\n> POLA_GACOR_[ON]\nAztec Gems\nPRAGMATIC PLAY\nRTP LIVE:\n86.5%\n> POLA_GACOR_[ON]\nGreat Rhino Megaways\nPRAGMATIC PLAY\nRTP LIVE:\n95.4%\n> POLA_GACOR_[ON]\nMahjong Ways\nPG SOFT\nRTP LIVE:\n92.6%\n> POLA_GACOR_[ON]\nLucky Neko\nPG SOFT\nRTP LIVE:\n92.8%\n> POLA_GACOR_[ON]\nWild West Gold\nPRAGMATIC PLAY\nRTP LIVE:\n85.0%\n> POLA_GACOR_[ON]\nSpaceman\nPRAGMATIC PLAY\nRTP LIVE:\n91.6%\n> POLA_GACOR_[ON]\nKoi Gate\nHABANERO\nRTP LIVE:\n89.6%\n> POLA_GACOR_[ON]\nGates of Gatot Kaca\nPRAGMATIC PLAY\nRTP LIVE:\n91.9%\n> POLA_GACOR_[ON]\nSimilar items\nDEPOXITO\nUS$ 10.00\nDEPOXITO LINK\nUS$ 2.82\nUS$ 3.13\n272\nDEPOXITO ALTERNATIF\nUS$ 3.72\nUS$ 4.65\n1078\nSLOT ONLINE\nUS$ 11.80\nUS$ 14.75\n94\nDEPOXITO BANDAR SLOT\nUS$ 4.44\nUS$ 5.56\n93\nDEPOXITO SLOT ONLINE\nUS$ 4.44\nUS$ 5.56\n129\nDepoxito : Platform Slot Gacor Scatter Hitam Bet Kecil\n\nDEPOXITO menyajikan Promo slot gacor scatter hitam bet kecil paling stabil bagi para pecinta game online. Fitur scatter hitam kini menjadi incaran utama karena kemampuannya memicu mode free spins dan melipatgandakan nilai kemenangan secara fantastis, bahkan hanya dengan modal taruhan receh.\n\nMelalui platform Depoxito, pemain pemula maupun mahir dapat menikmati deretan game gampang menang dengan performa server yang sangat lancar. Cukup dengan bet kecil, Anda sudah memiliki peluang besar untuk meraih Sensasi Maxwin tanpa harus merogoh kocek dalam-dalam.\n\nSelain akses permainan yang stabil dan transparan, Depoxito juga menyediakan bonus melimpah seperti promo deposit harian dan cashback mingguan. Nikmati kemudahan transaksi yang cepat, aman, dan tanpa hambatan. Akses Depoxito sekarang juga untuk membuktikan keseruan berburu scatter hitam dan raih kemenangan maksimal setiap hari!\n\nFAQ Situs DEPOXITO\nApa itu DEPOXITO?\nBagaimana cara login di DEPOXITO?\nBagaimana cara daftar di DEPOXITO?\nApa itu situs DEPOXITO?\nApa fungsi DEPOXITO LINK TERPERCAYA?\nREVIEW PEMAIN DEPOXITO\nDEPOXITO - Jakarta\n\nDepoxito menyajikan platform slot gacor scatter hitam bet kecil paling stabil. Akses sekarang untuk nikmati game gampang menang dan bonus melimpah.\n\nDEPOXITO - Surabaya\n\nDEPOXITO login menyediakan akses cepat melalui BANDAR SLOT ONLINE yang aman, mudah digunakan, dan tersedia 24 jam nonstop.\n\nDEPOXITO - Bandung\n\nDEPOXITO merupakan bandar slot online yang sangat lengkap, dengan pilihan game resmi, proses transaksi yang cepat, akses masuk yang mudah, RTP akurat, membuat DEPOXITO menjadi bandar slot online no 1.\n\nEXTRA 15% OFF & FREE SHIPPING*\nFREE GIFT WITH FIRST PURCHASE\n*Minimum purchase required\nREGISTER\nBy clicking the 'REGISTER' button, you confirm that you are aged 18 years or above and agree to be bound by our Privacy Policy and Terms of Use.\nFollow us\nDownload our app and earn 50 YS Points\nDEPOXITO\nSITUS DEPOXITO\nSLOT DEPOXITO\nAKSES SLOT DEPOXITO\nPROGRAMS\nLINK SLOT DEPOXITO\nFriend Rewards\nStudent Program\nPARTNERSHIPS\nDEPOXITO\nAffiliate Program\nSITEMAP\nCategory Sitemap\nProduct Sitemap\nABOUT US\n20 Years of YES!\nTentang DEPOXITO\nInvestor Relations\nWholesale\nJobs & Business Opportunities\nEnglish\nFrançais\nDeutsch\nEspañol\nItaliano\nNederlands\nPolski\nPortuguês\nРусский\nعربي\nTerms of Use Privacy Policy Cookie Preferences\nCopyright © 2006-2026 DEPOXITO. All rights reserved.\nHackathon 303 | https://www.slotdepoxito.com/slots | 6/12/2026, 03.29.30 WIB | 2026-12-05T20:29:30.879Z\nHackathon 303 | https://www.slotdepoxito.com/slots | 6/12/2026, 03.29.30 WIB | 2026-12-05T20:29:30.951Z"
+ },
+ "pay_url": null,
+ "alt_url": "https://depoxito.co/alternatif",
+ "alt_doms": [
+  "apple.com",
+  "bing.com",
+  "dataklmsad902.site",
+  "gphovqlzvc.net",
+  "panel.id",
+  "pinterest.com",
+  "plazait.co",
+  "ply-ldr-rfo6v4aqd6cqw84z.com",
+  "roeye.com",
+  "schema.org",
+  "slotdepoxito.com",
+  "supergacorwd.com",
+  "tiktok.com",
+  "yesstyle.com",
+  "youtube.com"
+ ],
+ "headers": "GET https://depoxito.co/ HTTP/1.1\nHost: depoxito.co\n\nHTTP/1.1 200 OK\nDate: Sat, 05 Dec 2026 20:29:19 GMT\nContent-Type: text/html\nNel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}\nServer: cloudflare\ncf-cache-status: DYNAMIC\nCF-RAY: a655cd67c990a3ec-SIN\nalt-svc: h3=\":443\"; ma=86400",
+ "inf": {
+  "domain": "depoxito.co",
+  "a": [
+   "104.21.94.125",
+   "172.67.223.175"
+  ],
+  "ns": [
+   "celine.ns.cloudflare.com",
+   "yahir.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "905ec0ee24a3a750bf477b284b3c0886aa2551dff775b78772605dd9a25cc5a3",
+   "san": [
+    "*.depoxito.co",
+    "depoxito.co"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-26",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://depoxito.co/favicon.ico",
+   "sha256": "40e33f21776c8b7e2b77d591e2d175a5",
+   "bytes": 880646,
+   "mmh3": 184824721
+  }
+ },
+ "en": {
+  "domain": "depoxito.co",
+  "status": 200,
+  "server": "cloudflare",
+  "powered": "",
+  "cf_ray": "a65553977ab2a3ec-SIN",
+  "title": "Depoxito : Platform Slot Gacor Scatter Hitam Bet Kecil",
+  "desc": "Depoxito menyajikan platform slot gacor scatter hitam bet kecil paling stabil. Akses sekarang untuk nikmati game gampang menang dan bonus melimpah.",
+  "asset_hosts": [
+   "t.co",
+   "imgstore.io",
+   "bat.bing.com",
+   "login-depoxito-slot.pages.dev",
+   "www.googletagmanager.com",
+   "www.yesstyle.comhttps"
+  ],
+  "ga": [
+   "G-0LSM1YJSPZ"
+  ],
+  "gtm": [
+   "GTM-W5P9CP"
+  ],
+  "adsense": [],
+  "pixel": [],
+  "tiktok": [],
+  "judol": [
+   "slot",
+   "gacor",
+   "rtp",
+   "deposit",
+   "withdraw",
+   "wd",
+   "bonus",
+   "maxwin",
+   "scatter"
+  ],
+  "legal": [
+   "terms",
+   "privacy",
+   "copyright",
+   "resmi"
+  ],
+  "mirrors": [
+   "apple.com",
+   "bing.com",
+   "dataklmsad902.site",
+   "facebook.com",
+   "google.com",
+   "googletagmanager.com",
+   "gphovqlzvc.net",
+   "instagram.com",
+   "panel.id",
+   "pinterest.com",
+   "plazait.co",
+   "ply-ldr-rfo6v4aqd6cqw84z.com",
+   "roeye.com",
+   "schema.org",
+   "slotdepoxito.com",
+   "supergacorwd.com",
+   "tiktok.com",
+   "w3.org",
+   "yesstyle.com",
+   "youtube.com"
+  ],
+  "favicon": {
+   "url": "https://depoxito.co/newassets/favicon.png",
+   "mmh3": 184824721,
+   "sha": "40e33f21776c8b7e2b77d591",
+   "size": 880646
+  },
+  "has_linkalt": true
+ },
+ "status": 200,
+ "fetched_at": "2026-12-06T03:29:31+07:00"
+}

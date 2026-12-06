@@ -1,0 +1,489 @@
+{
+ "brand": "USERSLOT",
+ "seed": "userslot.co",
+ "members": [
+  {
+   "domain": "userslot.app",
+   "signals": {
+    "ns": {
+     "value": [
+      "ophelia.ns.cloudflare.com",
+      "tom.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.im",
+      "bola99.app",
+      "depo168.app",
+      "depoxito.app",
+      "hokbet.bet",
+      "iconwin.bet"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "userslot.bet",
+   "signals": {
+    "ns": {
+     "value": [
+      "ophelia.ns.cloudflare.com",
+      "tom.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.im",
+      "bola99.app",
+      "depo168.app",
+      "depoxito.app",
+      "hokbet.bet",
+      "iconwin.bet"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "userslot.cc",
+   "signals": {
+    "favicon": {
+     "value": -1964552783,
+     "shared_with": [
+      "userslot.co",
+      "userslot.com",
+      "userslot.org",
+      "userslot.site"
+     ]
+    },
+    "ns": {
+     "value": [
+      "henrik.ns.cloudflare.com",
+      "sonia.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "depoxito.cc",
+      "depoxito.org",
+      "mabosway.co",
+      "maha168.top",
+      "userslot.org"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "userslot.co",
+   "signals": {
+    "favicon": {
+     "value": -1964552783,
+     "shared_with": [
+      "userslot.cc",
+      "userslot.com",
+      "userslot.org",
+      "userslot.site"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "via.placeholder.com"
+     ],
+     "shared_with": [
+      "betberry.com",
+      "depo168.com",
+      "interwin.one",
+      "mabosbet.org",
+      "mabosway.co",
+      "mabosway.com"
+     ]
+    },
+    "ns": {
+     "value": [
+      "adaline.ns.cloudflare.com",
+      "tanner.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "depoxito.net",
+      "mabosway.id",
+      "mabosway.net",
+      "mabosway.vip"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "userslot.com",
+   "signals": {
+    "favicon": {
+     "value": -1964552783,
+     "shared_with": [
+      "userslot.cc",
+      "userslot.co",
+      "userslot.org",
+      "userslot.site"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "userslot.live",
+   "signals": {
+    "favicon": {
+     "value": -1926512165,
+     "shared_with": [
+      "userslot.one"
+     ]
+    },
+    "tracker": {
+     "value": [
+      "G-747949SPDS",
+      "G-T9MGEMJYS7"
+     ],
+     "shared_with": [
+      "betberry.live",
+      "betberry.one",
+      "userslot.one"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "dkzd8du6wd13r.cloudfront.net",
+      "api2-usb.imgnxa.com",
+      "d24m60q82dzu8y.cloudfront.net",
+      "userslot3.com",
+      "dk4jo88env94i.cloudfront.net",
+      "telegram.me"
+     ],
+     "shared_with": [
+      "betberry.live",
+      "betberry.one",
+      "bola99.com",
+      "hokbet.top",
+      "interwin.net",
+      "interwin.org"
+     ]
+    },
+    "ns": {
+     "value": [
+      "becky.ns.cloudflare.com",
+      "moura.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "betberry.live",
+      "userslot.one"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "userslot.net",
+   "signals": {
+    "tracker": {
+     "value": [
+      "G-404GXE7LR3"
+     ],
+     "shared_with": [
+      "interwin.site",
+      "nusabet.one"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "www.mothercare.co.id",
+      "platform-api.sharethis.com",
+      "app.link"
+     ],
+     "shared_with": [
+      "maha168.org",
+      "maha168.top",
+      "nusabet.one",
+      "nusabet.vip"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "userslot.one",
+   "signals": {
+    "favicon": {
+     "value": -1926512165,
+     "shared_with": [
+      "userslot.live"
+     ]
+    },
+    "tracker": {
+     "value": [
+      "G-747949SPDS",
+      "G-T9MGEMJYS7"
+     ],
+     "shared_with": [
+      "betberry.live",
+      "betberry.one",
+      "userslot.live"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "dkzd8du6wd13r.cloudfront.net",
+      "api2-usb.imgnxa.com",
+      "d24m60q82dzu8y.cloudfront.net",
+      "userslot3.com",
+      "dk4jo88env94i.cloudfront.net",
+      "telegram.me"
+     ],
+     "shared_with": [
+      "betberry.live",
+      "betberry.one",
+      "bola99.com",
+      "hokbet.top",
+      "interwin.net",
+      "interwin.org"
+     ]
+    },
+    "ns": {
+     "value": [
+      "becky.ns.cloudflare.com",
+      "moura.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "betberry.live",
+      "userslot.live"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "userslot.org",
+   "signals": {
+    "favicon": {
+     "value": -1964552783,
+     "shared_with": [
+      "userslot.cc",
+      "userslot.co",
+      "userslot.com",
+      "userslot.site"
+     ]
+    },
+    "tracker": {
+     "value": [
+      "G-V3RHCPZTVJ",
+      "1048294223511789"
+     ],
+     "shared_with": [
+      "betberry.com",
+      "depo168.com",
+      "mabosbet.org",
+      "mabosway.com"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "via.placeholder.com"
+     ],
+     "shared_with": [
+      "betberry.com",
+      "depo168.com",
+      "interwin.one",
+      "mabosbet.org",
+      "mabosway.co",
+      "mabosway.com"
+     ]
+    },
+    "ns": {
+     "value": [
+      "henrik.ns.cloudflare.com",
+      "sonia.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "depoxito.cc",
+      "depoxito.org",
+      "mabosway.co",
+      "maha168.top",
+      "userslot.cc"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "userslot.site",
+   "signals": {
+    "favicon": {
+     "value": -1964552783,
+     "shared_with": [
+      "userslot.cc",
+      "userslot.co",
+      "userslot.com",
+      "userslot.org"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "www.envato.com",
+      "labs.envato.com",
+      "help.elements.envato.com"
+     ],
+     "shared_with": [
+      "depo168.co"
+     ]
+    },
+    "ns": {
+     "value": [
+      "ace.ns.cloudflare.com",
+      "jade.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "maha168.com",
+      "maha168.win"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "userslot.vip",
+   "signals": {
+    "ns": {
+     "value": [
+      "howard.ns.cloudflare.com",
+      "mira.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "bet2slot.pro"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "userslot.win",
+   "signals": {
+    "ns": {
+     "value": [
+      "lovisa.ns.cloudflare.com",
+      "rudy.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "aoncash.bet",
+      "aoncash.win",
+      "bandar55.app",
+      "bola99.win",
+      "depo168.bet",
+      "hokbet.win"
+     ]
+    }
+   }
+  }
+ ],
+ "home": {
+  "url": "https://userslot.co/",
+  "status": 200,
+  "path": "work/shots/userslot.co_home.png",
+  "text": "Skip to content\nUSERSLOT\nUSERSLOT\nSLOT ONLINE USERSLOT\nSLOT ONLINE USERSLOT\nDAFTAR USERSLOT\nDAFTAR USERSLOT\nLOGIN USERSLOT\nLOGIN USERSLOT\nSLOT LUAR NEGERI USERSLOT\nSLOT LUAR NEGERI USERSLOT\nUSERSLOT SLOT SERVER LUAR NEGERI\nUSERSLOT SLOT SERVER LUAR NEGERI\nLINK USERSLOT\nLINK USERSLOT\nSITUS SLOT ONLINE USERSLOT\nSITUS SLOT ONLINE USERSLOT\nLOGIN\nDAFTAR\n```\n+4 lebih banyak\nUSERSLOT : Akses Slot Server Luar Negeri Layanan Cepat & Gacor\nINFO SLOT SERVER LUAR NEGERI\nPenilaian Member\n777.888.111\nSistem Pembayaran\nTransfer Bank, Qris, E-wallet.\nLayanan Customer Service\n24 Jam\nPlatform\nUser-Friendly\nPENAWARAN MENARIK\n\nCASHBACK HARIAN HINGGA 100%\n\nBONUS AFTER DEPOSIT\n\nProses Deposit & Withdraw Tercepat\n\nLOGIN\nDAFTAR\nLayer Popup Close\nUSERSLOT : Akses Slot Server Luar Negeri Layanan Cepat & Gacor\nPENILAIAN PENGGUNA\n777.888.111\nSISTEM PEMBAYARAN\nSemua Metode\nLAYANAN SUPPORT\n24 jam\nPLATFORM POPULER\nSlot Gacor\nUSERSLOT: Akses Slot Server Luar Negeri Layanan Cepat & Gacor \n\nUSERSLOT hadir sebagai pilihan bagi pengguna yang mencari akses slot server luar negeri dengan layanan cepat dan praktis. Platform ini menyediakan beragam permainan slot online yang dapat diakses melalui perangkat desktop maupun smartphone.\n\nAkses Slot Server Luar Negeri\n\nPenggunaan server luar negeri menjadi salah satu pilihan bagi pemain yang ingin menikmati variasi permainan dari berbagai provider. USERSLOT menyediakan akses yang sederhana sehingga pengguna dapat masuk dan memilih permainan sesuai preferensi.\n\nLayanan Cepat dan Praktis\n\nKecepatan akses menjadi salah satu hal yang diperhatikan saat bermain slot online. USERSLOT menawarkan layanan yang dirancang agar proses akses dan penggunaan platform terasa lebih praktis, baik melalui komputer maupun perangkat mobile.\n\nPilihan Permainan Beragam\n\nSelain akses server luar negeri, USERSLOT menyediakan berbagai pilihan permainan slot dengan karakteristik dan tema yang berbeda. Pengguna dapat memilih permainan berdasarkan fitur, tampilan, serta mekanisme yang tersedia.\n\nDengan akses yang praktis, layanan cepat, dan pilihan permainan beragam, USERSLOT menjadi salah satu alternatif bagi pengguna yang mencari pengalaman slot online melalui server luar negeri.\n\nFAQ Seputar USERSLOT, Slot, Slot Online, Situs Slot dan Slot Gacor\n❓ Apa itu Userslot?\nUserslot adalah platform permainan slot online yang menyediakan berbagai pilihan game dengan akses cepat dan sistem yang dirancang untuk memberikan pengalaman bermain lebih nyaman.\n❓ Apa keunggulan server Luar Negeri di Userslot?\nServer Luar Negeri dikenal memiliki koneksi yang stabil, loading cepat, dan respons permainan yang lebih lancar sehingga banyak pemain merasa lebih nyaman saat bermain.\n❓ Bagaimana cara login ke Userslot?\nPengguna hanya perlu memasukkan username dan password pada halaman login resmi Userslot untuk mulai mengakses permainan yang tersedia.\n❓ Apakah Userslot bisa diakses melalui smartphone?\nYa, Userslot dapat diakses melalui perangkat mobile seperti Android maupun iPhone tanpa perlu aplikasi tambahan.\n❓ Mengapa banyak pemain mencari server Luar Negeri?\nBanyak pemain memilih server Luar Negeri karena dianggap memiliki performa yang lebih ringan dan mendukung pengalaman bermain yang lebih stabil.\n❓ Apakah Userslot menyediakan link alternatif?\nYa, Userslot biasanya menyediakan link alternatif terbaru agar pengguna tetap dapat mengakses platform dengan mudah ketika terjadi gangguan akses.\n❓ Apakah proses login Userslot cepat?\nUserslot dirancang dengan sistem login yang responsif sehingga proses masuk akun dapat dilakukan dengan lebih praktis dan cepat.\n© 2026 USERSLOT - SLOTONLINE. All rights reserved.\nUSERSLOT >\n \nSLOT ONLINE >\n \nSLOT LUAR NEGERI >\n \nSLOT\n\nFooter Navigation\n\nUSERSLOT\n\nUSERSLOT\nSLOT\nSLOT GACOR\nSITUS SLOT\nSLOTGACOR\nLINK SLOT GACOR\nSLOT GACOR HARI INI\nSLOT ONLINE\n\nSlot Online\n\nGAME SLOT ONLINE\nSLOT ONLINE GACOR\nSLOT ONLINE HARI INI\nSLOT ONLINE TERBARU\nSLOT ONLINE RESMI\nSLOT ONLINE MUDAH MENANG\nSLOT ONLINE MAXWIN\n\nSlot Gacor\n\nSLOT GACOR TERBARU\nSLOT GACOR MAXWIN\nSLOT GACOR MALAM INI\nSLOT GACOR GAMPANG MENANG\nSLOT GACOR HARI INI\nSLOT GACOR PAGI INI\nPOLA SLOT GACOR\n\nSitus Slot\n\nSITUS SLOT ONLINE\nSITUS SLOT GACOR\nSITUS SLOT TERBARU\nSITUS SLOT MAXWIN\nSITUS USERSLOT\nSITUS GACOR\n\nInformation\n\nFitur Akses\nGacor Maxwin\nAturan & Kebijakan\nKontak Resmi\n\nAbout USERSLOT\n\nTentang Slot Online\nKenapa Pilih USERSLOT\nPartner & Affiliate\nBrand & Identitas\n\n© 2026 USERSLOT - SITUS USERSLOT GACOR. All rights reserved.\n\nIndonesia / Bahasa Indonesia\nPrivasi\n \nLegal\n \nPeta Situs\nIngin Tetap Terhubung?\t\n \n \n \nLOGIN\nDAFTAR\nUSERSLOT : Akses Slot Server Luar Negeri Layanan Cepat & Gacor\n© COPYRIGHT 2026 — USERSLOT x SLOTONLINE\nx500\nx250\nx500\nx500\nx500\nx500\nx500\nx250\nx250\nx250\nx1000\nx250\nx250\nx250\nx1000\nx1000\nx500\nx250\nx250\nx500\nx500\nx250\nx250\nx250\nx250\nx250\nx500\nx500\nx1000\nx250\nx250\nx250\nx500\nx250\nx500\nx1000\nx250\nx250\nx500\nx500\nx250\nx500\nx500\nx500\nx250\nx250\nx250\nx250\nx1000\nx500\nx250\nx250\nx1000\nx500\nx500\nx250\nx500\nx250\nx250\nx1000\nx250\nx1000\nx1000\nx500\nx500\nx1000\nx500\nx250\nx250\nx1000\nx500\nx500\nx500\nx1000\nx250\nx250\nx250\nx500\nx500\nx250\nx500\nx250\nx250\nx1000\nx250\nx250\nx250\nx500\nx1000\nx1000\nx500\nx1000\nx250\nx1000\nx250\nx250\nx500\nx1000\nx250\nx250\nx500\nx250\nx500\nx250\nx1000\nx1000\nx500\nx500\nx250\nx250\nx500\nx500\nx500\nx250\nx250\nx250\nx500\nx500\nx250\nx250\nx250\nx500\nUSERSLOT\nHackathon 303 | https://userslot.co/ | 6/12/2026, 03.31.00 WIB | 2026-12-05T20:31:00.088Z\nHackathon 303 | https://userslot.co/ | 6/12/2026, 03.31.00 WIB | 2026-12-05T20:31:00.101Z"
+ },
+ "pay": null,
+ "alt": null,
+ "pay_url": null,
+ "alt_url": null,
+ "alt_doms": [],
+ "headers": "GET https://userslot.co/ HTTP/1.1\nHost: userslot.co\n\nHTTP/1.1 200 OK\nDate: Sat, 05 Dec 2026 20:30:44 GMT\nContent-Type: text/html\nServer: cloudflare\nVary: Accept-Encoding\nNel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}\ncf-cache-status: DYNAMIC\nCF-RAY: a655cf72fab9a3ec-SIN\nalt-svc: h3=\":443\"; ma=86400",
+ "inf": {
+  "domain": "userslot.co",
+  "a": [
+   "104.21.23.158",
+   "172.67.212.78"
+  ],
+  "ns": [
+   "adaline.ns.cloudflare.com",
+   "tanner.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "3fe972cfd7cd6b0dc82ffe2470ee944a7a62b6c511083a5101020737dc18420e",
+   "san": [
+    "*.userslot.co",
+    "userslot.co"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-14",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "en": {
+  "domain": "userslot.co",
+  "status": 200,
+  "server": "cloudflare",
+  "powered": "",
+  "cf_ray": "a655520eb920a3ec-SIN",
+  "title": "USERSLOT : Akses Slot Server Luar Negeri Layanan Cepat & Gacor",
+  "desc": "USERSLOT menghadirkan akses slot server luar negeri dengan layanan cepat, pilihan permainan beragam, dan akses praktis untuk pengalaman bermain yang nyaman.",
+  "asset_hosts": [
+   "via.placeholder.com",
+   "images.samsung.com",
+   "gogo.userslot.cc",
+   "static.cloudflareinsights.com",
+   "links.s-gift.app",
+   "in2.ecom-qa.samsung.com"
+  ],
+  "ga": [],
+  "gtm": [],
+  "adsense": [],
+  "pixel": [],
+  "tiktok": [],
+  "judol": [
+   "slot",
+   "gacor",
+   "rtp",
+   "deposit",
+   "withdraw",
+   "bonus",
+   "maxwin",
+   "jackpot"
+  ],
+  "legal": [
+   "syarat",
+   "ketentuan",
+   "terms",
+   "privacy",
+   "kebijakan privasi",
+   "copyright",
+   "resmi"
+  ],
+  "mirrors": [
+   "afterlogin.id",
+   "afterlogout.id",
+   "akamaihd.net",
+   "apple.com",
+   "btn.id",
+   "cloudflare.com",
+   "cloudflareinsights.com",
+   "credit.id",
+   "dropbox.com",
+   "emailactivationurl.id",
+   "facebook.com",
+   "go-mpulse.net",
+   "google.com",
+   "googleapis.com",
+   "instagram.com",
+   "obj.id",
+   "overlay.id",
+   "page.id",
+   "panel.id",
+   "placeholder.com",
+   "pricewrapper.info",
+   "s-gift.app",
+   "samsung.com",
+   "schema.org",
+   "ss.com",
+   "style.top",
+   "twitter.com",
+   "userslot.cc",
+   "w3.org",
+   "whatsapp.com"
+  ],
+  "favicon": {
+   "url": "https://userslot.co/images/userslot-favicon.png",
+   "mmh3": -1964552783,
+   "sha": "196d21a89c4d926524095e0b",
+   "size": 21913
+  },
+  "has_linkalt": true
+ },
+ "status": 200,
+ "fetched_at": "2026-12-06T03:31:01+07:00"
+}

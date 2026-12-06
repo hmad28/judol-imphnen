@@ -1,0 +1,49 @@
+{
+  "submission_id": "SUB-B7E895",
+  "team": "KamiProgrammerPecut",
+  "seed_domain": "liga855.pro",
+  "category_claim": "judol",
+  "found_at": "2026-12-06T10:55:41+07:00",
+  "claims": [
+    {
+      "item_code": "EVID_ACTIVE",
+      "evidence_page": 3
+    },
+    {
+      "item_code": "EVID_BASIC",
+      "evidence_page": 3
+    },
+    {
+      "item_code": "EVID_FINGERPRINT",
+      "evidence_page": 3
+    },
+    {
+      "item_code": "EVID_KEYWORD",
+      "evidence_page": 3
+    },
+    {
+      "item_code": "LEGAL_CLAIM",
+      "evidence_page": 6
+    },
+    {
+      "item_code": "KLASTER_DOSSIER",
+      "evidence_page": 7
+    }
+  ],
+  "cluster_claim": [],
+  "tools_used": [
+    "curl",
+    "python-requests",
+    "dns.google DoH",
+    "TLS/SNI",
+    "RDAP",
+    "crt.sh",
+    "Playwright",
+    "mmh3",
+    "ip-api ASN"
+  ],
+  "ai_used": [
+    "deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)"
+  ],
+  "contact": "ketua@example.com"
+}

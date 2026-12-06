@@ -1,0 +1,7577 @@
+{
+ "betberry.live": {
+  "domain": "betberry.live",
+  "a": [
+   "104.21.46.21",
+   "172.67.222.157"
+  ],
+  "ns": [
+   "becky.ns.cloudflare.com",
+   "moura.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "791cf27ef215f40dc2fb51adf4f32d840cb67d1a3db5c0346d2daf0687b29f61",
+   "san": [
+    "*.betberry.live",
+    "betberry.live"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-15",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "betberry.one": {
+  "domain": "betberry.one",
+  "a": [
+   "104.21.43.73",
+   "172.67.222.140"
+  ],
+  "ns": [
+   "arely.ns.cloudflare.com",
+   "sullivan.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "9e8b5d5d65f0f3f39e501ea42fa27231639455ee6d5b6f539836ee7870bfb326",
+   "san": [
+    "*.betberry.one",
+    "betberry.one"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-14",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "depo168.live": {
+  "domain": "depo168.live",
+  "a": [
+   "104.21.50.247",
+   "172.67.215.7"
+  ],
+  "ns": [
+   "bayan.ns.cloudflare.com",
+   "pat.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "28f75f8b2786129dad1e9617feb3f654fd54b77f85db8c3e3fdb9f1ed6c01926",
+   "san": [
+    "*.depo168.live",
+    "depo168.live"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-17",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "depo168.store": {
+  "domain": "depo168.store",
+  "a": [
+   "104.21.75.148",
+   "172.67.177.227"
+  ],
+  "ns": [
+   "clay.ns.cloudflare.com",
+   "daphne.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "722bce4425f87c88b5230f15bfdefbc63d9cf9be83daacde3e1c95224f3acd45",
+   "san": [
+    "*.depo168.store",
+    "depo168.store"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-03-02",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "liga855.net": {
+  "domain": "liga855.net",
+  "a": [
+   "18.136.70.245",
+   "18.139.96.242",
+   "18.141.26.19"
+  ],
+  "ns": [
+   "ns-1271.awsdns-30.org",
+   "ns-1539.awsdns-00.co.uk",
+   "ns-503.awsdns-62.com",
+   "ns-828.awsdns-39.net"
+  ],
+  "cert": {
+   "sha256": "01a9310d39642ef88d2635eb6ad94f97ee1abdec176622bb4115fb659cbc5d82",
+   "san": [
+    "*.liga855.net",
+    "liga855.net"
+   ],
+   "issuer": {
+    "organizationName": "Amazon",
+    "commonName": "Amazon RSA 2048 S24"
+   },
+   "not_after": "2027-05-26",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "mabosbet.org": {
+  "domain": "mabosbet.org",
+  "a": [
+   "104.21.92.113",
+   "172.67.192.24"
+  ],
+  "ns": [
+   "sydney.ns.cloudflare.com",
+   "trey.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "190d4b1c36d94c5e3e797a6f55fafb0f91d796687b86e17419ba6cff7c9e5e63",
+   "san": [
+    "*.mabosbet.org",
+    "mabosbet.org"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-20",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "maha168.co": {
+  "domain": "maha168.co",
+  "a": [
+   "104.21.81.88",
+   "172.67.158.179"
+  ],
+  "ns": [
+   "destiny.ns.cloudflare.com",
+   "theo.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "ac758f0dff4704215ec3a498da8a75ce41c729fb72beb557e1530e9f747d8035",
+   "san": [
+    "*.maha168.co",
+    "maha168.co"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-13",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://maha168.co/favicon.ico",
+   "sha256": "250b8ca9e758989e7c81edbd65136230",
+   "bytes": 246774,
+   "mmh3": -1102081924
+  }
+ },
+ "togel86.com": {
+  "domain": "togel86.com",
+  "a": [
+   "104.21.84.244",
+   "172.67.199.106"
+  ],
+  "ns": [
+   "pola.ns.cloudflare.com",
+   "ricardo.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "c9cfaecd441e92a72109a723d897b0592f3e24693fcede406e185744baa036d1",
+   "san": [
+    "*.togel86.com",
+    "togel86.com"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-23",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "togel86.info": {
+  "domain": "togel86.info",
+  "a": [
+   "104.21.43.40",
+   "172.67.218.225"
+  ],
+  "ns": [
+   "carter.ns.cloudflare.com",
+   "savanna.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "870f511a1855770663fc36d3eb8828c8250c0294583662bcd9efdb2c1c70b570",
+   "san": [
+    "*.togel86.info",
+    "togel86.info"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-30",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "togel86.net": {
+  "domain": "togel86.net",
+  "a": [
+   "104.21.34.16",
+   "172.67.153.44"
+  ],
+  "ns": [
+   "carter.ns.cloudflare.com",
+   "savanna.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "80bf2ed53b1e790692e40b6f814bbbfcd028d5c9cd1c94f9202b2129d28889b3",
+   "san": [
+    "*.togel86.net",
+    "togel86.net"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-31",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "userslot.live": {
+  "domain": "userslot.live",
+  "a": [
+   "104.21.95.230",
+   "172.67.149.11"
+  ],
+  "ns": [
+   "becky.ns.cloudflare.com",
+   "moura.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "160e177d8cb9688c96739a553b2342409f30a5b6d81523eeee6248931de91c4a",
+   "san": [
+    "*.userslot.live",
+    "userslot.live"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-15",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "userslot.one": {
+  "domain": "userslot.one",
+  "a": [
+   "104.21.16.1",
+   "104.21.32.1"
+  ],
+  "ns": [
+   "becky.ns.cloudflare.com",
+   "moura.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "110e852570ee8d4c6e1eea524dcfe18d601d7d8dd11a1bb1e58db55048f327b8",
+   "san": [
+    "*.userslot.one",
+    "userslot.one"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-21",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "ezebet.app": {
+  "domain": "ezebet.app",
+  "a": [
+   "104.21.20.114",
+   "172.67.192.97"
+  ],
+  "ns": [
+   "leah.ns.cloudflare.com",
+   "rick.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "e3757c8456d14656bdce5dd277826e0461d21b9d9678b1794ea36d93ba9acf63",
+   "san": [
+    "*.ezebet.app",
+    "ezebet.app"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-29",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://ezebet.app/favicon.ico",
+   "sha256": "7c461b002a4c0076a62cffc5dc893870",
+   "bytes": 232502,
+   "mmh3": 864757190
+  }
+ },
+ "ezebet.co": {
+  "domain": "ezebet.co",
+  "a": [
+   "104.21.91.204",
+   "172.67.179.87"
+  ],
+  "ns": [
+   "bayan.ns.cloudflare.com",
+   "isabel.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "ca5c1a13805c11fc2191e887374857dfd16604cde1db515cb1fb8c11e44dbaf6",
+   "san": [
+    "*.ezebet.co",
+    "ezebet.co"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-18",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "ezebet.com": {
+  "domain": "ezebet.com",
+  "a": [
+   "104.21.94.31",
+   "172.67.218.253"
+  ],
+  "ns": [
+   "megan.ns.cloudflare.com",
+   "todd.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "d72c8706511ff195f3cb88e8bf7614c17dbb385a5d3b908e651c475a391cd608",
+   "san": [
+    "*.ezebet.com",
+    "ezebet.com"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-09",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://ezebet.com/favicon.ico",
+   "sha256": "7c461b002a4c0076a62cffc5dc893870",
+   "bytes": 232502,
+   "mmh3": 864757190
+  }
+ },
+ "ezebet.xyz": {
+  "domain": "ezebet.xyz",
+  "a": [
+   "104.21.45.153",
+   "172.67.216.46"
+  ],
+  "ns": [
+   "leah.ns.cloudflare.com",
+   "rick.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "1d27882d8fa1c7dd075dc7c7165f6a2b98826070e67074c150a889abd4d5da3e",
+   "san": [
+    "*.ezebet.xyz",
+    "ezebet.xyz"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-29",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://ezebet.xyz/favicon.ico",
+   "sha256": "7c461b002a4c0076a62cffc5dc893870",
+   "bytes": 232502,
+   "mmh3": 864757190
+  }
+ },
+ "betberry.net": {
+  "domain": "betberry.net",
+  "a": [
+   "104.21.49.25",
+   "172.67.158.13"
+  ],
+  "ns": [
+   "sydney.ns.cloudflare.com",
+   "trey.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "1ea0da16c25916a2e8ec2a59a4ec3529382c8dd00bd964e47b13d1634343cff3",
+   "san": [
+    "*.betberry.net",
+    "betberry.net"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-03-02",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://betberry.net/favicon.ico",
+   "sha256": "6888149c0132f34fd7fa7040c2738ab1",
+   "bytes": 293698,
+   "mmh3": 407823247
+  }
+ },
+ "bola99.com": {
+  "domain": "bola99.com",
+  "a": [
+   "104.21.82.54",
+   "172.67.196.18"
+  ],
+  "ns": [
+   "elijah.ns.cloudflare.com",
+   "ulla.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "5bcee74e0eae956f6e69f432da54883c5e857de38b8080385088b32482ff5f2b",
+   "san": [
+    "*.bola99.com",
+    "bola99.com"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-08",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "ezebet.gg": {
+  "domain": "ezebet.gg",
+  "a": [
+   "104.21.1.37",
+   "172.67.186.130"
+  ],
+  "ns": [
+   "chris.ns.cloudflare.com",
+   "ryleigh.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "4075726d04578dc432ef861c16d24f1a1902993e289977d83744b1d7314f8c4f",
+   "san": [
+    "*.ezebet.gg",
+    "ezebet.gg"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-07",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "astonbet.app": {
+  "domain": "astonbet.app",
+  "a": [
+   "104.21.50.40",
+   "172.67.200.186"
+  ],
+  "ns": [
+   "leah.ns.cloudflare.com",
+   "rick.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "50d53f44d1a68170da7c4a20581aecc10dc0553d259b6a004e633353d33ace03",
+   "san": [
+    "*.astonbet.app",
+    "astonbet.app"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-26",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://astonbet.app/favicon.ico",
+   "sha256": "4c4a4f0732e52da05b1645231449b40e",
+   "bytes": 200790,
+   "mmh3": -1980603855
+  }
+ },
+ "astonbet.asia": {
+  "domain": "astonbet.asia",
+  "a": [
+   "104.21.73.63",
+   "172.67.188.229"
+  ],
+  "ns": [
+   "bristol.ns.cloudflare.com",
+   "fonzie.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "b50e368430bd9e72d1479730e65414ed2662efa3d27edbe2bc6520c1b6c83fa8",
+   "san": [
+    "*.astonbet.asia",
+    "astonbet.asia"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-10",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://astonbet.asia/favicon.ico",
+   "sha256": "ccb319a2c80c7b41dbf4f7e656e0122c",
+   "bytes": 200794,
+   "mmh3": 780671732
+  }
+ },
+ "astonbet.biz": {
+  "domain": "astonbet.biz",
+  "a": [
+   "104.21.87.22",
+   "172.67.139.191"
+  ],
+  "ns": [
+   "bristol.ns.cloudflare.com",
+   "fonzie.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "1920ebe9ebb3154f10cfce0991bb2ab5957e6d52ee59c3fffea107384020180d",
+   "san": [
+    "*.astonbet.biz",
+    "astonbet.biz"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-29",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://astonbet.biz/favicon.ico",
+   "sha256": "70b28ac3d9e86ae6230a98e877e22f48",
+   "bytes": 200776,
+   "mmh3": 986867519
+  }
+ },
+ "astonbet.cc": {
+  "domain": "astonbet.cc",
+  "a": [
+   "104.21.63.42",
+   "172.67.143.17"
+  ],
+  "ns": [
+   "bristol.ns.cloudflare.com",
+   "fonzie.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "94ce657a33dae21cd215165fd2c1743b55ec3d272f49d7737fffa9f10627cf4e",
+   "san": [
+    "*.astonbet.cc",
+    "astonbet.cc"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-30",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://astonbet.cc/favicon.ico",
+   "sha256": "9002c30d2c9a584cac897f767e4b5d7a",
+   "bytes": 200790,
+   "mmh3": -2119980459
+  }
+ },
+ "astonbet.club": {
+  "domain": "astonbet.club",
+  "a": [
+   "104.21.31.240",
+   "172.67.180.244"
+  ],
+  "ns": [
+   "bristol.ns.cloudflare.com",
+   "fonzie.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "fc163ef5452bb613458d9694dde30b167d997f437283b49025bdf2491c1736a5",
+   "san": [
+    "*.astonbet.club",
+    "astonbet.club"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-30",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://astonbet.club/favicon.ico",
+   "sha256": "a559ad0c89e5481745e2ae7a94e37c34",
+   "bytes": 200776,
+   "mmh3": 1840501528
+  }
+ },
+ "astonbet.co": {
+  "domain": "astonbet.co",
+  "a": [
+   "104.21.36.153",
+   "172.67.196.117"
+  ],
+  "ns": [
+   "bristol.ns.cloudflare.com",
+   "fonzie.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "8e8801ccb3881e5b4a372cc185a79a334f46c89cbd06e26b3a8165d527ed6018",
+   "san": [
+    "*.astonbet.co",
+    "astonbet.co"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-29",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://astonbet.co/favicon.ico",
+   "sha256": "4a6a6009b0c3e3e3faae915f84de9de3",
+   "bytes": 200776,
+   "mmh3": 985830277
+  }
+ },
+ "astonbet.com": {
+  "domain": "astonbet.com",
+  "a": [
+   "104.21.86.190",
+   "172.67.136.26"
+  ],
+  "ns": [
+   "kellen.ns.cloudflare.com",
+   "kenia.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "b56df96971a3727fdf42d59b1661155a6f046b7a9df26acb332aaf5ee909a096",
+   "san": [
+    "*.astonbet.com",
+    "astonbet.com"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-12",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://astonbet.com/favicon.ico",
+   "sha256": "777efe5b67f34c1aaf1ee64c1a7b7dc6",
+   "bytes": 15086,
+   "mmh3": 2005858626
+  }
+ },
+ "astonbet.gg": {
+  "domain": "astonbet.gg",
+  "a": [
+   "104.21.33.223",
+   "172.67.151.21"
+  ],
+  "ns": [
+   "leah.ns.cloudflare.com",
+   "rick.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "280770fd24628f5721acf1a5eaf8de3d2c0d4901315f291850418e4cf4865ebd",
+   "san": [
+    "*.astonbet.gg",
+    "astonbet.gg"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-03",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://astonbet.gg/favicon.ico",
+   "sha256": "081b83a90f0c2d1839da8dc4b903287c",
+   "bytes": 200790,
+   "mmh3": -1909888186
+  }
+ },
+ "astonbet.in": {
+  "domain": "astonbet.in",
+  "a": [
+   "104.21.94.102",
+   "172.67.222.89"
+  ],
+  "ns": [
+   "bristol.ns.cloudflare.com",
+   "fonzie.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "782350e122c063fb6309ef5c29f05f15cb0938c0036cdf32f9b893b288bb6a6e",
+   "san": [
+    "*.astonbet.in",
+    "astonbet.in"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-31",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://astonbet.in/favicon.ico",
+   "sha256": "c416bb51c4c0a239f0c9c37aba5ee76f",
+   "bytes": 200790,
+   "mmh3": 1884152193
+  }
+ },
+ "astonbet.info": {
+  "domain": "astonbet.info",
+  "a": [
+   "104.21.35.30",
+   "172.67.212.75"
+  ],
+  "ns": [
+   "bristol.ns.cloudflare.com",
+   "fonzie.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "9d082c6e45345ff6a5d221c593e92b79e57d8f3267387e3c816388347287bf8d",
+   "san": [
+    "*.astonbet.info",
+    "astonbet.info"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-30",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://astonbet.info/favicon.ico",
+   "sha256": "14222e611155ca75fb51faa090f2ec27",
+   "bytes": 200776,
+   "mmh3": -1640574832
+  }
+ },
+ "astonbet.io": {
+  "domain": "astonbet.io",
+  "a": [
+   "104.21.71.32",
+   "172.67.142.199"
+  ],
+  "ns": [
+   "leah.ns.cloudflare.com",
+   "rick.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "30f30db2a309daa7436d5db0a4bd52986d47ebad12bc877e1592cf600660e60c",
+   "san": [
+    "*.astonbet.io",
+    "astonbet.io"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-13",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://astonbet.io/favicon.ico",
+   "sha256": "cde4d6f572fd5b83c2379897df73cf39",
+   "bytes": 200790,
+   "mmh3": 1885795675
+  }
+ },
+ "astonbet.link": {
+  "domain": "astonbet.link",
+  "a": [
+   "104.21.2.202",
+   "172.67.152.227"
+  ],
+  "ns": [
+   "bristol.ns.cloudflare.com",
+   "fonzie.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "ac2b17b7fb30719297aba669ad07ac039e3f7ef4624c4dc4beb4c427fa48101e",
+   "san": [
+    "*.astonbet.link",
+    "astonbet.link"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-09",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://astonbet.link/favicon.ico",
+   "sha256": "cbb031e1bb87daa9a9e977d3379c6e1e",
+   "bytes": 200798,
+   "mmh3": -1319802860
+  }
+ },
+ "astonbet.live": {
+  "domain": "astonbet.live",
+  "a": [
+   "104.21.8.220",
+   "172.67.140.73"
+  ],
+  "ns": [
+   "leah.ns.cloudflare.com",
+   "rick.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "81a64a9519e5fe7cd9976aa257292aabcc5166206ae31e6f0ea6606331835178",
+   "san": [
+    "*.astonbet.live",
+    "astonbet.live"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-01",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://astonbet.live/favicon.ico",
+   "sha256": "fa8e84dae652aeb7ef6a3bb8d1d4238f",
+   "bytes": 200776,
+   "mmh3": 1530622108
+  }
+ },
+ "astonbet.me": {
+  "domain": "astonbet.me",
+  "a": [
+   "104.21.8.62",
+   "172.67.138.157"
+  ],
+  "ns": [
+   "bristol.ns.cloudflare.com",
+   "fonzie.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "a5dcaabb9b30830637cc8865778b975406688bd560bc4dc9165b3d200f9fc33f",
+   "san": [
+    "*.astonbet.me",
+    "astonbet.me"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-21",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://astonbet.me/favicon.ico",
+   "sha256": "f5c982bf344cd7db434c5f669658dccf",
+   "bytes": 200776,
+   "mmh3": -1916997903
+  }
+ },
+ "astonbet.net": {
+  "domain": "astonbet.net",
+  "a": [
+   "104.21.41.12",
+   "172.67.158.216"
+  ],
+  "ns": [
+   "bristol.ns.cloudflare.com",
+   "fonzie.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "d1787af5a4f5a41ac93c49d910bb9aeb48e2ee13205b9f87bc087fd2bd43e5f7",
+   "san": [
+    "*.astonbet.net",
+    "astonbet.net"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-30",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://astonbet.net/favicon.ico",
+   "sha256": "208b94928e1ee490622e03e1c96b3608",
+   "bytes": 200776,
+   "mmh3": 893488002
+  }
+ },
+ "astonbet.online": {
+  "domain": "astonbet.online",
+  "a": [
+   "104.21.6.248",
+   "172.67.135.131"
+  ],
+  "ns": [
+   "leah.ns.cloudflare.com",
+   "rick.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "d6939280877df48b7e0f25eb47562d260409ed4617f346b4d4bd7da37ed1bdc9",
+   "san": [
+    "*.astonbet.online",
+    "astonbet.online"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-04",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://astonbet.online/favicon.ico",
+   "sha256": "fdeff4392d970fe73f29d9d6979503c4",
+   "bytes": 200776,
+   "mmh3": 792552278
+  }
+ },
+ "astonbet.org": {
+  "domain": "astonbet.org",
+  "a": [
+   "104.21.34.63",
+   "172.67.199.17"
+  ],
+  "ns": [
+   "bristol.ns.cloudflare.com",
+   "fonzie.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "4e9debc8b535e3cd52e959d69d7755454583050234e10b4900d230ee213e3154",
+   "san": [
+    "*.astonbet.org",
+    "astonbet.org"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-12",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://astonbet.org/favicon.ico",
+   "sha256": "6dcdf7e004d6b4b5e2a2a745cbbb14ab",
+   "bytes": 200776,
+   "mmh3": -2099498152
+  }
+ },
+ "astonbet.pro": {
+  "domain": "astonbet.pro",
+  "a": [
+   "104.21.90.149",
+   "172.67.157.221"
+  ],
+  "ns": [
+   "bristol.ns.cloudflare.com",
+   "fonzie.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "4b5948a66b8b872bb0a40f1c7d19c4b7c41e0f3ece479e178ba72570942de88b",
+   "san": [
+    "*.astonbet.pro",
+    "astonbet.pro"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-01",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://astonbet.pro/favicon.ico",
+   "sha256": "32a30c50c1a9b39dde0e206d5f35721e",
+   "bytes": 200776,
+   "mmh3": 570707408
+  }
+ },
+ "astonbet.vip": {
+  "domain": "astonbet.vip",
+  "a": [
+   "104.21.91.169",
+   "172.67.175.206"
+  ],
+  "ns": [
+   "bristol.ns.cloudflare.com",
+   "fonzie.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "9bf3823631c0df5610009f4b4b9c39527bc0d30600b1b9298682d648c081fdc1",
+   "san": [
+    "*.astonbet.vip",
+    "astonbet.vip"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-31",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://astonbet.vip/favicon.ico",
+   "sha256": "686c0774e0021686ab1e25d539016ca8",
+   "bytes": 200776,
+   "mmh3": 1036164
+  }
+ },
+ "astonbet.win": {
+  "domain": "astonbet.win",
+  "a": [
+   "104.21.28.7",
+   "172.67.170.32"
+  ],
+  "ns": [
+   "bristol.ns.cloudflare.com",
+   "fonzie.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "2080be7d50921b26aab85f2fc8f1bfa626b2abf892007aa7aff91a1334269a8f",
+   "san": [
+    "*.astonbet.win",
+    "astonbet.win"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-30",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://astonbet.win/favicon.ico",
+   "sha256": "059621eff68e0b71cb9ce39e3cd6c815",
+   "bytes": 200776,
+   "mmh3": -554538411
+  }
+ },
+ "astonbet.xyz": {
+  "domain": "astonbet.xyz",
+  "a": [
+   "104.21.95.100",
+   "172.67.144.70"
+  ],
+  "ns": [
+   "bristol.ns.cloudflare.com",
+   "fonzie.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "426d21aaf428b9de02af30c24ad3139c063b1383f077bd575881444e5c9c64b2",
+   "san": [
+    "*.astonbet.xyz",
+    "astonbet.xyz"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-30",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://astonbet.xyz/favicon.ico",
+   "sha256": "356c06c19e04cdc16dcf18cb9b1130a9",
+   "bytes": 200776,
+   "mmh3": -1563876714
+  }
+ },
+ "mabosway.co": {
+  "domain": "mabosway.co",
+  "a": [
+   "104.21.29.158",
+   "172.67.149.112"
+  ],
+  "ns": [
+   "henrik.ns.cloudflare.com",
+   "sonia.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "8597b1ff997f02aafaa7d82a10810184ea0ab8e098be7b472737845c43b0cf69",
+   "san": [
+    "*.mabosway.co",
+    "mabosway.co"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-18",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://mabosway.co/favicon.ico",
+   "sha256": "2bbe0a1984d0fc3acbabd250f989b26a",
+   "bytes": 524697,
+   "mmh3": 1491362632
+  }
+ },
+ "slotking69.com": {
+  "domain": "slotking69.com",
+  "a": [
+   "45.194.53.26",
+   "45.194.53.52"
+  ],
+  "ns": [
+   "nile.ns.cloudflare.com",
+   "sasha.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "656f5e472751c3ca3d6b11f2bd0c3cb49afc61e6dbcd8ae45222adc1ba55f88b",
+   "san": [
+    "*.slotking69.com",
+    "slotking69.com"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-16",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "slotking69.org": {
+  "domain": "slotking69.org",
+  "a": [
+   "97.74.94.118"
+  ],
+  "ns": [
+   "ns1.misteri88390.com",
+   "ns2.misteri88390.com"
+  ],
+  "cert": {
+   "err": "timed out"
+  },
+  "favicon": {}
+ },
+ "toyoslot.biz": {
+  "domain": "toyoslot.biz",
+  "a": [
+   "104.21.53.82",
+   "172.67.210.180"
+  ],
+  "ns": [
+   "leah.ns.cloudflare.com",
+   "rick.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "46b42fb715c760a45656fb9bfb0b389fe5aa6d5a08dc026b0b6a683cafe4a6da",
+   "san": [
+    "*.toyoslot.biz",
+    "toyoslot.biz"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-06",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://toyoslot.biz/favicon.ico",
+   "sha256": "06cb1fa7c2d91358a50c16e68a5b868d",
+   "bytes": 55257,
+   "mmh3": 685037987
+  }
+ },
+ "toyoslot.cc": {
+  "domain": "toyoslot.cc",
+  "a": [
+   "104.21.14.147",
+   "172.67.159.177"
+  ],
+  "ns": [
+   "leah.ns.cloudflare.com",
+   "rick.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "bf64fdba0c8f5e2535d63a17366c05b04d5fd38872b6b02c6e51a1550f69f7ef",
+   "san": [
+    "*.toyoslot.cc",
+    "toyoslot.cc"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-18",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://toyoslot.cc/favicon.ico",
+   "sha256": "99ef583e6736383a906e54abc8842390",
+   "bytes": 55257,
+   "mmh3": 311624405
+  }
+ },
+ "toyoslot.club": {
+  "domain": "toyoslot.club",
+  "a": [
+   "104.21.20.185",
+   "172.67.194.15"
+  ],
+  "ns": [
+   "leah.ns.cloudflare.com",
+   "rick.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "a348254469cd67c7b5dc8619731ed48bff12d01a40382d5697e26fe8335ef232",
+   "san": [
+    "*.toyoslot.club",
+    "toyoslot.club"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-14",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://toyoslot.club/favicon.ico",
+   "sha256": "f7011ba6241db83dab7ce662e4bb00b3",
+   "bytes": 55257,
+   "mmh3": -1669095163
+  }
+ },
+ "toyoslot.info": {
+  "domain": "toyoslot.info",
+  "a": [
+   "104.21.31.190",
+   "172.67.179.152"
+  ],
+  "ns": [
+   "blakely.ns.cloudflare.com",
+   "peyton.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "282f92ff2789fcea959bb4a640987dd440907c08cf832503c1522f4e6cfd883c",
+   "san": [
+    "*.toyoslot.info",
+    "toyoslot.info"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-19",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "toyoslot.net": {
+  "domain": "toyoslot.net",
+  "a": [
+   "104.21.60.163",
+   "172.67.198.35"
+  ],
+  "ns": [
+   "leah.ns.cloudflare.com",
+   "rick.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "4905dff5cbd34c3d2353a08244e033d8d4b7b2ed2c72b56f15bf5441c795b706",
+   "san": [
+    "*.toyoslot.net",
+    "toyoslot.net"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-05",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://toyoslot.net/favicon.ico",
+   "sha256": "d7f048315e004bb5734a581a16acec9e",
+   "bytes": 55257,
+   "mmh3": -1101206950
+  }
+ },
+ "toyoslot.org": {
+  "domain": "toyoslot.org",
+  "a": [
+   "104.21.17.120",
+   "172.67.176.189"
+  ],
+  "ns": [
+   "jermaine.ns.cloudflare.com",
+   "rosa.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "d13970a513683afa50473719be9f770608e669bf96641f44456b81c4ea62882b",
+   "san": [
+    "*.toyoslot.org",
+    "toyoslot.org"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-17",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://toyoslot.org/favicon.ico",
+   "sha256": "e2d86f25f049413b6549bef67efa87cb",
+   "bytes": 55257,
+   "mmh3": 820375857
+  }
+ },
+ "toyoslot.xyz": {
+  "domain": "toyoslot.xyz",
+  "a": [
+   "104.21.96.95",
+   "172.67.176.73"
+  ],
+  "ns": [
+   "blakely.ns.cloudflare.com",
+   "peyton.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "4d972fa4b50b674fb2bec340c83c304afa2e16273e18e36b7015006aa6988545",
+   "san": [
+    "*.toyoslot.xyz",
+    "toyoslot.xyz"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-12",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "depoxito.org": {
+  "domain": "depoxito.org",
+  "a": [
+   "104.21.10.183",
+   "172.67.190.200"
+  ],
+  "ns": [
+   "henrik.ns.cloudflare.com",
+   "sonia.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "232928115ede4729f7d28c816ac785b5ed960bcc4fa78f78413da75642c6fa54",
+   "san": [
+    "*.depoxito.org",
+    "depoxito.org"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-01-26",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://depoxito.org/favicon.ico",
+   "sha256": "6911e6c24018f5382778739ae3bbc879",
+   "bytes": 607328,
+   "mmh3": 780494835
+  }
+ },
+ "goodbola.biz": {
+  "domain": "goodbola.biz",
+  "a": [
+   "104.21.66.25",
+   "172.67.199.48"
+  ],
+  "ns": [
+   "carter.ns.cloudflare.com",
+   "hera.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "4d941f257969c13665e7ac663f7cb6710cab766f5b732e37faa7a93a1cd34fc1",
+   "san": [
+    "*.goodbola.biz",
+    "goodbola.biz"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-12",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://goodbola.biz/favicon.ico",
+   "sha256": "80dbe65bcfba8cfc446d8c0a587d8a78",
+   "bytes": 293,
+   "mmh3": -608935957
+  }
+ },
+ "mabosbet.co": {
+  "domain": "mabosbet.co",
+  "a": [
+   "104.21.19.11",
+   "172.67.184.110"
+  ],
+  "ns": [
+   "maxine.ns.cloudflare.com",
+   "tim.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "4c9ee481495d90e9f180fa6d9d15d428957515b9075e96696526094cbd219455",
+   "san": [
+    "*.mabosbet.co",
+    "mabosbet.co"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-14",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://mabosbet.co/favicon.ico",
+   "sha256": "511322e038f5efe8d3ebcb316f95f52b",
+   "bytes": 488778,
+   "mmh3": 1885330974
+  }
+ },
+ "mabosbet.net": {
+  "domain": "mabosbet.net",
+  "a": [
+   "104.21.14.80",
+   "172.67.202.169"
+  ],
+  "ns": [
+   "destiny.ns.cloudflare.com",
+   "theo.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "2891b8619892732b70ff81475d94f193cf86b3dd7d11391757676f6fb156ef66",
+   "san": [
+    "*.mabosbet.net",
+    "mabosbet.net"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-14",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://mabosbet.net/favicon.ico",
+   "sha256": "7b50bad2ba7d513a3063cd08130e74ba",
+   "bytes": 729648,
+   "mmh3": 1413623868
+  }
+ },
+ "mabosway.pro": {
+  "domain": "mabosway.pro",
+  "a": [
+   "104.21.16.176",
+   "172.67.214.230"
+  ],
+  "ns": [
+   "aurora.ns.cloudflare.com",
+   "hunts.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "9841d421a7d4925f14a43e642d7ee6f376f6a7e185fe38caad86f99ddd52b72c",
+   "san": [
+    "*.mabosway.pro",
+    "mabosway.pro"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-19",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "bet2slot.xyz": {
+  "domain": "bet2slot.xyz",
+  "a": [
+   "103.21.220.130"
+  ],
+  "ns": [
+   "ns1.bet2slot.xyz",
+   "ns2.bet2slot.xyz"
+  ],
+  "cert": {
+   "sha256": "1673b809fbc2a9ec91af50f082092fd32a49ba1705dfdc44c066472cf82dd7c6",
+   "san": [
+    "*.bet2slot.xyz",
+    "bet2slot.xyz"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YR1"
+   },
+   "not_after": "2027-02-16",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "iconwin.bet": {
+  "domain": "iconwin.bet",
+  "a": [
+   "104.21.40.91",
+   "172.67.183.71"
+  ],
+  "ns": [
+   "ophelia.ns.cloudflare.com",
+   "tom.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "37d722efd143918779f8bc6013dae8323b57df6bbe71ad60f85958c590431244",
+   "san": [
+    "*.iconwin.bet",
+    "iconwin.bet"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-19",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://iconwin.bet/favicon.ico",
+   "sha256": "359d5cfa3bc21e9d4707f18f54a21db2",
+   "bytes": 13106,
+   "mmh3": -1592318227
+  }
+ },
+ "maha168.pro": {
+  "domain": "maha168.pro",
+  "a": [
+   "104.21.34.52",
+   "172.67.198.141"
+  ],
+  "ns": [
+   "lovisa.ns.cloudflare.com",
+   "rudy.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "ae5d1e98a58cb72c0f1f6980600041bd8e4a769d963dd425a26b4c8fdbdbeb2c",
+   "san": [
+    "*.maha168.pro",
+    "maha168.pro"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-05",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://maha168.pro/favicon.ico",
+   "sha256": "0dcb9b193b01ce49bbdf90510c6bee4b",
+   "bytes": 19450,
+   "mmh3": 46755745
+  }
+ },
+ "nusabet.vip": {
+  "domain": "nusabet.vip",
+  "a": [
+   "104.21.79.46",
+   "172.67.141.240"
+  ],
+  "ns": [
+   "alexa.ns.cloudflare.com",
+   "malcolm.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "799c99f53cebd021b8039229a0941f32d627e99cdc20b1a072e7a71bc8b7d20b",
+   "san": [
+    "*.nusabet.vip",
+    "nusabet.vip"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-01-15",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "supraslot.fun": {
+  "domain": "supraslot.fun",
+  "a": [
+   "104.21.36.242",
+   "172.67.201.96"
+  ],
+  "ns": [
+   "magali.ns.cloudflare.com",
+   "nero.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "6979f496a74cfb15441218d1579a42442145e1d01f934b5fd720df8c20981eb5",
+   "san": [
+    "*.supraslot.fun",
+    "supraslot.fun"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-24",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "supraslot.im": {
+  "domain": "supraslot.im",
+  "a": [
+   "104.21.55.211",
+   "172.67.173.38"
+  ],
+  "ns": [
+   "mary.ns.cloudflare.com",
+   "ram.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "cf6166460e299f327ef0dab909a8a03fc410d7e20ae784a19c85a676d18eea4c",
+   "san": [
+    "*.supraslot.im",
+    "supraslot.im"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-24",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://supraslot.im/favicon.ico",
+   "sha256": "2b53e39e38777d62209401f29fe93e5b",
+   "bytes": 107123,
+   "mmh3": 1694752453
+  }
+ },
+ "togel86.app": {
+  "domain": "togel86.app",
+  "a": [
+   "104.21.9.151",
+   "172.67.160.51"
+  ],
+  "ns": [
+   "selah.ns.cloudflare.com",
+   "zahir.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "e8802f6818fd55418a1131079fd5e3214cce564b0db30ca0547642e5a1ed7e8e",
+   "san": [
+    "*.togel86.app",
+    "togel86.app"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-18",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://togel86.app/favicon.ico",
+   "sha256": "373830fea522535a88aa2dba0754762d",
+   "bytes": 14874,
+   "mmh3": -1795114188
+  }
+ },
+ "userslot.co": {
+  "domain": "userslot.co",
+  "a": [
+   "104.21.23.158",
+   "172.67.212.78"
+  ],
+  "ns": [
+   "adaline.ns.cloudflare.com",
+   "tanner.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "3fe972cfd7cd6b0dc82ffe2470ee944a7a62b6c511083a5101020737dc18420e",
+   "san": [
+    "*.userslot.co",
+    "userslot.co"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-14",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "userslot.org": {
+  "domain": "userslot.org",
+  "a": [
+   "104.21.23.208",
+   "172.67.213.164"
+  ],
+  "ns": [
+   "henrik.ns.cloudflare.com",
+   "sonia.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "8374acf6fdcb57ca11bd605197880f11972ebe5084099952d66f2e04691879b7",
+   "san": [
+    "*.userslot.org",
+    "userslot.org"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-08",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "aoncash.win": {
+  "domain": "aoncash.win",
+  "a": [
+   "104.21.73.43",
+   "172.67.140.31"
+  ],
+  "ns": [
+   "lovisa.ns.cloudflare.com",
+   "rudy.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "3bb4dc63cb224553ff890aafcb2d372ffaae9c9428f2c6e82b9b885c22a8fc09",
+   "san": [
+    "*.aoncash.win",
+    "aoncash.win"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-05",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://aoncash.win/favicon.ico",
+   "sha256": "dbae4bf9afe1857570a754d593837c0d",
+   "bytes": 14965,
+   "mmh3": 196523794
+  }
+ },
+ "bandar55.asia": {
+  "domain": "bandar55.asia",
+  "a": [
+   "104.21.57.96",
+   "172.67.162.236"
+  ],
+  "ns": [
+   "mary.ns.cloudflare.com",
+   "ram.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "efe824fa554b976f60e99d352248c68b93a4e7bb4cd23d017c69683cc63b86f8",
+   "san": [
+    "*.bandar55.asia",
+    "bandar55.asia"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-22",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://bandar55.asia/favicon.ico",
+   "sha256": "a82bff1b88aafd725236997eb7a9613a",
+   "bytes": 165111,
+   "mmh3": -39411674
+  }
+ },
+ "betberry.com": {
+  "domain": "betberry.com",
+  "a": [
+   "104.21.22.45",
+   "172.67.202.167"
+  ],
+  "ns": [
+   "sydney.ns.cloudflare.com",
+   "trey.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "091403f17465346812ac900819c571ee839942b01e9c5924fac2470f44e864c3",
+   "san": [
+    "*.betberry.com",
+    "betberry.com"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-06",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://betberry.com/favicon.ico",
+   "sha256": "f0ff685abd776cfcd386319824b21bd2",
+   "bytes": 762751,
+   "mmh3": 56312850
+  }
+ },
+ "depo168.app": {
+  "domain": "depo168.app",
+  "a": [
+   "104.21.31.127",
+   "172.67.176.134"
+  ],
+  "ns": [
+   "ophelia.ns.cloudflare.com",
+   "tom.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "5a1fd83e06723818ccc3d9c345c34708edff9d568c2cf51a9ba8b48acdf0f1d0",
+   "san": [
+    "*.depo168.app",
+    "depo168.app"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-19",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://depo168.app/favicon.ico",
+   "sha256": "c5698883fed3e54e7f15b851dffe7684",
+   "bytes": 13697,
+   "mmh3": -650218043
+  }
+ },
+ "depo168.com": {
+  "domain": "depo168.com",
+  "a": [
+   "104.21.35.57",
+   "172.67.214.28"
+  ],
+  "ns": [
+   "sydney.ns.cloudflare.com",
+   "trey.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "e15848e888a697d316687f2f3f7f567272749ec72b4027ced394239325f33962",
+   "san": [
+    "*.depo168.com",
+    "depo168.com"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-11",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "depoxito.app": {
+  "domain": "depoxito.app",
+  "a": [
+   "104.21.22.87",
+   "172.67.203.194"
+  ],
+  "ns": [
+   "ophelia.ns.cloudflare.com",
+   "tom.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "9a12cb54d15c4900c6f95fe40aea40ded7d46d233d684d0fb71b21c65c547872",
+   "san": [
+    "*.depoxito.app",
+    "depoxito.app"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-18",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://depoxito.app/favicon.ico",
+   "sha256": "3629d04b58befb3b039ffdfb0ceb220e",
+   "bytes": 12009,
+   "mmh3": -433556343
+  }
+ },
+ "depoxito.cc": {
+  "domain": "depoxito.cc",
+  "a": [
+   "104.21.63.54",
+   "172.67.169.247"
+  ],
+  "ns": [
+   "henrik.ns.cloudflare.com",
+   "sonia.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "f1dd425ccdadc36810341d1acd37c222788ba39af40593060357954f885bd83e",
+   "san": [
+    "*.depoxito.cc",
+    "depoxito.cc"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-16",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://depoxito.cc/favicon.ico",
+   "sha256": "b18aa42f8a52ab595aa241568624648c",
+   "bytes": 680863,
+   "mmh3": -1663788168
+  }
+ },
+ "hobi188.app": {
+  "domain": "hobi188.app",
+  "a": [
+   "104.21.3.42",
+   "172.67.130.56"
+  ],
+  "ns": [
+   "carl.ns.cloudflare.com",
+   "pam.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "9c2f689a658ac8a95acd5812f2dbd020ad07198c05a93779d6c55debd8451518",
+   "san": [
+    "*.hobi188.app",
+    "hobi188.app"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-18",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://hobi188.app/favicon.ico",
+   "sha256": "9235d23578962f337f98470710dff090",
+   "bytes": 11345,
+   "mmh3": 958881721
+  }
+ },
+ "interwin.me": {
+  "domain": "interwin.me",
+  "a": [
+   "104.21.65.117",
+   "172.67.190.23"
+  ],
+  "ns": [
+   "bailey.ns.cloudflare.com",
+   "terin.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "bcf173c4ef4602384a38ceac99299aae29affa796fb436629382d8c3f71514b7",
+   "san": [
+    "*.interwin.me",
+    "interwin.me"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-03-01",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "interwin.one": {
+  "domain": "interwin.one",
+  "a": [
+   "104.21.40.133",
+   "172.67.151.244"
+  ],
+  "ns": [
+   "karl.ns.cloudflare.com",
+   "paislee.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "b246ed0633bce3d55fd0b8988d2e43c7be63edfcb4974acc98f0f57190acba97",
+   "san": [
+    "*.interwin.one",
+    "interwin.one"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-02",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "mabosway.com": {
+  "domain": "mabosway.com",
+  "a": [
+   "104.21.73.76",
+   "172.67.189.19"
+  ],
+  "ns": [
+   "harley.ns.cloudflare.com",
+   "hope.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "45192e6dfb65c89948081feeb6074a6ae564287b2b15a82af56d8eb24bc5d0e6",
+   "san": [
+    "*.mabosway.com",
+    "mabosway.com"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-01-21",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "maha168.biz": {
+  "domain": "maha168.biz",
+  "a": [
+   "104.21.78.130",
+   "172.67.221.198"
+  ],
+  "ns": [
+   "sydney.ns.cloudflare.com",
+   "trey.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "73915a1b11f044c9058396d65702b8c8dbba706f6604e28d3ff7ced240fb5075",
+   "san": [
+    "*.maha168.biz",
+    "maha168.biz"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-10",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://maha168.biz/favicon.ico",
+   "sha256": "e3ae2491bff76e3582102ba174bfc4dd",
+   "bytes": 107410,
+   "mmh3": -1391449933
+  }
+ },
+ "maha168.one": {
+  "domain": "maha168.one",
+  "a": [
+   "104.21.9.144",
+   "172.67.160.144"
+  ],
+  "ns": [
+   "bayan.ns.cloudflare.com",
+   "pat.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "bd23691f587a4daea04dc10cddba7d9db4021288d08449be2ec4766f49d424b7",
+   "san": [
+    "*.maha168.one",
+    "maha168.one"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-29",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "maha168.online": {
+  "domain": "maha168.online",
+  "a": [
+   "104.21.9.63",
+   "172.67.159.48"
+  ],
+  "ns": [
+   "destiny.ns.cloudflare.com",
+   "theo.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "c87606916b78865c4c6cbdc4613b473e1019cc59e8310611b29c8077be4c3cba",
+   "san": [
+    "*.maha168.online",
+    "maha168.online"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-01",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://maha168.online/favicon.ico",
+   "sha256": "1d17a49118365c26cb32882b19572957",
+   "bytes": 310287,
+   "mmh3": -1988212635
+  }
+ },
+ "nusabet.club": {
+  "domain": "nusabet.club",
+  "a": [
+   "104.21.53.107",
+   "172.67.212.5"
+  ],
+  "ns": [
+   "ashton.ns.cloudflare.com",
+   "davina.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "ad95608d6cf5949f450c0676cdf4e32b4b4ecbb33deb88a548a712a1d56bde07",
+   "san": [
+    "*.nusabet.club",
+    "nusabet.club"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-01-31",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://nusabet.club/favicon.ico",
+   "sha256": "00b74b6b7f2ac00317aae7ddb3fa18e9",
+   "bytes": 44134,
+   "mmh3": -562350110
+  }
+ },
+ "oribet.site": {
+  "domain": "oribet.site",
+  "a": [
+   "104.21.60.242",
+   "172.67.202.199"
+  ],
+  "ns": [
+   "garret.ns.cloudflare.com",
+   "teresa.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "af534843ec1055016135b4472a0f26a5c8a0b89c2cdeb3335d216a7507eb1518",
+   "san": [
+    "*.oribet.site",
+    "oribet.site"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-11",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://oribet.site/favicon.ico",
+   "sha256": "724cc285d8bba5aa5d2ace3209be237c",
+   "bytes": 7788,
+   "mmh3": 1156760420
+  }
+ },
+ "purislot.lol": {
+  "domain": "purislot.lol",
+  "a": [
+   "104.21.49.137",
+   "172.67.163.129"
+  ],
+  "ns": [
+   "destiny.ns.cloudflare.com",
+   "lochlan.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "3ff475f6cfee5cc4bb4b945822b1fff5244ae5a3b76e6529080e9858efe9a241",
+   "san": [
+    "*.purislot.lol",
+    "purislot.lol"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-01-31",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://purislot.lol/favicon.ico",
+   "sha256": "f2f7e848420c8a8fa15b10e7e25220a3",
+   "bytes": 38777,
+   "mmh3": -1957952638
+  }
+ },
+ "royalslot.club": {
+  "domain": "royalslot.club",
+  "a": [
+   "104.21.79.14",
+   "172.67.168.177"
+  ],
+  "ns": [
+   "grace.ns.cloudflare.com",
+   "ryan.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "12fc27674a1b87a6b99ffe3a352736f5b5e97e7ea89fa2b75d7326fe207da888",
+   "san": [
+    "*.royalslot.club",
+    "royalslot.club"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-10",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://royalslot.club/favicon.ico",
+   "sha256": "036b570d79d3eb9384ee2f210e1300fe",
+   "bytes": 7970,
+   "mmh3": 1568049076
+  }
+ },
+ "togel86.bet": {
+  "domain": "togel86.bet",
+  "a": [
+   "104.21.38.150",
+   "172.67.223.234"
+  ],
+  "ns": [
+   "selah.ns.cloudflare.com",
+   "zahir.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "ec8a9f33e4fe292b2b8230a6ebce84f5a879b9e170e7eadc00e5b4942e1c5bfe",
+   "san": [
+    "*.togel86.bet",
+    "togel86.bet"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-19",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://togel86.bet/favicon.ico",
+   "sha256": "57b215bf65e1e8f0ee8518f5640f66da",
+   "bytes": 13710,
+   "mmh3": -722527024
+  }
+ },
+ "toyoslot.app": {
+  "domain": "toyoslot.app",
+  "a": [
+   "104.21.85.130",
+   "172.67.206.45"
+  ],
+  "ns": [
+   "carl.ns.cloudflare.com",
+   "pam.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "4703b77c821997c8af6f5c2386aec87226c983e67e4199a4d1de880ab61f56ed",
+   "san": [
+    "*.toyoslot.app",
+    "toyoslot.app"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-18",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://toyoslot.app/favicon.ico",
+   "sha256": "0dc0dbeccea210651bbbe73aeeb2380f",
+   "bytes": 12196,
+   "mmh3": 191454625
+  }
+ },
+ "toyoslot.bet": {
+  "domain": "toyoslot.bet",
+  "a": [
+   "104.21.10.85",
+   "172.67.162.189"
+  ],
+  "ns": [
+   "ophelia.ns.cloudflare.com",
+   "tom.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "c9d2d16558460a12bb28c0f5213a2fab31aeb5ccb7cea7b30ec2952700133d2e",
+   "san": [
+    "*.toyoslot.bet",
+    "toyoslot.bet"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-18",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://toyoslot.bet/favicon.ico",
+   "sha256": "100075fc50282534e9da739dd21b4ca4",
+   "bytes": 14049,
+   "mmh3": -1342272891
+  }
+ },
+ "userslot.bet": {
+  "domain": "userslot.bet",
+  "a": [
+   "104.21.74.179",
+   "172.67.160.237"
+  ],
+  "ns": [
+   "ophelia.ns.cloudflare.com",
+   "tom.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "88e13ff6c85a2d188a4a9d75e83854abed523c44a713b8edcff6bed2ad8a176c",
+   "san": [
+    "*.userslot.bet",
+    "userslot.bet"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-18",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://userslot.bet/favicon.ico",
+   "sha256": "7acfe308837a307fc256443f57571121",
+   "bytes": 12949,
+   "mmh3": 474547389
+  }
+ },
+ "aoncash.fun": {
+  "domain": "aoncash.fun",
+  "a": [
+   "104.21.24.126",
+   "172.67.218.203"
+  ],
+  "ns": [
+   "garret.ns.cloudflare.com",
+   "teresa.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "672ff85bf54e0831b45fd629d15da80ccf959ecc35477a6dd78748848ef7bfe6",
+   "san": [
+    "*.aoncash.fun",
+    "aoncash.fun"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-03-04",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://aoncash.fun/favicon.ico",
+   "sha256": "13a32de2d006d8792c9bfecc98fc3ae4",
+   "bytes": 11461,
+   "mmh3": 1826625
+  }
+ },
+ "bandar55.club": {
+  "domain": "bandar55.club",
+  "a": [
+   "104.21.12.215",
+   "172.67.167.185"
+  ],
+  "ns": [
+   "julio.ns.cloudflare.com",
+   "magdalena.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "932744fb1ac0afb39e27a22d13201e7226999878b68e308fb45596b9f8afd24c",
+   "san": [
+    "*.bandar55.club",
+    "bandar55.club"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-26",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://bandar55.club/favicon.ico",
+   "sha256": "154272c8b3569ad6882454e5abacb54f",
+   "bytes": 9149,
+   "mmh3": 1473840078
+  }
+ },
+ "bandar55.net": {
+  "domain": "bandar55.net",
+  "a": [
+   "104.21.27.120",
+   "172.67.169.69"
+  ],
+  "ns": [
+   "adelaide.ns.cloudflare.com",
+   "odin.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "9ea57c1a98fe7980daad86d36ef3e758cdb94253cb8867553f933a2e7151ef15",
+   "san": [
+    "*.bandar55.net",
+    "bandar55.net"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-03-01",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://bandar55.net/favicon.ico",
+   "sha256": "f3f9be26d440a79a5dbd5d6f304a655e",
+   "bytes": 829982,
+   "mmh3": 307701556
+  }
+ },
+ "betberry.club": {
+  "domain": "betberry.club",
+  "a": [
+   "104.21.94.13",
+   "172.67.218.54"
+  ],
+  "ns": [
+   "garret.ns.cloudflare.com",
+   "teresa.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "8c36e1cc6cf389f12e642df52d3f9e13a05857decaa28bf7000a021d57dc05cb",
+   "san": [
+    "*.betberry.club",
+    "betberry.club"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-19",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://betberry.club/favicon.ico",
+   "sha256": "53e055e21de5a311f7a1ac47b683fd43",
+   "bytes": 6922,
+   "mmh3": -106183171
+  }
+ },
+ "ezebet.today": {
+  "domain": "ezebet.today",
+  "a": [
+   "104.21.94.90",
+   "172.67.221.150"
+  ],
+  "ns": [
+   "cora.ns.cloudflare.com",
+   "harvey.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "4734db238bbf7c5bd5105d4b17153a21588e2e5fdaef13d78247f2dcb142a240",
+   "san": [
+    "*.ezebet.today",
+    "ezebet.today"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-10",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://ezebet.today/favicon.ico",
+   "sha256": "2edbabd9f8151742283b43a25cd278d2",
+   "bytes": 6901,
+   "mmh3": -1644293154
+  }
+ },
+ "hokbet.bet": {
+  "domain": "hokbet.bet",
+  "a": [
+   "104.21.4.30",
+   "172.67.131.151"
+  ],
+  "ns": [
+   "ophelia.ns.cloudflare.com",
+   "tom.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "ac87d8b3b682c914c05e16f687f16dcb4bc505f63e4a10c4b15d2583477b031a",
+   "san": [
+    "*.hokbet.bet",
+    "hokbet.bet"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-18",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://hokbet.bet/favicon.ico",
+   "sha256": "79fa5656533b72c95690701aa04853ad",
+   "bytes": 12198,
+   "mmh3": 506779394
+  }
+ },
+ "hokbet.win": {
+  "domain": "hokbet.win",
+  "a": [
+   "104.21.87.191",
+   "172.67.145.178"
+  ],
+  "ns": [
+   "lovisa.ns.cloudflare.com",
+   "rudy.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "6cd4bc302644fa23a998eb5877f70ec63b4a7d0bde16f05e296c600a658d6151",
+   "san": [
+    "*.hokbet.win",
+    "hokbet.win"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-25",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "interwin.im": {
+  "domain": "interwin.im",
+  "a": [
+   "104.21.62.122",
+   "172.67.223.135"
+  ],
+  "ns": [
+   "garret.ns.cloudflare.com",
+   "teresa.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "94e37a31c219682f2134c49658ede7610f38893f05aa9c08be1c11f817ee1888",
+   "san": [
+    "*.interwin.im",
+    "interwin.im"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-03-05",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://interwin.im/favicon.ico",
+   "sha256": "baccaed53b53cc68b52facbe737d9571",
+   "bytes": 18004,
+   "mmh3": -1205507891
+  }
+ },
+ "interwin.info": {
+  "domain": "interwin.info",
+  "a": [
+   "104.21.24.94",
+   "172.67.218.37"
+  ],
+  "ns": [
+   "jewel.ns.cloudflare.com",
+   "yahir.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "18cd71e9adc78b0eb25a2003fb55c804f827a2cf57d11629114d707881b6beb0",
+   "san": [
+    "*.interwin.info",
+    "interwin.info"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-19",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "interwin.today": {
+  "domain": "interwin.today",
+  "a": [
+   "104.21.78.109",
+   "172.67.220.98"
+  ],
+  "ns": [
+   "jewel.ns.cloudflare.com",
+   "yahir.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "9c86872a1e023a8912d101f41919316dcfea70b43dcd034e443a8dfe232641d0",
+   "san": [
+    "*.interwin.today",
+    "interwin.today"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-15",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "mabosbet.com": {
+  "domain": "mabosbet.com",
+  "a": [
+   "104.21.17.11",
+   "172.67.218.92"
+  ],
+  "ns": [
+   "maxine.ns.cloudflare.com",
+   "tim.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "96f00a0d959b868c5b61300173686bfe385b60aac60e0d0983efe05c5afa8a92",
+   "san": [
+    "*.mabosbet.com",
+    "mabosbet.com"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-01-27",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "maha168.fun": {
+  "domain": "maha168.fun",
+  "a": [
+   "104.21.66.35",
+   "172.67.155.216"
+  ],
+  "ns": [
+   "garret.ns.cloudflare.com",
+   "teresa.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "6bfbae5e20c67353cd3d2b4525652a4488e81815af211a09a3a3c69af38acf9c",
+   "san": [
+    "*.maha168.fun",
+    "maha168.fun"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-03-04",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://maha168.fun/favicon.ico",
+   "sha256": "c1bf19b0c536013c3d741d5b224d0098",
+   "bytes": 15389,
+   "mmh3": 687526273
+  }
+ },
+ "maha168.store": {
+  "domain": "maha168.store",
+  "a": [
+   "104.21.0.107",
+   "172.67.185.194"
+  ],
+  "ns": [
+   "mario.ns.cloudflare.com",
+   "rose.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "6f51de36d179020a6ef3a1a022759a9b7f9ba3adb2bf4fcad653bc9f57b12be7",
+   "san": [
+    "*.maha168.store",
+    "maha168.store"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-03-04",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://maha168.store/favicon.ico",
+   "sha256": "5e65e28ae30dc438cfe8e78916507311",
+   "bytes": 160665,
+   "mmh3": 1960722411
+  }
+ },
+ "nusabet.lol": {
+  "domain": "nusabet.lol",
+  "a": [
+   "104.21.4.154",
+   "172.67.132.38"
+  ],
+  "ns": [
+   "destiny.ns.cloudflare.com",
+   "lochlan.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "1c34b35c1d17317b9b90e9ca4d42a09e3561a9c5124fb4bf8887c763a166345e",
+   "san": [
+    "*.nusabet.lol",
+    "nusabet.lol"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-01-31",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://nusabet.lol/favicon.ico",
+   "sha256": "1167a1d0dc332255dda85872feb37b8a",
+   "bytes": 47339,
+   "mmh3": 559885828
+  }
+ },
+ "purislot.online": {
+  "domain": "purislot.online",
+  "a": [
+   "104.21.17.109",
+   "172.67.175.125"
+  ],
+  "ns": [
+   "kellen.ns.cloudflare.com",
+   "poppy.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "a55eacd5da608e3bfcf7d80d05b1bea5e4cee85267293dc9bd3f233cae1758e7",
+   "san": [
+    "*.purislot.online",
+    "purislot.online"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-27",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "royalslot.fun": {
+  "domain": "royalslot.fun",
+  "a": [
+   "104.21.22.30",
+   "172.67.202.49"
+  ],
+  "ns": [
+   "bailey.ns.cloudflare.com",
+   "terin.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "edd44e41b500a9fbb15b116ac1243049207d61de21e40a389b1a2bc41d4847d0",
+   "san": [
+    "*.royalslot.fun",
+    "royalslot.fun"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-16",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "userslot.com": {
+  "domain": "userslot.com",
+  "a": [
+   "104.21.35.72",
+   "172.67.215.135"
+  ],
+  "ns": [
+   "miki.ns.cloudflare.com",
+   "ricardo.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "c8e6e43eb7bfc4b3cdb444f25b28740fb949e471dad64b93b139a2d529cee38f",
+   "san": [
+    "*.userslot.com",
+    "userslot.com"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-09",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "aoncash.pro": {
+  "domain": "aoncash.pro",
+  "a": [
+   "104.21.77.102",
+   "172.67.206.178"
+  ],
+  "ns": [
+   "karina.ns.cloudflare.com",
+   "nicolas.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "90c3a00ca6ddf22f6cb7118ea53e8059805cb5021fe62008effc4de14cd7394b",
+   "san": [
+    "*.aoncash.pro",
+    "aoncash.pro"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-11",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://aoncash.pro/favicon.ico",
+   "sha256": "3ddd4229e84a96a91ec859ef4e453e29",
+   "bytes": 7950,
+   "mmh3": 197628180
+  }
+ },
+ "bet2slot.club": {
+  "domain": "bet2slot.club",
+  "a": [
+   "104.21.10.23",
+   "172.67.162.34"
+  ],
+  "ns": [
+   "grace.ns.cloudflare.com",
+   "ryan.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "5d9e9d591d1997088bd2407930871b77a2a9aaabfaca2111790f36cfbc42bbdf",
+   "san": [
+    "*.bet2slot.club",
+    "bet2slot.club"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-08",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://bet2slot.club/favicon.ico",
+   "sha256": "6f028ae400420f0431bbab9a4052ab30",
+   "bytes": 4443,
+   "mmh3": -1245154541
+  }
+ },
+ "depo168.club": {
+  "domain": "depo168.club",
+  "a": [
+   "104.21.71.139",
+   "172.67.145.103"
+  ],
+  "ns": [
+   "gerardo.ns.cloudflare.com",
+   "teagan.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "9dd7b34240b59ede25736481ba7852f80c97835f1793a9eba992ba3ded7aba21",
+   "san": [
+    "*.depo168.club",
+    "depo168.club"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-11",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://depo168.club/favicon.ico",
+   "sha256": "a2a9cb8ade96d46590c78f9d0c214901",
+   "bytes": 8655,
+   "mmh3": 1585712777
+  }
+ },
+ "depoxito.com": {
+  "domain": "depoxito.com",
+  "a": [
+   "104.21.14.130",
+   "172.67.159.42"
+  ],
+  "ns": [
+   "eleanor.ns.cloudflare.com",
+   "matteo.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "f79b9769e88ffe5b712a310d0a3fb4e7a584e4aff2a2347503dd448718b0b327",
+   "san": [
+    "*.depoxito.com",
+    "depoxito.com"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-09",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://depoxito.com/favicon.ico",
+   "sha256": "7063e004ba16daa5a0da87dfa2fbd186",
+   "bytes": 1042,
+   "mmh3": -1593078929
+  }
+ },
+ "goodbola.net": {
+  "domain": "goodbola.net",
+  "a": [
+   "66.29.148.176"
+  ],
+  "ns": [
+   "launch1.spaceship.net",
+   "launch2.spaceship.net"
+  ],
+  "cert": {
+   "sha256": "4eb2c1f6406aa96d2867a056c1aa0ca6eadeea5c07f261a075f365e293338ac2",
+   "san": [
+    "goodbola.net",
+    "www.goodbola.net"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YR2"
+   },
+   "not_after": "2027-01-18",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://goodbola.net/favicon.ico",
+   "sha256": "f3f6874b9779f91168cb8035ef178a7a",
+   "bytes": 12158,
+   "mmh3": 261585439
+  }
+ },
+ "hobi188.club": {
+  "domain": "hobi188.club",
+  "a": [
+   "104.21.13.68",
+   "172.67.154.240"
+  ],
+  "ns": [
+   "julio.ns.cloudflare.com",
+   "magdalena.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "8248df0f990d7eb912add58e717fbc2f62fb63ff779c59aa243ff81bda14eb7f",
+   "san": [
+    "*.hobi188.club",
+    "hobi188.club"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-25",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://hobi188.club/favicon.ico",
+   "sha256": "5b51af3ac0a19ea8a91cc0201409c31e",
+   "bytes": 5504,
+   "mmh3": 1801186452
+  }
+ },
+ "ibet44.bet": {
+  "domain": "ibet44.bet",
+  "a": [
+   "104.21.92.81",
+   "172.67.190.70"
+  ],
+  "ns": [
+   "julio.ns.cloudflare.com",
+   "magdalena.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "e1c1bfbf9ad461578becf6a64b5e54971a9eba71e301a7248b927b1709c697fc",
+   "san": [
+    "*.ibet44.bet",
+    "ibet44.bet"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-25",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "iconwin.app": {
+  "domain": "iconwin.app",
+  "a": [
+   "104.21.64.34",
+   "172.67.175.154"
+  ],
+  "ns": [
+   "dion.ns.cloudflare.com",
+   "laura.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "f1a17a1c36a66171a2a7f0ded5f4923251a669259c432d2ac5990bc360648c83",
+   "san": [
+    "*.iconwin.app",
+    "iconwin.app"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-18",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://iconwin.app/favicon.ico",
+   "sha256": "079999b6300ab0254680cf7352e16e3b",
+   "bytes": 107339,
+   "mmh3": -1897250682
+  }
+ },
+ "iconwin.one": {
+  "domain": "iconwin.one",
+  "a": [
+   "104.21.20.87",
+   "172.67.192.4"
+  ],
+  "ns": [
+   "marek.ns.cloudflare.com",
+   "meilani.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "24138854957ec80fa998f3d246288ac52faebcd060468a37a4a2dae18c83e9f2",
+   "san": [
+    "*.iconwin.one",
+    "iconwin.one"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-15",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://iconwin.one/favicon.ico",
+   "sha256": "39a179b2d59bac276ab3a27e478fb265",
+   "bytes": 65239,
+   "mmh3": -1956517708
+  }
+ },
+ "interwin.net": {
+  "domain": "interwin.net",
+  "a": [
+   "45.194.53.26",
+   "45.194.53.52"
+  ],
+  "ns": [
+   "meiling.ns.cloudflare.com",
+   "theo.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "e1c4bed62ae27391b979425d41a8f279375ba199c4b2c1be262a63bc70c61265",
+   "san": [
+    "*.interwin.net",
+    "interwin.net"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-08",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "interwin.org": {
+  "domain": "interwin.org",
+  "a": [
+   "45.194.53.26",
+   "45.194.53.52"
+  ],
+  "ns": [
+   "meiling.ns.cloudflare.com",
+   "theo.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "e97fc19d4c5cd98f45fc58b5b3eff5323ea831fe71ff4534ca5f8f0bd029561f",
+   "san": [
+    "*.interwin.org",
+    "interwin.org"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-13",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "interwin.vip": {
+  "domain": "interwin.vip",
+  "a": [
+   "104.21.59.58",
+   "172.67.215.34"
+  ],
+  "ns": [
+   "jewel.ns.cloudflare.com",
+   "yahir.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "c0ae3e259346c0150775ff39e88e30def14dd11ee2f11ef3e0c6c476d38e515b",
+   "san": [
+    "*.interwin.vip",
+    "interwin.vip"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-07",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://interwin.vip/favicon.ico",
+   "sha256": "a40c0a4e9dd6cdef382f6a8d44da5913",
+   "bytes": 1141707,
+   "mmh3": 2104020363
+  }
+ },
+ "liga855.bet": {
+  "domain": "liga855.bet",
+  "a": [
+   "104.21.41.114",
+   "172.67.164.116"
+  ],
+  "ns": [
+   "ophelia.ns.cloudflare.com",
+   "tom.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "2bbb01cb69efb37f0735b8dc5d467462ec7de5f4fafa26066253b05ad4157ea3",
+   "san": [
+    "*.liga855.bet",
+    "liga855.bet"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-23",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://liga855.bet/favicon.ico",
+   "sha256": "6a5c5283b52824de4328b31170d20ee5",
+   "bytes": 3315,
+   "mmh3": 1410487907
+  }
+ },
+ "liga855.xyz": {
+  "domain": "liga855.xyz",
+  "a": [
+   "104.21.54.46",
+   "172.67.223.151"
+  ],
+  "ns": [
+   "lex.ns.cloudflare.com",
+   "walk.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "b300035e2a7551d94e05d4af2cb2bc577a5723f7d338589c18889fe7a546cbd1",
+   "san": [
+    "*.liga855.xyz",
+    "liga855.xyz"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-11",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://liga855.xyz/favicon.ico",
+   "sha256": "3a0c3175de61b02a428f26dcb6b69c19",
+   "bytes": 8707,
+   "mmh3": 1447812092
+  }
+ },
+ "mabosbet.bet": {
+  "domain": "mabosbet.bet",
+  "a": [
+   "104.21.35.41",
+   "172.67.213.46"
+  ],
+  "ns": [
+   "julio.ns.cloudflare.com",
+   "magdalena.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "d6c9c187e071ac5f33902e3d593ee32bcc29502061e79886391644b691acee39",
+   "san": [
+    "*.mabosbet.bet",
+    "mabosbet.bet"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-25",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "mabosway.cc": {
+  "domain": "mabosway.cc",
+  "a": [
+   "104.21.86.74",
+   "172.67.216.145"
+  ],
+  "ns": [
+   "celine.ns.cloudflare.com",
+   "yahir.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "e3990c1382789429884c87250ad659a8a84796efba5ea5129b402b07ffb650ce",
+   "san": [
+    "*.mabosway.cc",
+    "mabosway.cc"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-18",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://mabosway.cc/favicon.ico",
+   "sha256": "5b1e9425cd11ee65b1907aa218110c83",
+   "bytes": 289662,
+   "mmh3": -703414472
+  }
+ },
+ "oribet.fun": {
+  "domain": "oribet.fun",
+  "a": [
+   "104.21.62.214",
+   "172.67.139.146"
+  ],
+  "ns": [
+   "irma.ns.cloudflare.com",
+   "jasper.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "979065d8b22c39058f447f19b455934f0b1366d614ffb6252c6db192624c44d6",
+   "san": [
+    "*.oribet.fun",
+    "oribet.fun"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-18",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://oribet.fun/favicon.ico",
+   "sha256": "dc47d2d5d695e49747d5134107a78ecc",
+   "bytes": 35279,
+   "mmh3": -286602718
+  }
+ },
+ "oribet.online": {
+  "domain": "oribet.online",
+  "a": [
+   "104.21.40.76",
+   "172.67.181.57"
+  ],
+  "ns": [
+   "cora.ns.cloudflare.com",
+   "harvey.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "8a01c0894bcb040758f4e4acefd732af3f8bbcaacc5aee6544d7bc80173504ac",
+   "san": [
+    "*.oribet.online",
+    "oribet.online"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-10",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://oribet.online/favicon.ico",
+   "sha256": "45de29402a2f28b684832e9ebd608400",
+   "bytes": 7836,
+   "mmh3": -1310696859
+  }
+ },
+ "oribet.today": {
+  "domain": "oribet.today",
+  "a": [
+   "104.21.67.100",
+   "172.67.220.114"
+  ],
+  "ns": [
+   "greg.ns.cloudflare.com",
+   "lisa.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "f8c76ce3068c712269f8ed3e51356d74ee8fcfb1d3ab68544c3b4e20f7f9050c",
+   "san": [
+    "*.oribet.today",
+    "oribet.today"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-21",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://oribet.today/favicon.ico",
+   "sha256": "9fa173b49555716b30a4fa21b953f055",
+   "bytes": 9128,
+   "mmh3": -623212398
+  }
+ },
+ "purislot.live": {
+  "domain": "purislot.live",
+  "a": [
+   "104.21.5.146",
+   "172.67.154.181"
+  ],
+  "ns": [
+   "destiny.ns.cloudflare.com",
+   "lochlan.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "be3bc8fefcf942e116b3b87fab2527345536f8aff0b9d9b74fb83990c90ff9ff",
+   "san": [
+    "*.purislot.live",
+    "purislot.live"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-01-30",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://purislot.live/favicon.ico",
+   "sha256": "209abeaeca7bb9c1137171fd03d8597e",
+   "bytes": 40870,
+   "mmh3": -1984501327
+  }
+ },
+ "slotking69.asia": {
+  "domain": "slotking69.asia",
+  "a": [
+   "104.21.28.138",
+   "172.67.170.216"
+  ],
+  "ns": [
+   "elliot.ns.cloudflare.com",
+   "tori.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "11059ee5d180adccd717828d14bf4f5c387d1e36ccf6a74cb5b1423bad10619f",
+   "san": [
+    "*.slotking69.asia",
+    "slotking69.asia"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-23",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://slotking69.asia/favicon.ico",
+   "sha256": "cc306ea99fc91b15fc9716042339d329",
+   "bytes": 4258,
+   "mmh3": 782885509
+  }
+ },
+ "supraslot.today": {
+  "domain": "supraslot.today",
+  "a": [
+   "104.21.23.80",
+   "172.67.209.206"
+  ],
+  "ns": [
+   "dayana.ns.cloudflare.com",
+   "stanley.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "12d8ae360f75ba363bf4522b85443aa54e244dc0c77a4b14e5146170d9fee67a",
+   "san": [
+    "*.supraslot.today",
+    "supraslot.today"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-11",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://supraslot.today/favicon.ico",
+   "sha256": "1fad2bd3f79c534f0869b53ae7be5e25",
+   "bytes": 7658,
+   "mmh3": -1205785229
+  }
+ },
+ "supraslot.top": {
+  "domain": "supraslot.top",
+  "a": [
+   "104.21.23.155",
+   "172.67.211.178"
+  ],
+  "ns": [
+   "clara.ns.cloudflare.com",
+   "howard.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "eeedecf824bdd1b0d16328d25e43c69249502b30098cf0a54a77b75126ca4059",
+   "san": [
+    "*.supraslot.top",
+    "supraslot.top"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-24",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "toyoslot.win": {
+  "domain": "toyoslot.win",
+  "a": [
+   "104.21.27.235",
+   "172.67.143.172"
+  ],
+  "ns": [
+   "lovisa.ns.cloudflare.com",
+   "rudy.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "61e665314e740a39862e57ce5cd3b28b485d584f52740e2c99101f9ae4745cc5",
+   "san": [
+    "*.toyoslot.win",
+    "toyoslot.win"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-26",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "userslot.app": {
+  "domain": "userslot.app",
+  "a": [
+   "104.21.32.205",
+   "172.67.187.119"
+  ],
+  "ns": [
+   "ophelia.ns.cloudflare.com",
+   "tom.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "518bf94885d20d4a7e0a8938ef75ed9eefbea3d24bcc8ac7375618abeb119198",
+   "san": [
+    "*.userslot.app",
+    "userslot.app"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-18",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://userslot.app/favicon.ico",
+   "sha256": "72fd390103bfef19a3e17e6601b61beb",
+   "bytes": 12085,
+   "mmh3": -2105679193
+  }
+ },
+ "aoncash.bet": {
+  "domain": "aoncash.bet",
+  "a": [
+   "104.21.28.129",
+   "172.67.146.49"
+  ],
+  "ns": [
+   "lovisa.ns.cloudflare.com",
+   "rudy.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "65a80ec9edfc7bdd978d06e46efa19594443d98abbb1469e2eaec3e107a70a25",
+   "san": [
+    "*.aoncash.bet",
+    "aoncash.bet"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-25",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "bandar55.app": {
+  "domain": "bandar55.app",
+  "a": [
+   "104.21.58.19",
+   "172.67.197.55"
+  ],
+  "ns": [
+   "lovisa.ns.cloudflare.com",
+   "rudy.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "4c9be1fbe0ac9d825d665944b43a933d7e69a05cd395fbc319fe0bfb87e17901",
+   "san": [
+    "*.bandar55.app",
+    "bandar55.app"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-25",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "depo168.org": {
+  "domain": "depo168.org",
+  "a": [
+   "104.21.77.46",
+   "172.67.204.122"
+  ],
+  "ns": [
+   "aurora.ns.cloudflare.com",
+   "hunts.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "b2ff04ad4ea4233bbc9f5cdb489bc65f7940fde3227d285ba2b4013f01fe0c70",
+   "san": [
+    "*.depo168.org",
+    "depo168.org"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-01-23",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "depo168.vip": {
+  "domain": "depo168.vip",
+  "a": [
+   "104.21.61.29",
+   "172.67.205.105"
+  ],
+  "ns": [
+   "irma.ns.cloudflare.com",
+   "jasper.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "47192bd4acf93b2341e0d59a4765570ec704595b3da0f7b0ec8542149149ebbf",
+   "san": [
+    "*.depo168.vip",
+    "depo168.vip"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-28",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://depo168.vip/favicon.ico",
+   "sha256": "cecf0e2789eb78d2af7639cf8d904e77",
+   "bytes": 40728,
+   "mmh3": 1150771828
+  }
+ },
+ "depoxito.bet": {
+  "domain": "depoxito.bet",
+  "a": [
+   "104.21.59.198",
+   "172.67.183.39"
+  ],
+  "ns": [
+   "julio.ns.cloudflare.com",
+   "magdalena.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "12d0bb79e6b73398404f1d9a24829f45ac68148d3fc973008a34bb3706f014a8",
+   "san": [
+    "*.depoxito.bet",
+    "depoxito.bet"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-26",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "ezebet.io": {
+  "domain": "ezebet.io",
+  "a": [
+   "104.21.60.163",
+   "172.67.198.35"
+  ],
+  "ns": [
+   "ali.ns.cloudflare.com",
+   "memphis.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "ef5bb187ec175173730bb8a0567c097332f658865c4ce16afb6cbba30b778049",
+   "san": [
+    "*.ezebet.io",
+    "ezebet.io"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-23",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "ezebet.net": {
+  "domain": "ezebet.net",
+  "a": [
+   "104.21.96.107",
+   "172.67.176.225"
+  ],
+  "ns": [
+   "chris.ns.cloudflare.com",
+   "ryleigh.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "b9ee69d721b8c4c99d3849fa6c284c9c7827425e8b614765a5247a0247d1d8c6",
+   "san": [
+    "*.ezebet.net",
+    "ezebet.net"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-07",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "hokbet.pro": {
+  "domain": "hokbet.pro",
+  "a": [
+   "104.21.40.113",
+   "172.67.185.136"
+  ],
+  "ns": [
+   "arturo.ns.cloudflare.com",
+   "diva.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "4cafd3eda46b7da57ea17ec0a421c40332a2e940136c187075994dab30ce659b",
+   "san": [
+    "*.hokbet.pro",
+    "hokbet.pro"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-03-02",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://hokbet.pro/favicon.ico",
+   "sha256": "49d1aec812f046c5f8ad67afda498710",
+   "bytes": 33425,
+   "mmh3": 911325632
+  }
+ },
+ "ibet44.club": {
+  "domain": "ibet44.club",
+  "a": [
+   "104.21.87.70",
+   "172.67.142.47"
+  ],
+  "ns": [
+   "gerardo.ns.cloudflare.com",
+   "teagan.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "241d6fc4ff4574e201fd70ed0a0c44f906faa1fa1656cb94d4621b0895b1c29e",
+   "san": [
+    "*.ibet44.club",
+    "ibet44.club"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-26",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://ibet44.club/favicon.ico",
+   "sha256": "34e336d84c6a8e5f9778fa5a0a3c9157",
+   "bytes": 8671,
+   "mmh3": 334658226
+  }
+ },
+ "interwin.site": {
+  "domain": "interwin.site",
+  "a": [
+   "104.21.90.61",
+   "172.67.153.163"
+  ],
+  "ns": [
+   "miles.ns.cloudflare.com",
+   "susan.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "cb6675ec4e96c4047cbaee28bd767ae4ad4a0b87c522c33386bf745a159a0ff5",
+   "san": [
+    "*.interwin.site",
+    "interwin.site"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-14",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "liga855.pro": {
+  "domain": "liga855.pro",
+  "a": [
+   "104.21.76.10",
+   "172.67.184.205"
+  ],
+  "ns": [
+   "irma.ns.cloudflare.com",
+   "jasper.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "56d0432b2b440c8ce32dde50644d960d52e42f0629e25b5fcbb84f2a696bd05b",
+   "san": [
+    "*.liga855.pro",
+    "liga855.pro"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-25",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://liga855.pro/favicon.ico",
+   "sha256": "46bf9c7c9eee730a3588ce7bf9fa745f",
+   "bytes": 32085,
+   "mmh3": -1746665385
+  }
+ },
+ "mabosbet.xyz": {
+  "domain": "mabosbet.xyz",
+  "a": [
+   "104.21.56.235",
+   "172.67.137.252"
+  ],
+  "ns": [
+   "sydney.ns.cloudflare.com",
+   "trey.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "c480650e06540fc522a1badb2b929c6f8929d29f41e7af4e245a633c45f2ce95",
+   "san": [
+    "*.mabosbet.xyz",
+    "mabosbet.xyz"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-18",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://mabosbet.xyz/favicon.ico",
+   "sha256": "ecfd843943b4bc26997331903a5861dc",
+   "bytes": 14394,
+   "mmh3": 756182539
+  }
+ },
+ "mabosway.bet": {
+  "domain": "mabosway.bet",
+  "a": [
+   "104.21.32.64",
+   "172.67.184.62"
+  ],
+  "ns": [
+   "julio.ns.cloudflare.com",
+   "magdalena.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "56c7de216908acdd6b13977699e48c43cd2426efd6da9bf6ec8d511a00aabe76",
+   "san": [
+    "*.mabosway.bet",
+    "mabosway.bet"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-25",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "mabosway.xyz": {
+  "domain": "mabosway.xyz",
+  "a": [
+   "104.21.29.69",
+   "172.67.148.144"
+  ],
+  "ns": [
+   "karina.ns.cloudflare.com",
+   "nicolas.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "e1f8bff57b8df127b0a9035783e2d81198d7345fb5c0a50bd3c72c5d22108f8f",
+   "san": [
+    "*.mabosway.xyz",
+    "mabosway.xyz"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-26",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://mabosway.xyz/favicon.ico",
+   "sha256": "1591c0c3eadf39e7becf446f7ecc3989",
+   "bytes": 7835,
+   "mmh3": -261028917
+  }
+ },
+ "maha168.bet": {
+  "domain": "maha168.bet",
+  "a": [
+   "104.21.81.173",
+   "172.67.163.40"
+  ],
+  "ns": [
+   "lovisa.ns.cloudflare.com",
+   "rudy.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "2936a84af00be2f70637ab80a1937534e2c1fe4e3dc2000a55530dc24e11ce90",
+   "san": [
+    "*.maha168.bet",
+    "maha168.bet"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-26",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "maha168.club": {
+  "domain": "maha168.club",
+  "a": [
+   "104.21.14.182",
+   "172.67.160.34"
+  ],
+  "ns": [
+   "greg.ns.cloudflare.com",
+   "lisa.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "9812b5d570e96ceb085e871009ae353194f4f7b025c64d275249155f26a795df",
+   "san": [
+    "*.maha168.club",
+    "maha168.club"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-21",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://maha168.club/favicon.ico",
+   "sha256": "5c60adc2e4c2c4e681fb18d9cec9d9bf",
+   "bytes": 8949,
+   "mmh3": 1849022879
+  }
+ },
+ "nusabet.im": {
+  "domain": "nusabet.im",
+  "a": [
+   "104.21.10.136",
+   "172.67.131.125"
+  ],
+  "ns": [
+   "cash.ns.cloudflare.com",
+   "jewel.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "756d33890ed71bd1345666d5be758c534d3f1efe3916c5858e2da1a62b45804a",
+   "san": [
+    "*.nusabet.im",
+    "nusabet.im"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-03-01",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://nusabet.im/favicon.ico",
+   "sha256": "81e4a8797414f085f4320ff928916c6c",
+   "bytes": 64145,
+   "mmh3": 2038106784
+  }
+ },
+ "supraslot.gg": {
+  "domain": "supraslot.gg",
+  "a": [
+   "104.21.48.160",
+   "172.67.154.84"
+  ],
+  "ns": [
+   "benedict.ns.cloudflare.com",
+   "margaret.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "2d389d9fbb7b29acf9693241a39d5d3102eabadd14a126437bca7da802bd4822",
+   "san": [
+    "*.supraslot.gg",
+    "supraslot.gg"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-07",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "supraslot.online": {
+  "domain": "supraslot.online",
+  "a": [
+   "104.21.6.25",
+   "172.67.154.151"
+  ],
+  "ns": [
+   "kellen.ns.cloudflare.com",
+   "poppy.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "2beeee004ad6a9b025ddc937c427c73f68b95e3bb98adaf7b6d9ef6b0e12d824",
+   "san": [
+    "*.supraslot.online",
+    "supraslot.online"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-27",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "togel86.win": {
+  "domain": "togel86.win",
+  "a": [
+   "104.21.81.6",
+   "172.67.136.149"
+  ],
+  "ns": [
+   "julio.ns.cloudflare.com",
+   "magdalena.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "c2a2d5ceec6d43460bab7e14279cbbc7cd7b50673dff9d0a9d6029da836ba884",
+   "san": [
+    "*.togel86.win",
+    "togel86.win"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-26",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "toyoslot.top": {
+  "domain": "toyoslot.top",
+  "a": [
+   "104.21.71.53",
+   "172.67.143.111"
+  ],
+  "ns": [
+   "julio.ns.cloudflare.com",
+   "magdalena.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "8c2db2c8a94901e194ca3a6f86059a55101103d312a7f206ea64cfe44df77071",
+   "san": [
+    "*.toyoslot.top",
+    "toyoslot.top"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-26",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://toyoslot.top/favicon.ico",
+   "sha256": "826ac366b1e7318bbe1674726a0d08ff",
+   "bytes": 8482,
+   "mmh3": -1432204382
+  }
+ },
+ "userslot.cc": {
+  "domain": "userslot.cc",
+  "a": [
+   "104.21.21.66",
+   "172.67.196.206"
+  ],
+  "ns": [
+   "henrik.ns.cloudflare.com",
+   "sonia.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "3e71e3810cdafde8b07f25dbc307d74d1b9d212f150972645320f5bc54be87a2",
+   "san": [
+    "*.userslot.cc",
+    "userslot.cc"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-14",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "virtusplay.net": {
+  "domain": "virtusplay.net",
+  "a": [
+   "104.21.19.138",
+   "172.67.186.111"
+  ],
+  "ns": [
+   "leif.ns.cloudflare.com",
+   "ollie.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "9fa2d3944b5fcdb7ccc62c9c230040db057dcd7e40c80178719a1db91cd70f23",
+   "san": [
+    "*.virtusplay.net",
+    "virtusplay.net"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-31",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://virtusplay.net/favicon.ico",
+   "sha256": "16a62dc0bf5d3bb2c94b75c6a6d51448",
+   "bytes": 291019,
+   "mmh3": 1688296311
+  }
+ },
+ "agent855.org": {
+  "domain": "agent855.org",
+  "a": [
+   "104.21.14.12",
+   "172.67.133.188"
+  ],
+  "ns": [
+   "asa.ns.cloudflare.com",
+   "rustam.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "7cbebf9fefce4328513513daeecae5eebfaf460b900da816370016d2410fc12c",
+   "san": [
+    "*.agent855.org",
+    "agent855.org"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-09",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://agent855.org/favicon.ico",
+   "sha256": "afc8513c7312fb75a1c39d0a984a20ef",
+   "bytes": 224509,
+   "mmh3": 821507167
+  }
+ },
+ "astonbet.one": {
+  "domain": "astonbet.one",
+  "a": [
+   "104.21.12.229",
+   "172.67.196.138"
+  ],
+  "ns": [
+   "carl.ns.cloudflare.com",
+   "pam.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "818b8c014ce3eb5e777c322d3c645fa55a201a8684d3e9097f76acd2170a961c",
+   "san": [
+    "*.astonbet.one",
+    "astonbet.one"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-15",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "bandar55.org": {
+  "domain": "bandar55.org",
+  "a": [
+   "104.21.5.219",
+   "172.67.133.226"
+  ],
+  "ns": [
+   "brady.ns.cloudflare.com",
+   "molly.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "932c64f56929933294016f43974828dcb039a1a69e3d249ee83242ff06ad4455",
+   "san": [
+    "*.bandar55.org",
+    "bandar55.org"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-13",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "bet2slot.bet": {
+  "domain": "bet2slot.bet",
+  "a": [
+   "104.21.43.178",
+   "172.67.182.167"
+  ],
+  "ns": [
+   "brady.ns.cloudflare.com",
+   "molly.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "219d4aba880602f91dceed7603dd77e201dba9aaeb9d6cfdc228c8358bae08de",
+   "san": [
+    "*.bet2slot.bet",
+    "bet2slot.bet"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-24",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "bola99.app": {
+  "domain": "bola99.app",
+  "a": [
+   "104.21.34.134",
+   "172.67.161.132"
+  ],
+  "ns": [
+   "ophelia.ns.cloudflare.com",
+   "tom.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "d1d301d2851b70d9b78e65195936456216364f0be0fdf046607f2b3bed6d500e",
+   "san": [
+    "*.bola99.app",
+    "bola99.app"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-15",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "depo168.bet": {
+  "domain": "depo168.bet",
+  "a": [
+   "104.21.7.186",
+   "172.67.137.44"
+  ],
+  "ns": [
+   "lovisa.ns.cloudflare.com",
+   "rudy.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "b19bd7265680be11190421cdca4fd21ef12ddeb44993cb802a94c766091d019a",
+   "san": [
+    "*.depo168.bet",
+    "depo168.bet"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-25",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "depo168.net": {
+  "domain": "depo168.net",
+  "a": [
+   "104.21.6.161",
+   "172.67.135.4"
+  ],
+  "ns": [
+   "destiny.ns.cloudflare.com",
+   "theo.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "c23205e86801562012547f16eecb9c5b8b68ef04a6980756722b28d75df67f84",
+   "san": [
+    "*.depo168.net",
+    "depo168.net"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-09",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "ezebet.top": {
+  "domain": "ezebet.top",
+  "a": [
+   "104.21.47.156",
+   "172.67.148.222"
+  ],
+  "ns": [
+   "clara.ns.cloudflare.com",
+   "howard.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "2fa03f0d57cdbebbc4074dfd6cb5feb388dfff9922655fbc54d00af642807949",
+   "san": [
+    "*.ezebet.top",
+    "ezebet.top"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-13",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "ibet44.net": {
+  "domain": "ibet44.net",
+  "a": [
+   "173.254.29.230"
+  ],
+  "ns": [
+   "ns1.justhost.com",
+   "ns2.justhost.com"
+  ],
+  "cert": {
+   "sha256": "1954553960b4dcb54c56c12ca451118d537a74564152ade90f60c0bfad1ffafa",
+   "san": [
+    "autoconfig.ibet44.net",
+    "autodiscover.ibet44.net",
+    "cpanel.ibet44.net",
+    "cpcalendars.ibet44.net",
+    "cpcontacts.ibet44.net",
+    "ibet44.net",
+    "mail.ibet44.net",
+    "webdisk.ibet44.net",
+    "webmail.ibet44.net",
+    "www.ibet44.net"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YR1"
+   },
+   "not_after": "2027-01-04",
+   "alt_count": 10
+  },
+  "favicon": {
+   "url": "https://ibet44.net/favicon.ico",
+   "sha256": "94a1446a6f1305e6a497c7e8939bc895",
+   "bytes": 1107,
+   "mmh3": -1720592690
+  }
+ },
+ "ibet44.one": {
+  "domain": "ibet44.one",
+  "a": [
+   "104.21.79.251",
+   "172.67.172.79"
+  ],
+  "ns": [
+   "carrera.ns.cloudflare.com",
+   "leif.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "50386d7c4752cc23c950a107844bba09f34c18cb981db7a4bd81a268a9300801",
+   "san": [
+    "*.ibet44.one",
+    "ibet44.one"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-03-01",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://ibet44.one/favicon.ico",
+   "sha256": "2ecc6e9ddbbdd07a77d48c8946c91df0",
+   "bytes": 60206,
+   "mmh3": -756044147
+  }
+ },
+ "ibet44.pro": {
+  "domain": "ibet44.pro",
+  "a": [
+   "104.21.47.110",
+   "172.67.147.53"
+  ],
+  "ns": [
+   "bob.ns.cloudflare.com",
+   "violet.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "7e4bd02f71970cd4adaaff8cd6fd943367a44fc4fdf30aa28d6b4f1ed85bceba",
+   "san": [
+    "*.ibet44.pro",
+    "ibet44.pro"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-18",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://ibet44.pro/favicon.ico",
+   "sha256": "7d35398ce26b93c654f7e75df1712aaa",
+   "bytes": 32122,
+   "mmh3": -673110313
+  }
+ },
+ "mabosbet.cc": {
+  "domain": "mabosbet.cc",
+  "a": [
+   "104.21.19.249",
+   "172.67.190.179"
+  ],
+  "ns": [
+   "maxine.ns.cloudflare.com",
+   "tim.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "cc7e29ea1449da45fc34bd9671ccf411f5172c6dd094861dd03aa7752ff34d96",
+   "san": [
+    "*.mabosbet.cc",
+    "mabosbet.cc"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-14",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://mabosbet.cc/favicon.ico",
+   "sha256": "37b6a9b252d6161a802e2f3931123afd",
+   "bytes": 834009,
+   "mmh3": 2094376817
+  }
+ },
+ "mabosbet.club": {
+  "domain": "mabosbet.club",
+  "a": [
+   "104.21.25.215",
+   "172.67.134.188"
+  ],
+  "ns": [
+   "denver.ns.cloudflare.com",
+   "jill.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "8c52b6287c99f3712518c7f6ecbecc1e556b0edd95561a9ef7c2a9992bac3244",
+   "san": [
+    "*.mabosbet.club",
+    "mabosbet.club"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-26",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://mabosbet.club/favicon.ico",
+   "sha256": "6213662a0358b304343d11cf2b44c986",
+   "bytes": 7898,
+   "mmh3": 1071227374
+  }
+ },
+ "mabosway.app": {
+  "domain": "mabosway.app",
+  "a": [
+   "104.21.9.251",
+   "172.67.131.30"
+  ],
+  "ns": [
+   "ophelia.ns.cloudflare.com",
+   "tom.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "e360d945caf6e0a455d6b1c2c8c22c4f63222702ae3d7c2684beca58fab9ec9f",
+   "san": [
+    "*.mabosway.app",
+    "mabosway.app"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-17",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "mabosway.net": {
+  "domain": "mabosway.net",
+  "a": [
+   "104.21.14.84",
+   "172.67.202.173"
+  ],
+  "ns": [
+   "adaline.ns.cloudflare.com",
+   "tanner.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "376041e22fd0405a06519d9d285847453f3a301c66c9e8ee2ec3289f0086ad8f",
+   "san": [
+    "*.mabosway.net",
+    "mabosway.net"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-07",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "maha168.com": {
+  "domain": "maha168.com",
+  "a": [
+   "104.21.78.107",
+   "172.67.220.96"
+  ],
+  "ns": [
+   "ace.ns.cloudflare.com",
+   "jade.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "396058b1b27af74b6616deccb9cbac612ace205fd66157081c945878a4588270",
+   "san": [
+    "*.maha168.com",
+    "maha168.com"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-09",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "nusabet.one": {
+  "domain": "nusabet.one",
+  "a": [
+   "104.21.52.8",
+   "172.67.192.199"
+  ],
+  "ns": [
+   "alexa.ns.cloudflare.com",
+   "malcolm.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "927142854532017a4e99375ac4acbc963623675f8e3e30f2e8a953d3fcd83524",
+   "san": [
+    "*.nusabet.one",
+    "nusabet.one"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-24",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "nusabet.top": {
+  "domain": "nusabet.top",
+  "a": [
+   "103.21.220.130"
+  ],
+  "ns": [
+   "ns1.nusabet.top",
+   "ns2.nusabet.top"
+  ],
+  "cert": {
+   "sha256": "22a49cafc6bfd86763105d07e69becaf437c43d64f9b83fae37b029fc375ce53",
+   "san": [
+    "autoconfig.nusabet.top",
+    "autodiscover.nusabet.top",
+    "cpanel.nusabet.top",
+    "cpcalendars.nusabet.top",
+    "cpcontacts.nusabet.top",
+    "mail.nusabet.top",
+    "nusabet.top",
+    "webdisk.nusabet.top",
+    "webmail.nusabet.top",
+    "www.nusabet.top"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YR2"
+   },
+   "not_after": "2027-01-30",
+   "alt_count": 10
+  },
+  "favicon": {}
+ },
+ "nusabet.win": {
+  "domain": "nusabet.win",
+  "a": [
+   "104.21.12.253",
+   "172.67.154.1"
+  ],
+  "ns": [
+   "julio.ns.cloudflare.com",
+   "magdalena.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "9514672689d86010e5aa59b6ed356768db6884f9a2000c865e12aaf3f8f6cf79",
+   "san": [
+    "*.nusabet.win",
+    "nusabet.win"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-26",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "oribet.bet": {
+  "domain": "oribet.bet",
+  "a": [
+   "104.21.31.34",
+   "172.67.174.235"
+  ],
+  "ns": [
+   "clara.ns.cloudflare.com",
+   "howard.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "f3d1edc13806a4e95229c5b05d108c824485da4e5110dba98fba423a04d538ba",
+   "san": [
+    "*.oribet.bet",
+    "oribet.bet"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-14",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "oribet.one": {
+  "domain": "oribet.one",
+  "a": [
+   "104.21.91.191",
+   "172.67.178.93"
+  ],
+  "ns": [
+   "ainsley.ns.cloudflare.com",
+   "sage.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "7c1c67b9efeaa3a5ffae531e64b198d6c02f64a1cef2cb770089c4a7eea98ebf",
+   "san": [
+    "*.oribet.one",
+    "oribet.one"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-06",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://oribet.one/favicon.ico",
+   "sha256": "9dd76b41614cadaac2fb54dda2ca5647",
+   "bytes": 60649,
+   "mmh3": -1018460511
+  }
+ },
+ "purislot.co": {
+  "domain": "purislot.co",
+  "a": [
+   "104.21.5.251",
+   "172.67.134.22"
+  ],
+  "ns": [
+   "arushi.ns.cloudflare.com",
+   "dylan.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "10ccd962bfda903d33f1c9d3018ed096c63f02512fccb1a0057d59ca64940f65",
+   "san": [
+    "*.purislot.co",
+    "purislot.co"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-24",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "purislot.im": {
+  "domain": "purislot.im",
+  "a": [
+   "104.21.53.102",
+   "172.67.211.254"
+  ],
+  "ns": [
+   "andy.ns.cloudflare.com",
+   "joyce.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "ffeaeff10dedab92c1ded9b92804e2479d5145a28c3d73f6a009b1ba6c682dfe",
+   "san": [
+    "*.purislot.im",
+    "purislot.im"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-03-01",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://purislot.im/favicon.ico",
+   "sha256": "2d042943ae7a80d8f54655b9923500f2",
+   "bytes": 61125,
+   "mmh3": -673605245
+  }
+ },
+ "royalslot.im": {
+  "domain": "royalslot.im",
+  "a": [
+   "104.21.93.102",
+   "172.67.208.169"
+  ],
+  "ns": [
+   "mary.ns.cloudflare.com",
+   "ram.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "ba64cba8c6ea70d9959e5b0369a934378075a17b5230a6dbccb8a1a4aeab1c36",
+   "san": [
+    "*.royalslot.im",
+    "royalslot.im"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-03-04",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://royalslot.im/favicon.ico",
+   "sha256": "b807cedeffe8429b17c7015dbf5b84fa",
+   "bytes": 215282,
+   "mmh3": 1172555738
+  }
+ },
+ "slotking69.win": {
+  "domain": "slotking69.win",
+  "a": [
+   "104.21.70.56",
+   "172.67.220.112"
+  ],
+  "ns": [
+   "julio.ns.cloudflare.com",
+   "magdalena.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "73f2325dd8270a1e947bb24b7954020a9e9476a5de1f7cffa08a8a0c36ce68bd",
+   "san": [
+    "*.slotking69.win",
+    "slotking69.win"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-25",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "supraslot.co": {
+  "domain": "supraslot.co",
+  "a": [
+   "104.21.87.9",
+   "172.67.139.32"
+  ],
+  "ns": [
+   "magali.ns.cloudflare.com",
+   "nero.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "5830024ae843e55143031a9b97e0cbc5fdd394b0ba352d576bd2ab88470ded18",
+   "san": [
+    "*.supraslot.co",
+    "supraslot.co"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-24",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "supraslot.site": {
+  "domain": "supraslot.site",
+  "a": [
+   "104.21.35.5",
+   "172.67.210.114"
+  ],
+  "ns": [
+   "carl.ns.cloudflare.com",
+   "pam.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "fbc044dcfefdaa1f9ce855e66b33ce1ccc81ea73e23e1c40a1fbd32068e2786d",
+   "san": [
+    "*.supraslot.site",
+    "supraslot.site"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-16",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "toyoslot.fun": {
+  "domain": "toyoslot.fun",
+  "a": [
+   "104.21.65.182",
+   "172.67.165.76"
+  ],
+  "ns": [
+   "arturo.ns.cloudflare.com",
+   "diva.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "1f7052072cea9341a829d40596098ee4ce094c8980f2e5f261c3685a5038d338",
+   "san": [
+    "*.toyoslot.fun",
+    "toyoslot.fun"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-03-04",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://toyoslot.fun/favicon.ico",
+   "sha256": "7d66ea1cd9ea39fdbd6568ed0b7166d5",
+   "bytes": 34876,
+   "mmh3": 190202036
+  }
+ },
+ "userslot.win": {
+  "domain": "userslot.win",
+  "a": [
+   "104.21.16.2",
+   "172.67.165.159"
+  ],
+  "ns": [
+   "lovisa.ns.cloudflare.com",
+   "rudy.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "911c1eb858b012dd56abe3cdeeb8d3e05dc6a5870aeab3c5bbaa178e92f953e4",
+   "san": [
+    "*.userslot.win",
+    "userslot.win"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-27",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "virtusplay.app": {
+  "domain": "virtusplay.app",
+  "a": [
+   "104.21.90.29",
+   "172.67.193.196"
+  ],
+  "ns": [
+   "ophelia.ns.cloudflare.com",
+   "tom.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "8e3bdff1c821389bf42fd58be940fd0c092d2fe1b66e64386d9cd070a1f24a15",
+   "san": [
+    "*.virtusplay.app",
+    "virtusplay.app"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-15",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "aoncash.app": {
+  "domain": "aoncash.app",
+  "a": [
+   "104.21.90.79",
+   "172.67.197.86"
+  ],
+  "ns": [
+   "brady.ns.cloudflare.com",
+   "molly.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "477d4b5cf99ae97308a1b1c3550470bb98224ec2cfcaf8c98eda1fda772622fb",
+   "san": [
+    "*.aoncash.app",
+    "aoncash.app"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-13",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "astonbet.im": {
+  "domain": "astonbet.im",
+  "a": [
+   "104.21.72.239",
+   "172.67.187.214"
+  ],
+  "ns": [
+   "ophelia.ns.cloudflare.com",
+   "tom.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "eba36c67fcb34e911f3ab0172bb1a941458146c7421070efbccb5ee345069f15",
+   "san": [
+    "*.astonbet.im",
+    "astonbet.im"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-14",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "bandar55.vip": {
+  "domain": "bandar55.vip",
+  "a": [
+   "104.21.92.197",
+   "172.67.197.93"
+  ],
+  "ns": [
+   "arturo.ns.cloudflare.com",
+   "diva.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "3838e225dc3bdfaf9caff6bb653adc1480309f4e8a46e31fc658cd86dde5f7fc",
+   "san": [
+    "*.bandar55.vip",
+    "bandar55.vip"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-03-01",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://bandar55.vip/favicon.ico",
+   "sha256": "b4f4b16c0e87b53b731160d5120af32b",
+   "bytes": 31982,
+   "mmh3": -2087062282
+  }
+ },
+ "bola99.pro": {
+  "domain": "bola99.pro",
+  "a": [
+   "104.21.83.93",
+   "172.67.220.241"
+  ],
+  "ns": [
+   "julio.ns.cloudflare.com",
+   "magdalena.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "9aa1a56dedec1747ccfc6baefec8bb3b319aac48b7616d5d5cba6897f672d48f",
+   "san": [
+    "*.bola99.pro",
+    "bola99.pro"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-01-24",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://bola99.pro/favicon.ico",
+   "sha256": "74d9fd0d2499b2c75b9c36699e745ada",
+   "bytes": 182233,
+   "mmh3": -615747425
+  }
+ },
+ "bola99.win": {
+  "domain": "bola99.win",
+  "a": [
+   "104.21.94.234",
+   "172.67.141.79"
+  ],
+  "ns": [
+   "lovisa.ns.cloudflare.com",
+   "rudy.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "ba01acb65950e18950b8f624157b85c5cf7cb6c927ce9ffc61e056f9d646fa7e",
+   "san": [
+    "*.bola99.win",
+    "bola99.win"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-25",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "depo168.cc": {
+  "domain": "depo168.cc",
+  "a": [
+   "104.21.72.60",
+   "172.67.175.242"
+  ],
+  "ns": [
+   "hazel.ns.cloudflare.com",
+   "vicky.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "828ca9979310ec6e4cd4502badedf767ee7dc5b803318ca67a558e2eacdc6684",
+   "san": [
+    "*.depo168.cc",
+    "depo168.cc"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-14",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "ezebet.im": {
+  "domain": "ezebet.im",
+  "a": [
+   "104.21.61.210",
+   "172.67.215.36"
+  ],
+  "ns": [
+   "holly.ns.cloudflare.com",
+   "maxim.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "0ee2e0cdafdc9374e04288ce856d8e380ca70c25af7d47aa45d07f8e65ec1f91",
+   "san": [
+    "*.ezebet.im",
+    "ezebet.im"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-03-01",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://ezebet.im/favicon.ico",
+   "sha256": "85aa5ff1fd5e2daf1625510018dd152f",
+   "bytes": 67236,
+   "mmh3": 1121300595
+  }
+ },
+ "ibet44.app": {
+  "domain": "ibet44.app",
+  "a": [
+   "104.21.72.238",
+   "172.67.187.213"
+  ],
+  "ns": [
+   "ignat.ns.cloudflare.com",
+   "rihana.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "885ed3225e7de921997af384330701cce726ba58616799922dce8e591ae88066",
+   "san": [
+    "*.ibet44.app",
+    "ibet44.app"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-14",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "ibet44.info": {
+  "domain": "ibet44.info",
+  "a": [
+   "104.21.13.202",
+   "172.67.133.21"
+  ],
+  "ns": [
+   "karl.ns.cloudflare.com",
+   "paislee.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "5aad2eaa9afa4a0a1e6303f3a30a90ca0b999255e3d5ce52359c1622d15e84cc",
+   "san": [
+    "*.ibet44.info",
+    "ibet44.info"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-17",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "ibet44.online": {
+  "domain": "ibet44.online",
+  "a": [
+   "104.21.22.150",
+   "172.67.205.88"
+  ],
+  "ns": [
+   "bailey.ns.cloudflare.com",
+   "terin.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "3ec5b9ea0f32126797a4b54de7c18078d27d25bbb40c06cffc34a9d37debfcb7",
+   "san": [
+    "*.ibet44.online",
+    "ibet44.online"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-25",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "ibet44.vip": {
+  "domain": "ibet44.vip",
+  "a": [
+   "104.21.95.37",
+   "172.67.142.194"
+  ],
+  "ns": [
+   "irma.ns.cloudflare.com",
+   "jasper.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "b2d1656d642a00731bcc4d26e0fa75192424af2ecae806c1332be94d5a80d5c9",
+   "san": [
+    "*.ibet44.vip",
+    "ibet44.vip"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-28",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://ibet44.vip/favicon.ico",
+   "sha256": "98a0b568bd85ede4a48333c27f6396c6",
+   "bytes": 31068,
+   "mmh3": -13853684
+  }
+ },
+ "idola188.app": {
+  "domain": "idola188.app",
+  "a": [
+   "104.21.53.211",
+   "172.67.218.215"
+  ],
+  "ns": [
+   "clara.ns.cloudflare.com",
+   "howard.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "5ae01856f4b1e8925cd171344b81f5f5954fa20bfe9adf122cd190a21ebf9825",
+   "san": [
+    "*.idola188.app",
+    "idola188.app"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-13",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "idola188.id": {
+  "domain": "idola188.id",
+  "a": [
+   "104.21.27.179",
+   "172.67.143.108"
+  ],
+  "ns": [
+   "cris.ns.cloudflare.com",
+   "evangeline.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "d072a4013db8510834a5291dd1b2f370e766a7c3dbd88e51669653491b8c86be",
+   "san": [
+    "*.idola188.id",
+    "idola188.id"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-25",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "interwin.pro": {
+  "domain": "interwin.pro",
+  "a": [
+   "104.21.6.6",
+   "172.67.134.31"
+  ],
+  "ns": [
+   "bob.ns.cloudflare.com",
+   "violet.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "6bf108852f8b4b3f02fbcefa215d6a295da2b4df758f51a7bd030ed33b5c535b",
+   "san": [
+    "*.interwin.pro",
+    "interwin.pro"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-01-18",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://interwin.pro/favicon.ico",
+   "sha256": "82211ed49be4c1c903bb7d6a6de67f3d",
+   "bytes": 43751,
+   "mmh3": 389732313
+  }
+ },
+ "interwin.win": {
+  "domain": "interwin.win",
+  "a": [
+   "104.21.59.180",
+   "172.67.182.9"
+  ],
+  "ns": [
+   "jewel.ns.cloudflare.com",
+   "yahir.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "bb10150031e4cbd7dc396c42abc97dda7c17265bac79ffaa94539109198146ef",
+   "san": [
+    "*.interwin.win",
+    "interwin.win"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-29",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "maha168.cc": {
+  "domain": "maha168.cc",
+  "a": [
+   "104.21.47.156",
+   "172.67.148.222"
+  ],
+  "ns": [
+   "celine.ns.cloudflare.com",
+   "yahir.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "a14ea25887ed3ac6ba37017dab00bca617b0e3376c5ca7ff3fe51eed6cee531e",
+   "san": [
+    "*.maha168.cc",
+    "maha168.cc"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-14",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://maha168.cc/favicon.ico",
+   "sha256": "932776f906fb12002f65269d9c44bd82",
+   "bytes": 1487449,
+   "mmh3": -957735509
+  }
+ },
+ "maha168.win": {
+  "domain": "maha168.win",
+  "a": [
+   "104.21.1.226",
+   "172.67.152.103"
+  ],
+  "ns": [
+   "ace.ns.cloudflare.com",
+   "jade.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "ad1cb9168e69779456c5dea780509f632db56954c55fd0d76731b16c6dad0125",
+   "san": [
+    "*.maha168.win",
+    "maha168.win"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-01-11",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "oribet.co": {
+  "domain": "oribet.co",
+  "a": [
+   "104.21.88.176",
+   "172.67.151.142"
+  ],
+  "ns": [
+   "lee.ns.cloudflare.com",
+   "nova.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "49de270a2c634dde3e847c3e0782b4caaec74c933d9b5eadc1d295c77383a948",
+   "san": [
+    "*.oribet.co",
+    "oribet.co"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-06",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://oribet.co/favicon.ico",
+   "sha256": "9dd76b41614cadaac2fb54dda2ca5647",
+   "bytes": 60649,
+   "mmh3": -1018460511
+  }
+ },
+ "oribet.live": {
+  "domain": "oribet.live",
+  "a": [
+   "104.21.81.251",
+   "172.67.192.103"
+  ],
+  "ns": [
+   "bob.ns.cloudflare.com",
+   "violet.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "a7fd2f8f76fdf02f12d5cc8a490a8112fb6bdb6047227292b31f634a00c32a16",
+   "san": [
+    "*.oribet.live",
+    "oribet.live"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-01-18",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://oribet.live/favicon.ico",
+   "sha256": "5ed84e6057e8027bf56def18237d568a",
+   "bytes": 43317,
+   "mmh3": 1767990980
+  }
+ },
+ "royalslot.bet": {
+  "domain": "royalslot.bet",
+  "a": [
+   "104.21.15.37",
+   "172.67.161.78"
+  ],
+  "ns": [
+   "ignat.ns.cloudflare.com",
+   "rihana.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "2585286e2e1f3727633c71fc7ca0035d4a6cd487f2c42edc4187108d762274ea",
+   "san": [
+    "*.royalslot.bet",
+    "royalslot.bet"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-14",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "slotking69.bet": {
+  "domain": "slotking69.bet",
+  "a": [
+   "104.21.25.9",
+   "172.67.221.138"
+  ],
+  "ns": [
+   "ignat.ns.cloudflare.com",
+   "rihana.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "4ac07dd5275822f1ade6c27def6e2d69bedb1ee2d95d46e7862a9a7b982665ae",
+   "san": [
+    "*.slotking69.bet",
+    "slotking69.bet"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-14",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "slotking69.id": {
+  "domain": "slotking69.id",
+  "a": [
+   "104.21.66.165",
+   "172.67.205.114"
+  ],
+  "ns": [
+   "seth.ns.cloudflare.com",
+   "sierra.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "1385df244151264897fe3f9211d7b9a107adea700e6532e889b4689309837a48",
+   "san": [
+    "*.slotking69.id",
+    "slotking69.id"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-29",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://slotking69.id/favicon.ico",
+   "sha256": "87c7aca626a93120ac37b998de4aad25",
+   "bytes": 4286,
+   "mmh3": 76559252
+  }
+ },
+ "betberry.bet": {
+  "domain": "betberry.bet",
+  "a": [
+   "104.21.62.54",
+   "172.67.220.106"
+  ],
+  "ns": [
+   "arturo.ns.cloudflare.com",
+   "diva.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "58d31f9e3c550a88c034d182611503ba37f417b3ff3159e24f95278d427eef0b",
+   "san": [
+    "*.betberry.bet",
+    "betberry.bet"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-03-02",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://betberry.bet/favicon.ico",
+   "sha256": "c62f766eabe7aefa66094453856c63a2",
+   "bytes": 33344,
+   "mmh3": -789888985
+  }
+ },
+ "hobi188.bet": {
+  "domain": "hobi188.bet",
+  "a": [
+   "104.21.69.88",
+   "172.67.206.191"
+  ],
+  "ns": [
+   "cora.ns.cloudflare.com",
+   "harvey.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "7e1a7c20eef5f99c4c40b7bc48d7f6ad279184c343a4b9c639d27b3a981a00e1",
+   "san": [
+    "*.hobi188.bet",
+    "hobi188.bet"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-26",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "hobi188.vip": {
+  "domain": "hobi188.vip",
+  "a": [
+   "104.21.67.29",
+   "172.67.211.150"
+  ],
+  "ns": [
+   "irma.ns.cloudflare.com",
+   "jasper.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "076595b9f97317ed8062acb054cf92ec93f4579ee22631dc178d51d885d23be6",
+   "san": [
+    "*.hobi188.vip",
+    "hobi188.vip"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-27",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://hobi188.vip/favicon.ico",
+   "sha256": "b8800e7305ec9f874f5e7f6fbdb9f706",
+   "bytes": 28418,
+   "mmh3": -1083399668
+  }
+ },
+ "iconwin.vip": {
+  "domain": "iconwin.vip",
+  "a": [
+   "104.21.58.41",
+   "172.67.200.51"
+  ],
+  "ns": [
+   "arturo.ns.cloudflare.com",
+   "diva.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "5772e333ec2918bc6e0aed787b7da796cb721a113f230413a0e46c4907959457",
+   "san": [
+    "*.iconwin.vip",
+    "iconwin.vip"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-27",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://iconwin.vip/favicon.ico",
+   "sha256": "fa694e90c9f714c62b54b8993e244bf6",
+   "bytes": 25919,
+   "mmh3": -1194709373
+  }
+ },
+ "iconwin.win": {
+  "domain": "iconwin.win",
+  "a": [
+   "104.21.7.227",
+   "172.67.156.130"
+  ],
+  "ns": [
+   "cris.ns.cloudflare.com",
+   "evangeline.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "6e89f35936fee0884b48bc4baf730d8b53dc342720327549584cade4dc9bcd70",
+   "san": [
+    "*.iconwin.win",
+    "iconwin.win"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-26",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "interwin.app": {
+  "domain": "interwin.app",
+  "a": [
+   "104.21.26.243",
+   "172.67.139.167"
+  ],
+  "ns": [
+   "dion.ns.cloudflare.com",
+   "laura.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "9bc3995b28eb9f4b7d63e63affa746e785ab4304810c352813f4024a980a1922",
+   "san": [
+    "*.interwin.app",
+    "interwin.app"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-17",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://interwin.app/favicon.ico",
+   "sha256": "e4f699f20d7c3f1dcad0e170843ed960",
+   "bytes": 112407,
+   "mmh3": 694339265
+  }
+ },
+ "mabosbet.vip": {
+  "domain": "mabosbet.vip",
+  "a": [
+   "104.21.85.191",
+   "172.67.209.140"
+  ],
+  "ns": [
+   "irma.ns.cloudflare.com",
+   "jasper.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "3f2374df8f0d8bb3ba702a665632bf1282a442959c3e7d42307e30a3303b87a1",
+   "san": [
+    "*.mabosbet.vip",
+    "mabosbet.vip"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-27",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://mabosbet.vip/favicon.ico",
+   "sha256": "d57806737d31f04eff506b25c5849e95",
+   "bytes": 31500,
+   "mmh3": 1614248765
+  }
+ },
+ "maha168.app": {
+  "domain": "maha168.app",
+  "a": [
+   "104.21.37.199",
+   "172.67.212.179"
+  ],
+  "ns": [
+   "ophelia.ns.cloudflare.com",
+   "tom.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "031ccb8e0fa63c5510295c504b3c921838a1dd691a040a2fba3e8023a72f76a3",
+   "san": [
+    "*.maha168.app",
+    "maha168.app"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-16",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "maha168.vip": {
+  "domain": "maha168.vip",
+  "a": [
+   "104.21.7.212",
+   "172.67.188.9"
+  ],
+  "ns": [
+   "irma.ns.cloudflare.com",
+   "jasper.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "c8445544147ae2155cfae99a4b3ca1b1abe907af77e50c665b61a32137ef110f",
+   "san": [
+    "*.maha168.vip",
+    "maha168.vip"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-27",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://maha168.vip/favicon.ico",
+   "sha256": "d3c2f16c23d0fc5396d57bbd267265d7",
+   "bytes": 33447,
+   "mmh3": 864011493
+  }
+ },
+ "nusabet.bet": {
+  "domain": "nusabet.bet",
+  "a": [
+   "104.21.45.165",
+   "172.67.216.167"
+  ],
+  "ns": [
+   "clara.ns.cloudflare.com",
+   "howard.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "17d463f0c09f1b3de5c8f3363ea2417be91903016e53fcd632f7e4cc824fb3c5",
+   "san": [
+    "*.nusabet.bet",
+    "nusabet.bet"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-13",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "nusabet.co": {
+  "domain": "nusabet.co",
+  "a": [
+   "104.21.27.207",
+   "172.67.143.150"
+  ],
+  "ns": [
+   "alberto.ns.cloudflare.com",
+   "oaklyn.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "90b499fcd81d39e5d49b6005f9b4477f4a7b96684b4afe948af5b6fbf4e2e9d5",
+   "san": [
+    "*.nusabet.co",
+    "nusabet.co"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-20",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://nusabet.co/favicon.ico",
+   "sha256": "5dcea9b3d60e4efb35bf73e016c113f8",
+   "bytes": 4230,
+   "mmh3": 1863928486
+  }
+ },
+ "oribet.pro": {
+  "domain": "oribet.pro",
+  "a": [
+   "104.21.29.35",
+   "172.67.171.75"
+  ],
+  "ns": [
+   "arturo.ns.cloudflare.com",
+   "diva.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "622a44603ce3e490a8a9ddf2032b57d0a9980302ca62b5a856fbcd3bf792e020",
+   "san": [
+    "*.oribet.pro",
+    "oribet.pro"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-03-02",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://oribet.pro/favicon.ico",
+   "sha256": "63c8c9a4c95053a783fd07be69599e3a",
+   "bytes": 29198,
+   "mmh3": 741160552
+  }
+ },
+ "slotking69.app": {
+  "domain": "slotking69.app",
+  "a": [
+   "104.21.51.227",
+   "172.67.190.157"
+  ],
+  "ns": [
+   "dion.ns.cloudflare.com",
+   "laura.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "7c4bd7fde2a05e24ac85b1b1ad3f2f524e3a6da6c58017c58e37a27157159703",
+   "san": [
+    "*.slotking69.app",
+    "slotking69.app"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-17",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://slotking69.app/favicon.ico",
+   "sha256": "a06bffecf4f60c79a9f0202e348b9e44",
+   "bytes": 213638,
+   "mmh3": 733451129
+  }
+ },
+ "userslot.club": {
+  "domain": "userslot.club",
+  "a": [
+   "159.198.64.145"
+  ],
+  "ns": [
+   "ns1.bandaruserslot.com",
+   "ns2.bandaruserslot.com"
+  ],
+  "cert": {
+   "sha256": "5ab685b3eca280587f745ef9f1b3d85a8d7a4dbe062b07f22a905b44883028c2",
+   "san": [
+    "*.userslot.club",
+    "userslot.club"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YR1"
+   },
+   "not_after": "2027-01-28",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://userslot.club/favicon.ico",
+   "sha256": "96746c2e7166f4893f2cf80796a5a84e",
+   "bytes": 797863,
+   "mmh3": -764648144
+  }
+ },
+ "userslot.site": {
+  "domain": "userslot.site",
+  "a": [
+   "104.21.13.35",
+   "172.67.197.164"
+  ],
+  "ns": [
+   "ace.ns.cloudflare.com",
+   "jade.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "77ca6d4f7c2ccad85416474ec6d0ab95c3165b7e5cb7a9e8d173287543134fe2",
+   "san": [
+    "*.userslot.site",
+    "userslot.site"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-21",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "userslot.vip": {
+  "domain": "userslot.vip",
+  "a": [
+   "104.21.28.34",
+   "172.67.144.11"
+  ],
+  "ns": [
+   "howard.ns.cloudflare.com",
+   "mira.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "0fe040fa78ad2df4f6e105b5fe4d27757ecb2ab8a5d307902df1590b349d0e30",
+   "san": [
+    "*.userslot.vip",
+    "userslot.vip"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-27",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://userslot.vip/favicon.ico",
+   "sha256": "99d19ce001f025e0295c46eb641bf885",
+   "bytes": 32145,
+   "mmh3": -1081728907
+  }
+ },
+ "virtusplay.bet": {
+  "domain": "virtusplay.bet",
+  "a": [
+   "104.21.38.115",
+   "172.67.222.71"
+  ],
+  "ns": [
+   "arturo.ns.cloudflare.com",
+   "diva.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "f39545741f75aef6bbdbe1c3f9beb313dcfe79e7097acf3bda8cc33292396d6a",
+   "san": [
+    "*.virtusplay.bet",
+    "virtusplay.bet"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-03-01",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://virtusplay.bet/favicon.ico",
+   "sha256": "3fcc7b367f7c56efe6458d0ed2394e03",
+   "bytes": 30178,
+   "mmh3": -268016172
+  }
+ },
+ "virtusplay.com": {
+  "domain": "virtusplay.com",
+  "a": [
+   "104.21.31.131",
+   "172.67.176.138"
+  ],
+  "ns": [
+   "angela.ns.cloudflare.com",
+   "troy.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "36d05c95807b8dcdc9a9e7a9b4b78710fa529e7266da680a2a504f30f9d4e99e",
+   "san": [
+    "*.virtusplay.com",
+    "virtusplay.com"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-31",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://virtusplay.com/favicon.ico",
+   "sha256": "7d1c8e20007831f36cc9927acc066948",
+   "bytes": 239982,
+   "mmh3": 1008039561
+  }
+ },
+ "virtusplay.win": {
+  "domain": "virtusplay.win",
+  "a": [
+   "104.21.62.99",
+   "172.67.222.209"
+  ],
+  "ns": [
+   "julio.ns.cloudflare.com",
+   "magdalena.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "0e4f51b26a30bebcdf6acf570ee3f85c3b43f066ffbeab6109e196f32dc32e37",
+   "san": [
+    "*.virtusplay.win",
+    "virtusplay.win"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-25",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "bola99.club": {
+  "domain": "bola99.club",
+  "a": [
+   "104.21.17.116",
+   "172.67.175.200"
+  ],
+  "ns": [
+   "gerardo.ns.cloudflare.com",
+   "teagan.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "5ca719ef9c4279162b3651d60b1a3fe211d033939f05a28a3eb697a168726e0a",
+   "san": [
+    "*.bola99.club",
+    "bola99.club"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-25",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://bola99.club/favicon.ico",
+   "sha256": "26cbd0053199956035a9fafe08d0b8ec",
+   "bytes": 7202,
+   "mmh3": 843348150
+  }
+ },
+ "bola99.vip": {
+  "domain": "bola99.vip",
+  "a": [
+   "104.21.36.242",
+   "172.67.201.96"
+  ],
+  "ns": [
+   "arturo.ns.cloudflare.com",
+   "diva.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "24af94e00a3740700f3a81354d2facc3abfcc9cea78b6f040ba1ca1201644461",
+   "san": [
+    "*.bola99.vip",
+    "bola99.vip"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-03-01",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://bola99.vip/favicon.ico",
+   "sha256": "c51c692c3e7ada48d23a10ed69823725",
+   "bytes": 26576,
+   "mmh3": 1670926219
+  }
+ },
+ "depo168.co": {
+  "domain": "depo168.co",
+  "a": [
+   "104.21.42.253",
+   "172.67.214.81"
+  ],
+  "ns": [
+   "hazel.ns.cloudflare.com",
+   "vicky.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "5fdae2893fbb244a5ac30bc60666e2e42fccbe510e6bfcdaa84dd8b32a5b0c29",
+   "san": [
+    "*.depo168.co",
+    "depo168.co"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-17",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "depoxito.co": {
+  "domain": "depoxito.co",
+  "a": [
+   "104.21.94.125",
+   "172.67.223.175"
+  ],
+  "ns": [
+   "celine.ns.cloudflare.com",
+   "yahir.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "905ec0ee24a3a750bf477b284b3c0886aa2551dff775b78772605dd9a25cc5a3",
+   "san": [
+    "*.depoxito.co",
+    "depoxito.co"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-26",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://depoxito.co/favicon.ico",
+   "sha256": "40e33f21776c8b7e2b77d591e2d175a5",
+   "bytes": 880646,
+   "mmh3": 184824721
+  }
+ },
+ "maha168.top": {
+  "domain": "maha168.top",
+  "a": [
+   "104.21.70.9",
+   "172.67.217.174"
+  ],
+  "ns": [
+   "henrik.ns.cloudflare.com",
+   "sonia.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "ddf8f06e6b048c96d4d2d1aacb0c3f8c9569be3e31d4ff22ce18a2b8b49fd79a",
+   "san": [
+    "*.maha168.top",
+    "maha168.top"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-01",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://maha168.top/favicon.ico",
+   "sha256": "b980d4c78f754201bed75595c5ed5fc8",
+   "bytes": 923264,
+   "mmh3": -2124760428
+  }
+ },
+ "nusabet.pro": {
+  "domain": "nusabet.pro",
+  "a": [
+   "104.21.4.141",
+   "172.67.154.31"
+  ],
+  "ns": [
+   "arturo.ns.cloudflare.com",
+   "diva.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "694efc2515dd98f272aa6101995b0af715c33cf29a4024f793ca56da46ce522e",
+   "san": [
+    "*.nusabet.pro",
+    "nusabet.pro"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-03-02",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://nusabet.pro/favicon.ico",
+   "sha256": "241e8945a8e9118099b00f43657cf186",
+   "bytes": 30340,
+   "mmh3": -1933067472
+  }
+ },
+ "purislot.site": {
+  "domain": "purislot.site",
+  "a": [
+   "104.21.94.183",
+   "172.67.139.122"
+  ],
+  "ns": [
+   "grace.ns.cloudflare.com",
+   "ryan.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "23c3e01898efda1e6dbb58f467c6b39322fef967aba9e03db9bc985683b04334",
+   "san": [
+    "*.purislot.site",
+    "purislot.site"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-10",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://purislot.site/favicon.ico",
+   "sha256": "9e23e3adc5494358c6f3d4cc88bd254e",
+   "bytes": 8755,
+   "mmh3": 1080886951
+  }
+ },
+ "royalslot.app": {
+  "domain": "royalslot.app",
+  "a": [
+   "104.21.40.57",
+   "172.67.176.122"
+  ],
+  "ns": [
+   "dion.ns.cloudflare.com",
+   "laura.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "57ea625a02f921e4e3e59f6ccc04532cc4ec96106cdc6e28a04f807161149727",
+   "san": [
+    "*.royalslot.app",
+    "royalslot.app"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-17",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://royalslot.app/favicon.ico",
+   "sha256": "142f0f82d33e720a8ccc89bf5bb3cb5e",
+   "bytes": 209978,
+   "mmh3": -230569905
+  }
+ },
+ "royalslot.online": {
+  "domain": "royalslot.online",
+  "a": [
+   "104.21.45.8",
+   "172.67.207.69"
+  ],
+  "ns": [
+   "karl.ns.cloudflare.com",
+   "paislee.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "23974a588427bc46dda6b101344bfe2d9965d275b8e5e7a131635f9a146da43b",
+   "san": [
+    "*.royalslot.online",
+    "royalslot.online"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-29",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "royalslot.top": {
+  "domain": "royalslot.top",
+  "a": [
+   "104.21.31.87",
+   "172.67.175.193"
+  ],
+  "ns": [
+   "mary.ns.cloudflare.com",
+   "ram.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "5bcb0abb273fc1f568acde9d3d0aa33e8ac6dfa1f01bc44cdcb4ebd4e716712b",
+   "san": [
+    "*.royalslot.top",
+    "royalslot.top"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-01",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://royalslot.top/favicon.ico",
+   "sha256": "b1b58f912bd00c33aa13ecca9fc72e4e",
+   "bytes": 164277,
+   "mmh3": 839191679
+  }
+ },
+ "slotking69.pro": {
+  "domain": "slotking69.pro",
+  "a": [
+   "104.21.87.57",
+   "172.67.141.232"
+  ],
+  "ns": [
+   "arturo.ns.cloudflare.com",
+   "diva.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "b92b8eeca8181310df50cd3e43d0a42def156fdfa78a8b1108ee82f3e319d3ca",
+   "san": [
+    "*.slotking69.pro",
+    "slotking69.pro"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-03-03",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://slotking69.pro/favicon.ico",
+   "sha256": "4042d9c81f0e7e8d97bb8260919e4bff",
+   "bytes": 39843,
+   "mmh3": 202468416
+  }
+ },
+ "astonbet.bet": {
+  "domain": "astonbet.bet",
+  "a": [
+   "104.21.4.103",
+   "172.67.154.28"
+  ],
+  "ns": [
+   "mary.ns.cloudflare.com",
+   "ram.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "1aea2b65565277d94920c60424c6a8caf89c6814606bf3b637acf134bc117fb8",
+   "san": [
+    "*.astonbet.bet",
+    "astonbet.bet"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-01-19",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://astonbet.bet/favicon.ico",
+   "sha256": "f4ef00de5b0580632893a6d512893e78",
+   "bytes": 144131,
+   "mmh3": -929403567
+  }
+ },
+ "bet2slot.cc": {
+  "domain": "bet2slot.cc",
+  "a": [
+   "104.21.27.231",
+   "172.67.169.207"
+  ],
+  "ns": [
+   "fish.ns.cloudflare.com",
+   "yoxall.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "92b985e58e57c2f03dcd84e6b9384e4c1299ab55e85e0b7b325cb2e49c8ac83e",
+   "san": [
+    "*.bet2slot.cc",
+    "bet2slot.cc"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-01-17",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "bet2slot.info": {
+  "domain": "bet2slot.info",
+  "a": [
+   "104.21.7.49",
+   "172.67.135.193"
+  ],
+  "ns": [
+   "fish.ns.cloudflare.com",
+   "yoxall.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "cf0a77090d5309ee07d41222544b5e82cf08859e208e8237f2d0b7a892a94af4",
+   "san": [
+    "*.bet2slot.info",
+    "bet2slot.info"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-01-15",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "bet2slot.pro": {
+  "domain": "bet2slot.pro",
+  "a": [
+   "104.21.26.211",
+   "172.67.168.143"
+  ],
+  "ns": [
+   "howard.ns.cloudflare.com",
+   "mira.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "a0af0bf7b8739bcd0716179603e743fbea340ab3b4e3e63880684f85dfd15394",
+   "san": [
+    "*.bet2slot.pro",
+    "bet2slot.pro"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-03-04",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://bet2slot.pro/favicon.ico",
+   "sha256": "d335be346bddd91182fe5393870502c5",
+   "bytes": 31122,
+   "mmh3": 69003163
+  }
+ },
+ "bola99.fun": {
+  "domain": "bola99.fun",
+  "a": [
+   "104.21.19.174",
+   "172.67.187.5"
+  ],
+  "ns": [
+   "bob.ns.cloudflare.com",
+   "violet.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "550cf8ba6659a3e492a6ff24be21ce9e9ab05d6dc23efa4fa447e8580d211031",
+   "san": [
+    "*.bola99.fun",
+    "bola99.fun"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-14",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://bola99.fun/favicon.ico",
+   "sha256": "d2f6f7a6b9399232fe132637d5bdc40c",
+   "bytes": 28975,
+   "mmh3": -500542815
+  }
+ },
+ "depoxito.net": {
+  "domain": "depoxito.net",
+  "a": [
+   "104.21.25.91",
+   "172.67.133.242"
+  ],
+  "ns": [
+   "adaline.ns.cloudflare.com",
+   "tanner.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "7f0e6226e507c206db0b428fefe3311550e37d268af9844d28015734c1f31c9a",
+   "san": [
+    "*.depoxito.net",
+    "depoxito.net"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-08",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://depoxito.net/favicon.ico",
+   "sha256": "26e5d2d5d2e865c9a18e2b18701e3ca8",
+   "bytes": 573755,
+   "mmh3": 694186109
+  }
+ },
+ "hokbet.top": {
+  "domain": "hokbet.top",
+  "a": [
+   "103.21.220.130"
+  ],
+  "ns": [
+   "ns1.hokbet.top",
+   "ns2.hokbet.top"
+  ],
+  "cert": {
+   "sha256": "a922137fe3b3a6099938651a461d08b22f0be4932ecbe0fc3ff1d677eadf298f",
+   "san": [
+    "autoconfig.hokbet.top",
+    "autodiscover.hokbet.top",
+    "cpanel.hokbet.top",
+    "cpcalendars.hokbet.top",
+    "cpcontacts.hokbet.top",
+    "hokbet.top",
+    "mail.hokbet.top",
+    "webdisk.hokbet.top",
+    "webmail.hokbet.top",
+    "www.hokbet.top"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YR1"
+   },
+   "not_after": "2027-01-30",
+   "alt_count": 10
+  },
+  "favicon": {}
+ },
+ "iconwin.club": {
+  "domain": "iconwin.club",
+  "a": [
+   "104.21.37.112",
+   "172.67.207.209"
+  ],
+  "ns": [
+   "denver.ns.cloudflare.com",
+   "jill.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "8575cd51358805fcccfff949fbca969b3d481652ef088c213284e3e2d58b7545",
+   "san": [
+    "*.iconwin.club",
+    "iconwin.club"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-25",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://iconwin.club/favicon.ico",
+   "sha256": "f850c6d5153ff1f5c13a912b8835d0c5",
+   "bytes": 5233,
+   "mmh3": -1520568049
+  }
+ },
+ "interwin.id": {
+  "domain": "interwin.id",
+  "a": [
+   "104.21.34.240",
+   "172.67.166.87"
+  ],
+  "ns": [
+   "karl.ns.cloudflare.com",
+   "paislee.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "ee30ea578790c393b416d153886db6315fc6aa74a79b41956b10cd1bd4cf4307",
+   "san": [
+    "*.interwin.id",
+    "interwin.id"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-10",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://interwin.id/favicon.ico",
+   "sha256": "caaa3c861aa391ea46f6405437f4c715",
+   "bytes": 235539,
+   "mmh3": 166451885
+  }
+ },
+ "maha168.org": {
+  "domain": "maha168.org",
+  "a": [
+   "104.21.87.204",
+   "172.67.145.243"
+  ],
+  "ns": [
+   "mario.ns.cloudflare.com",
+   "rose.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "72dbe728c1728e53d4d99f10fcb4c6a60bb0abff3d54b07235a074fed123d622",
+   "san": [
+    "*.maha168.org",
+    "maha168.org"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-02",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://maha168.org/favicon.ico",
+   "sha256": "46dd387f37993072186b9c8c7e27d751",
+   "bytes": 609072,
+   "mmh3": -1982238478
+  }
+ },
+ "nusabet.store": {
+  "domain": "nusabet.store",
+  "a": [
+   "104.21.49.199",
+   "172.67.166.206"
+  ],
+  "ns": [
+   "aliza.ns.cloudflare.com",
+   "max.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "d125363f681a581632895349ccdff48bf39cd97c3c4be5634f9872854f2c38bd",
+   "san": [
+    "*.nusabet.store",
+    "nusabet.store"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-05",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "nusabet.today": {
+  "domain": "nusabet.today",
+  "a": [
+   "104.21.24.164",
+   "172.67.219.187"
+  ],
+  "ns": [
+   "carla.ns.cloudflare.com",
+   "rene.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "7185ff40579d307e08d86bea57f43bd54c98ac076943497622d1aea31103c2a4",
+   "san": [
+    "*.nusabet.today",
+    "nusabet.today"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-26",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://nusabet.today/favicon.ico",
+   "sha256": "e80bc37cf34aa43c0b2105087e19bb3d",
+   "bytes": 9043,
+   "mmh3": 1864654571
+  }
+ },
+ "purislot.top": {
+  "domain": "purislot.top",
+  "a": [
+   "104.21.15.250",
+   "172.67.165.154"
+  ],
+  "ns": [
+   "algin.ns.cloudflare.com",
+   "emerie.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "a291182dba8b12610cb24c031e71a6582280498bcf13869e6b490c5177142a6f",
+   "san": [
+    "*.purislot.top",
+    "purislot.top"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-02",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://purislot.top/favicon.ico",
+   "sha256": "5279316370644df20bbfb98c4f0dc26d",
+   "bytes": 11237,
+   "mmh3": -1380593573
+  }
+ },
+ "royalslot.one": {
+  "domain": "royalslot.one",
+  "a": [
+   "104.21.56.214",
+   "172.67.156.7"
+  ],
+  "ns": [
+   "maxine.ns.cloudflare.com",
+   "vicente.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "47c245b4f70871048cc2c0c1ca1420ad9e2c8425b4ee8e04fa00a37944b5d4b3",
+   "san": [
+    "*.royalslot.one",
+    "royalslot.one"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-06",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://royalslot.one/favicon.ico",
+   "sha256": "8569105727b0f0afd2a1ade10bb8f835",
+   "bytes": 59231,
+   "mmh3": 657973063
+  }
+ },
+ "supraslot.app": {
+  "domain": "supraslot.app",
+  "a": [
+   "104.21.56.36",
+   "172.67.176.106"
+  ],
+  "ns": [
+   "leah.ns.cloudflare.com",
+   "rick.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "d598567783aa023e095b551318d5c09cf9cb0ae8ba04382ff616eb323bb8299a",
+   "san": [
+    "*.supraslot.app",
+    "supraslot.app"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-24",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "supraslot.asia": {
+  "domain": "supraslot.asia",
+  "a": [
+   "104.21.13.36",
+   "172.67.197.165"
+  ],
+  "ns": [
+   "leah.ns.cloudflare.com",
+   "rick.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "adef470b89acb22654a6ab7bb3729b02fb218d82f129a9d7f916ac83b75caf69",
+   "san": [
+    "*.supraslot.asia",
+    "supraslot.asia"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-04",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "toyoslot.gg": {
+  "domain": "toyoslot.gg",
+  "a": [
+   "104.21.56.162",
+   "172.67.153.169"
+  ],
+  "ns": [
+   "leah.ns.cloudflare.com",
+   "rick.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "5d530119027dce648d992e16f44a069f2ea0b88308e582f0b12bbb70134dccc1",
+   "san": [
+    "*.toyoslot.gg",
+    "toyoslot.gg"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-31",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://toyoslot.gg/favicon.ico",
+   "sha256": "8e7614a8429edb8813279e526f223efb",
+   "bytes": 27579,
+   "mmh3": -472230015
+  }
+ },
+ "toyoslot.me": {
+  "domain": "toyoslot.me",
+  "a": [
+   "104.21.27.252",
+   "172.67.143.210"
+  ],
+  "ns": [
+   "jermaine.ns.cloudflare.com",
+   "rosa.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "c90a9ff483a488bd750688c9ee820e72898a74c6a5f12531c2a504d785244a45",
+   "san": [
+    "*.toyoslot.me",
+    "toyoslot.me"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-17",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://toyoslot.me/favicon.ico",
+   "sha256": "8e7614a8429edb8813279e526f223efb",
+   "bytes": 27579,
+   "mmh3": -472230015
+  }
+ },
+ "userslot.net": {
+  "domain": "userslot.net",
+  "a": [
+   "104.21.78.203",
+   "172.67.137.114"
+  ],
+  "ns": [
+   "galilea.ns.cloudflare.com",
+   "uriah.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "09a7a9309ef77cc4685b505d9c3772820d6cad8575d59675557e2b24d39a92e6",
+   "san": [
+    "*.userslot.net",
+    "userslot.net"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-09",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "betberry.co": {
+  "domain": "betberry.co",
+  "a": [
+   "104.21.45.55",
+   "172.67.210.78"
+  ],
+  "ns": [
+   "sydney.ns.cloudflare.com",
+   "trey.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "7a5ead7f1c618f71c843c5bc7ffafd54e1328935e6bc5fe71542cc1138035d54",
+   "san": [
+    "*.betberry.co",
+    "betberry.co"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-15",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://betberry.co/favicon.ico",
+   "sha256": "a292b9d9747e8ae458f8c4b0e15c4e2f",
+   "bytes": 428830,
+   "mmh3": 842785027
+  }
+ },
+ "betberry.win": {
+  "domain": "betberry.win",
+  "a": [
+   "104.21.55.196",
+   "172.67.172.160"
+  ],
+  "ns": [
+   "adi.ns.cloudflare.com",
+   "neil.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "282f2895c33d0f47a94c1bcc1f12c81bd7cceb01bb43563342e4782960741ad4",
+   "san": [
+    "*.betberry.win",
+    "betberry.win"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-21",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "betberry.xyz": {
+  "domain": "betberry.xyz",
+  "a": [
+   "104.21.76.36",
+   "172.67.186.151"
+  ],
+  "ns": [
+   "izabella.ns.cloudflare.com",
+   "wilson.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "9b3dc25ac6ab0a4b0598ec01d585ece021e0ad1bc97c7ebeb18090e2527857a7",
+   "san": [
+    "*.betberry.xyz",
+    "betberry.xyz"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-13",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://betberry.xyz/favicon.ico",
+   "sha256": "d9cf5b7c56997572d49368740ab28c68",
+   "bytes": 7080,
+   "mmh3": 1972399159
+  }
+ },
+ "bola99.asia": {
+  "domain": "bola99.asia",
+  "a": [
+   "104.21.61.163",
+   "172.67.212.40"
+  ],
+  "ns": [
+   "damian.ns.cloudflare.com",
+   "kami.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "56a790b50d85952b36514b04c1f01fb2a8341ef326f0a137b944ccb7e5a51afd",
+   "san": [
+    "*.bola99.asia",
+    "bola99.asia"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-10",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "bola99.biz": {
+  "domain": "bola99.biz",
+  "a": [
+   "104.21.90.170",
+   "172.67.158.55"
+  ],
+  "ns": [
+   "sri.ns.cloudflare.com",
+   "surina.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "4581c14e38427fa004d781b72aabe77689cff7698005f6f4fa9c28c67355896b",
+   "san": [
+    "*.bola99.biz",
+    "bola99.biz"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-29",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "depo168.biz": {
+  "domain": "depo168.biz",
+  "a": [
+   "104.21.88.250",
+   "172.67.155.47"
+  ],
+  "ns": [
+   "autumn.ns.cloudflare.com",
+   "cris.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "c6cb76a48a9e9e6c0c43b92d3ef99b922ed47bb8c78f17c5f6176cac86cbe0c3",
+   "san": [
+    "*.depo168.biz",
+    "depo168.biz"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-03-03",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "hobi188.asia": {
+  "domain": "hobi188.asia",
+  "a": [
+   "104.21.94.221",
+   "172.67.140.139"
+  ],
+  "ns": [
+   "damian.ns.cloudflare.com",
+   "kami.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "5a593e296189ad9a647a4cd7f98ede5a2c56e96020b0d2c3adb2d2c03a492e82",
+   "san": [
+    "*.hobi188.asia",
+    "hobi188.asia"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-12",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "hobi188.co": {
+  "domain": "hobi188.co",
+  "a": [
+   "104.21.63.179",
+   "172.67.171.151"
+  ],
+  "ns": [
+   "buck.ns.cloudflare.com",
+   "lana.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "e62c3a7d301b86f465455eb313c6ab5f2f2829c458ce9c56d6a0da101f209eae",
+   "san": [
+    "*.hobi188.co",
+    "hobi188.co"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-14",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "hokbet.org": {
+  "domain": "hokbet.org",
+  "a": [
+   "104.21.20.198",
+   "172.67.194.30"
+  ],
+  "ns": [
+   "dylan.ns.cloudflare.com",
+   "hope.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "6473db6dbcb7197380f133d7db3cdb908f45bbe92911ed478fc3edaf9630f187",
+   "san": [
+    "*.hokbet.org",
+    "hokbet.org"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-22",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://hokbet.org/favicon.ico",
+   "sha256": "81d8e4cc166bce6ea53e094954f9f9e9",
+   "bytes": 108841,
+   "mmh3": -985955518
+  }
+ },
+ "interwin.biz": {
+  "domain": "interwin.biz",
+  "a": [
+   "104.21.18.248",
+   "172.67.184.55"
+  ],
+  "ns": [
+   "bailey.ns.cloudflare.com",
+   "terin.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "06dcef7d153ac7170f664a69590da734abd160076d53485d4d11f5d1f15d1276",
+   "san": [
+    "*.interwin.biz",
+    "interwin.biz"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-25",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "interwin.fun": {
+  "domain": "interwin.fun",
+  "a": [
+   "104.21.77.120",
+   "172.67.207.169"
+  ],
+  "ns": [
+   "jewel.ns.cloudflare.com",
+   "yahir.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "eab6dfc6e81966b0d928c488a39375b4e4084f7b3a612aa7a14201f82d69a5f4",
+   "san": [
+    "*.interwin.fun",
+    "interwin.fun"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-02",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "interwin.online": {
+  "domain": "interwin.online",
+  "a": [
+   "185.124.137.188",
+   "91.108.119.103"
+  ],
+  "ns": [
+   "aurora.dns-parking.com",
+   "nebula.dns-parking.com"
+  ],
+  "cert": {
+   "sha256": "614cc719b614acb721ea3c6f559f19f700dae33a437b410894dd98b3461e4a97",
+   "san": [
+    "interwin.online",
+    "www.interwin.online"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-08",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "mabosway.id": {
+  "domain": "mabosway.id",
+  "a": [
+   "104.21.87.26",
+   "172.67.168.173"
+  ],
+  "ns": [
+   "adaline.ns.cloudflare.com",
+   "tanner.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "2e363c10e1e53dd3faa31d3bf941e62a3006d82834ae7b8e62406c1da7dd2e30",
+   "san": [
+    "*.mabosway.id",
+    "mabosway.id"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-16",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://mabosway.id/favicon.ico",
+   "sha256": "4cbcc5f78d951f73a412ada39b746cff",
+   "bytes": 1000674,
+   "mmh3": -1875136273
+  }
+ },
+ "mabosway.vip": {
+  "domain": "mabosway.vip",
+  "a": [
+   "104.21.26.243",
+   "172.67.139.167"
+  ],
+  "ns": [
+   "adaline.ns.cloudflare.com",
+   "tanner.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "ea666074a3602ac3a127244af1bc2b71037cb2a9f4132a352095c235642c7ea3",
+   "san": [
+    "*.mabosway.vip",
+    "mabosway.vip"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-02-07",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://mabosway.vip/favicon.ico",
+   "sha256": "4cbcc5f78d951f73a412ada39b746cff",
+   "bytes": 1000674,
+   "mmh3": -1875136273
+  }
+ },
+ "maha168.asia": {
+  "domain": "maha168.asia",
+  "a": [
+   "104.21.22.22",
+   "172.67.202.10"
+  ],
+  "ns": [
+   "lamar.ns.cloudflare.com",
+   "magdalena.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "1dd85e7c089d15179d5cf9979ea25f801b4ee6d4c56481081f94f26cbb1ea826",
+   "san": [
+    "*.maha168.asia",
+    "maha168.asia"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-09",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "maha168.live": {
+  "domain": "maha168.live",
+  "a": [
+   "104.21.68.155",
+   "172.67.196.166"
+  ],
+  "ns": [
+   "destiny.ns.cloudflare.com",
+   "theo.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "1e2e00c0320d56d3c36c6b41ff037e0ed87e14a3156722d47ce69ef2b30da3c7",
+   "san": [
+    "*.maha168.live",
+    "maha168.live"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-20",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://maha168.live/favicon.ico",
+   "sha256": "f4cc73bb726e5ebd9737e61d2936ae64",
+   "bytes": 1538968,
+   "mmh3": 2127495215
+  }
+ },
+ "maha168.net": {
+  "domain": "maha168.net",
+  "a": [
+   "104.21.6.166",
+   "172.67.135.9"
+  ],
+  "ns": [
+   "mariah.ns.cloudflare.com",
+   "osmar.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "bacfdcadd66313b4b4905402e949a739a092d6ba4df30d55e6ffdf30e892c3f7",
+   "san": [
+    "*.maha168.net",
+    "maha168.net"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-03",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://maha168.net/favicon.ico",
+   "sha256": "f4cc73bb726e5ebd9737e61d2936ae64",
+   "bytes": 1538968,
+   "mmh3": 2127495215
+  }
+ },
+ "oribet.app": {
+  "domain": "oribet.app",
+  "a": [
+   "104.21.73.25",
+   "172.67.137.247"
+  ],
+  "ns": [
+   "dion.ns.cloudflare.com",
+   "laura.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "fa516b177f6db06269359b323e5b3f781f1ceb7c8c47665d27b26c880fb0ebf9",
+   "san": [
+    "*.oribet.app",
+    "oribet.app"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-17",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://oribet.app/favicon.ico",
+   "sha256": "6cbeb59e7ba4b32c1acd60d64d91eb72",
+   "bytes": 135627,
+   "mmh3": 754237946
+  }
+ },
+ "royalslot.me": {
+  "domain": "royalslot.me",
+  "a": [
+   "104.21.5.174",
+   "172.67.133.171"
+  ],
+  "ns": [
+   "chin.ns.cloudflare.com",
+   "wells.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "41ed17f0aa00bd7988c63364b9a8b8dcd6b8eb13fe78aa1448d33f1fe279409e",
+   "san": [
+    "*.royalslot.me",
+    "royalslot.me"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+   },
+   "not_after": "2027-01-10",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://royalslot.me/favicon.ico",
+   "sha256": "df7d9709bef449c07bcdfd629559369d",
+   "bytes": 1782,
+   "mmh3": -150165178
+  }
+ }
+}

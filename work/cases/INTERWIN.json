@@ -1,0 +1,594 @@
+{
+ "brand": "INTERWIN",
+ "seed": "interwin.org",
+ "members": [
+  {
+   "domain": "interwin.app",
+   "signals": {
+    "ip": {
+     "value": [
+      "104.21.26.243",
+      "172.67.139.167"
+     ],
+     "shared_with": [
+      "mabosway.vip"
+     ]
+    },
+    "ns": {
+     "value": [
+      "dion.ns.cloudflare.com",
+      "laura.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "iconwin.app",
+      "oribet.app",
+      "royalslot.app",
+      "slotking69.app"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "interwin.biz",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "seginiaja.com",
+      "assets.adobedtm.com",
+      "use.typekit.net",
+      "www.jewson.co.uk"
+     ],
+     "shared_with": [
+      "ibet44.online",
+      "interwin.id",
+      "interwin.site",
+      "royalslot.fun"
+     ]
+    },
+    "ns": {
+     "value": [
+      "bailey.ns.cloudflare.com",
+      "terin.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "ibet44.online",
+      "interwin.me",
+      "royalslot.fun"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "interwin.fun",
+   "signals": {
+    "ns": {
+     "value": [
+      "jewel.ns.cloudflare.com",
+      "yahir.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "interwin.info",
+      "interwin.today",
+      "interwin.vip",
+      "interwin.win"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "interwin.id",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "imageslibrary.photos",
+      "assets.adobedtm.com",
+      "use.typekit.net",
+      "www.jewson.co.uk"
+     ],
+     "shared_with": [
+      "ibet44.info",
+      "ibet44.online",
+      "interwin.biz"
+     ]
+    },
+    "ns": {
+     "value": [
+      "karl.ns.cloudflare.com",
+      "paislee.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "ibet44.info",
+      "interwin.one",
+      "royalslot.online"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "interwin.im",
+   "signals": {
+    "ns": {
+     "value": [
+      "garret.ns.cloudflare.com",
+      "teresa.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "aoncash.fun",
+      "betberry.club",
+      "maha168.fun",
+      "oribet.site"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "interwin.info",
+   "signals": {
+    "tracker": {
+     "value": [
+      "G-0LSM1YJSPZ"
+     ],
+     "shared_with": [
+      "bandar55.net",
+      "betberry.net",
+      "depoxito.co",
+      "interwin.today",
+      "royalslot.fun",
+      "virtusplay.net"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "ik.imagekit.io",
+      "plazaitdotid.pages.dev",
+      "wa.me",
+      "api.qrserver.com"
+     ],
+     "shared_with": [
+      "bandar55.net",
+      "betberry.net",
+      "ezebet.app",
+      "ezebet.com",
+      "ezebet.xyz",
+      "interwin.one"
+     ]
+    },
+    "ns": {
+     "value": [
+      "jewel.ns.cloudflare.com",
+      "yahir.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "interwin.fun",
+      "interwin.today",
+      "interwin.vip",
+      "interwin.win"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "interwin.me",
+   "signals": {
+    "tracker": {
+     "value": [
+      "GTM-KL7BC3L"
+     ],
+     "shared_with": [
+      "depo168.cc",
+      "depo168.org",
+      "depoxito.cc",
+      "interwin.site",
+      "nusabet.store"
+     ]
+    },
+    "ns": {
+     "value": [
+      "bailey.ns.cloudflare.com",
+      "terin.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "ibet44.online",
+      "interwin.biz",
+      "royalslot.fun"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "interwin.net",
+   "signals": {
+    "favicon": {
+     "value": 549164559,
+     "shared_with": [
+      "interwin.org"
+     ]
+    },
+    "tracker": {
+     "value": [
+      "G-J7K9FF2SXT",
+      "G-L34GNCG36X",
+      "GTM-M6LJ4RV7",
+      "GTM-TWMKG8MB",
+      "1183783650754495"
+     ],
+     "shared_with": [
+      "interwin.org"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "files.sitestatic.net",
+      "www.interwin.com",
+      "telegram.me",
+      "direct.lc.chat"
+     ],
+     "shared_with": [
+      "betberry.live",
+      "betberry.one",
+      "depo168.live",
+      "depo168.store",
+      "hokbet.top",
+      "interwin.org"
+     ]
+    },
+    "ip": {
+     "value": [
+      "45.194.53.26",
+      "45.194.53.52"
+     ],
+     "shared_with": [
+      "interwin.org",
+      "slotking69.com"
+     ]
+    },
+    "ns": {
+     "value": [
+      "meiling.ns.cloudflare.com",
+      "theo.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "interwin.org"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "interwin.one",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "ik.imagekit.io",
+      "via.placeholder.com"
+     ],
+     "shared_with": [
+      "betberry.com",
+      "depo168.com",
+      "interwin.info",
+      "interwin.today",
+      "mabosbet.org",
+      "mabosway.co"
+     ]
+    },
+    "ns": {
+     "value": [
+      "karl.ns.cloudflare.com",
+      "paislee.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "ibet44.info",
+      "interwin.id",
+      "royalslot.online"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "interwin.org",
+   "signals": {
+    "favicon": {
+     "value": 549164559,
+     "shared_with": [
+      "interwin.net"
+     ]
+    },
+    "tracker": {
+     "value": [
+      "G-J7K9FF2SXT",
+      "G-L34GNCG36X",
+      "GTM-M6LJ4RV7",
+      "GTM-TWMKG8MB",
+      "1183783650754495"
+     ],
+     "shared_with": [
+      "interwin.net"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "files.sitestatic.net",
+      "www.interwin.com",
+      "telegram.me",
+      "direct.lc.chat"
+     ],
+     "shared_with": [
+      "betberry.live",
+      "betberry.one",
+      "depo168.live",
+      "depo168.store",
+      "hokbet.top",
+      "interwin.net"
+     ]
+    },
+    "ip": {
+     "value": [
+      "45.194.53.26",
+      "45.194.53.52"
+     ],
+     "shared_with": [
+      "interwin.net",
+      "slotking69.com"
+     ]
+    },
+    "ns": {
+     "value": [
+      "meiling.ns.cloudflare.com",
+      "theo.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "interwin.net"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "interwin.pro",
+   "signals": {
+    "ns": {
+     "value": [
+      "bob.ns.cloudflare.com",
+      "violet.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "bola99.fun",
+      "ibet44.pro",
+      "oribet.live"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "interwin.site",
+   "signals": {
+    "tracker": {
+     "value": [
+      "G-404GXE7LR3",
+      "GTM-KL7BC3L"
+     ],
+     "shared_with": [
+      "depo168.cc",
+      "depo168.org",
+      "depoxito.cc",
+      "interwin.me",
+      "nusabet.one",
+      "nusabet.store"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "seginiaja.com",
+      "res.cloudinary.com"
+     ],
+     "shared_with": [
+      "bet2slot.cc",
+      "bet2slot.info",
+      "hobi188.co",
+      "interwin.biz",
+      "nusabet.top",
+      "royalslot.fun"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "interwin.today",
+   "signals": {
+    "tracker": {
+     "value": [
+      "G-0LSM1YJSPZ"
+     ],
+     "shared_with": [
+      "bandar55.net",
+      "betberry.net",
+      "depoxito.co",
+      "interwin.info",
+      "royalslot.fun",
+      "virtusplay.net"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "ik.imagekit.io",
+      "plazaitdotid.pages.dev",
+      "wa.me"
+     ],
+     "shared_with": [
+      "bandar55.net",
+      "betberry.net",
+      "ezebet.app",
+      "ezebet.com",
+      "ezebet.xyz",
+      "interwin.info"
+     ]
+    },
+    "ns": {
+     "value": [
+      "jewel.ns.cloudflare.com",
+      "yahir.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "interwin.fun",
+      "interwin.info",
+      "interwin.vip",
+      "interwin.win"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "interwin.vip",
+   "signals": {
+    "ns": {
+     "value": [
+      "jewel.ns.cloudflare.com",
+      "yahir.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "interwin.fun",
+      "interwin.info",
+      "interwin.today",
+      "interwin.win"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "interwin.win",
+   "signals": {
+    "ns": {
+     "value": [
+      "jewel.ns.cloudflare.com",
+      "yahir.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "interwin.fun",
+      "interwin.info",
+      "interwin.today",
+      "interwin.vip"
+     ]
+    }
+   }
+  }
+ ],
+ "home": {
+  "url": "https://interwin.org/",
+  "status": 200,
+  "path": "work/shots/interwin.org_home.png",
+  "text": "Promotions\nHelp\nLogin\nRegister\nSlots\nLive\nSports\nCasino\nCockfight\nFish Shooting\nE-Games\nWelcome to Interwin !! No.1 Online Casino Malaysia.\nSlots\nSee All\nAll\nPopular\nNew\nHold And Win\nBuy Bonus Feature\nJackpot\nRTP 97.03%\n\nPlay\n\nDEMO\nRTP 97.00%\n\nPlay\n\nDEMO\nRTP 97.10%\n\nPlay\n\nDEMO\nRTP 97.00%\n\nPlay\n\nRTP 97.00%\n\nPlay\n\nDEMO\nRTP 96.52%\n\nPlay\n\nDEMO\nRTP 97.00%\n\nPlay\n\nDEMO\nRTP 96.52%\n\nPlay\n\nDEMO\nRTP 96.95%\n\nPlay\n\nRTP 96.77%\n\nPlay\n\nDEMO\nRTP 96.58%\n\nPlay\n\nRTP 97.10%\n\nPlay\n\nRTP 96.00%\n\nPlay\n\nDEMO\nRTP 96.48%\n\nPlay\n\nDEMO\nPopular Live Casino\nSee All\nE-Games\nSee All\nSports\nSee All\nDownload the App\nPlay Now, Win Now!\nScan to Download. Play everywhere at anytime\n0\nAndroid\nAffiliate Program\nBrowse All Promos\nFAQs\nInformation\nAbout Us\nAffiliate Program\nResponsible Gaming\nHelp\n24/7 support\nFAQs\nContact Us\nTerms & Conditions\nUser Agreement\nPrivacy Policy\nPayment Methods\nPlatform Service Provider\nFollow Us\n©2026 . All rights reserved | 18+ | v2.6\nContact Us\nHackathon 303 | https://www.interwin.org/ | 6/12/2026, 03.24.21 WIB | 2026-12-05T20:24:21.739Z\nHackathon 303 | https://www.interwin.org/ | 6/12/2026, 03.24.21 WIB | 2026-12-05T20:24:21.793Z"
+ },
+ "pay": null,
+ "alt": null,
+ "pay_url": null,
+ "alt_url": null,
+ "alt_doms": [],
+ "headers": "GET https://interwin.org/ HTTP/1.1\nHost: interwin.org\n\nHTTP/1.1 200 OK\nDate: Sat, 05 Dec 2026 20:24:14 GMT\nContent-Type: text/html; charset=utf-8\nServer: cloudflare\ncf-cache-status: DYNAMIC\nCF-RAY: a655c5f11f64a3ec-SIN",
+ "inf": {
+  "domain": "interwin.org",
+  "a": [
+   "45.194.53.26",
+   "45.194.53.52"
+  ],
+  "ns": [
+   "meiling.ns.cloudflare.com",
+   "theo.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "e97fc19d4c5cd98f45fc58b5b3eff5323ea831fe71ff4534ca5f8f0bd029561f",
+   "san": [
+    "*.interwin.org",
+    "interwin.org"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-13",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "en": {
+  "domain": "interwin.org",
+  "status": 200,
+  "server": "cloudflare",
+  "powered": "",
+  "cf_ray": "a65552a1f8dfa3ec-SIN",
+  "title": "Interwin | Trusted Malaysia Online Casino – Slots & Sportsbook In Asia",
+  "desc": "",
+  "asset_hosts": [
+   "files.sitestatic.net",
+   "www.googletagmanager.com",
+   "www.interwin.com",
+   "telegram.me",
+   "direct.lc.chat",
+   "www.facebook.com"
+  ],
+  "ga": [
+   "G-J7K9FF2SXT",
+   "G-L34GNCG36X"
+  ],
+  "gtm": [
+   "GTM-M6LJ4RV7",
+   "GTM-TWMKG8MB"
+  ],
+  "adsense": [],
+  "pixel": [
+   "1183783650754495"
+  ],
+  "tiktok": [],
+  "judol": [
+   "slot",
+   "rtp",
+   "deposit",
+   "withdraw",
+   "wd",
+   "bonus",
+   "jackpot",
+   "casino",
+   "sportsbook"
+  ],
+  "legal": [
+   "18+",
+   "terms",
+   "privacy"
+  ],
+  "mirrors": [
+   "3mplay3.net",
+   "ampproject.org",
+   "anjcdn.org",
+   "facebook.com",
+   "facebook.net",
+   "freebrandly.com",
+   "gmail.com",
+   "google.com",
+   "googleapis.com",
+   "googletagmanager.com",
+   "gstatic.com",
+   "instagram.com",
+   "interwin.com",
+   "interwin.net",
+   "interwinhuat.com",
+   "line.me",
+   "livechat.com",
+   "livechatinc.com",
+   "p0.id",
+   "signal.me",
+   "sitestatic.net",
+   "style.top",
+   "tiktok.com",
+   "twitter.com",
+   "w3.org",
+   "whatsapp.com",
+   "youtube.com"
+  ],
+  "favicon": {
+   "url": "https://files.sitestatic.net/ImageFile/20261121164820000000d382d76ae1__UGGLOBAL_NS3__234x234.webp",
+   "mmh3": 549164559,
+   "sha": "864653e8f65755c49ebf5153",
+   "size": 5010
+  },
+  "has_linkalt": false
+ },
+ "status": 200,
+ "fetched_at": "2026-12-06T03:24:22+07:00"
+}

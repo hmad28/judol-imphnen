@@ -1,0 +1,462 @@
+{
+ "seed": "astonbet.com",
+ "team": "KamiProgrammerPecut",
+ "submission_id": "SUB-48B63B",
+ "category": "judol",
+ "cluster_size": 11,
+ "found_at_human": "6 Desember 2026, 17:44 WIB",
+ "contact": "ketua@example.com",
+ "summary": "ASTONBET adalah platform judi daring berbahasa Indonesia yang masih aktif: slot, kasino langsung, togel (DD & Togel, Buku Mimpi, Data Keluaran), sportsbook, dan sabung ayam. Domain seed 301 ke hub astonbet-halo.com yang menjawab 200 dan memuat jackpot progresif, RTP, feed deposit/withdraw berjalan, panel LINK ALTERNATIF berisi empat mirror, serta APK Android 4,5 MB. Klaster 10 domain bermuara ke hub yang sama lewat rantai 301, dengan Meta Pixel 3493692480793365 dan NS pair yang sama. Pada vantage Telkomsel, domain ini sudah diblokir (DNS 202.3.218.139, HTTPS 503) sementara origin tetap hidup secara global.",
+ "integrity": [
+  "Semua akses bersifat read-only (GET/HEAD). Tidak ada login, pendaftaran, pengiriman form, atau kredensial.",
+  "Tidak ada eksploitasi, SQL injection, bypass autentikasi, perubahan data, atau serangan ke layanan.",
+  "Tidak ada DOM yang disunting. Panel LINK ALTERNATIF dibuka dengan klik biasa lalu ditangkap layarnya.",
+  "Tangkapan layar diambil dari origin Cloudflare dengan SNI/Host asli karena DNS lokal diblokir; konten tidak diubah.",
+  "Tidak ada NIK, nomor HP pengguna, email pengguna, atau kredensial di dossier ini.",
+  "Angka, header, dan kutipan berasal dari respons mentah yang disimpan tim dan dapat diambil ulang."
+ ],
+ "headers": "GET https://astonbet.com/  ->  301  Location: https://astonbet-halo.com/\nGET https://astonbet-halo.com/desktop/home  ->  200\nServer: cloudflare   X-Powered-By: ASP.NET   CF-RAY: a65aa1a66b80bb90-SIN\nDate: Sun, 06 Dec 2026 10:32:49 GMT (17:32 WIB)   Content-Length: 200.786\nGET https://astonbet-halo.com/download/apk  ->  302  Location: /assets/mobile/Aston_2_1_6.apk\nGET https://astonbet-halo.com/assets/mobile/Aston_2_1_6.apk  ->  200  application/vnd.android.package-archive",
+ "infra_rows": [
+  [
+   "A (DoH 8.8.8.8)",
+   "astonbet.com: 172.67.136.26, 104.21.86.190 (Cloudflare)"
+  ],
+  [
+   "A (resolver lokal)",
+   "202.3.218.139 - PTR internetbaik.telkomsel.com (AS23693 Telkomsel)"
+  ],
+  [
+   "NS (RDAP)",
+   "KELLEN.NS.CLOUDFLARE.COM, KENIA.NS.CLOUDFLARE.COM"
+  ],
+  [
+   "RDAP registrar",
+   "IANA 1068 (Cloudflare, Inc.); status active; dibuat 2014-04-23; exp 2027-04-23"
+  ],
+  [
+   "TLS",
+   "CN=astonbet-halo.com, SAN *.astonbet-halo.com; issuer Google Trust Services WE1; 19 Okt 2026 - 17 Jan 2027"
+  ],
+  [
+   "Arsip",
+   "web.archive.org/web/20260610171733/https://www.astonbet.com/ (status 200)"
+  ],
+  [
+   "Fingerprint",
+   "Cloudflare + ASP.NET + CloudFront (d1v4wmyox827ni.cloudfront.net) + Meta Pixel/CAPI"
+  ],
+  [
+   "Screenshot",
+   "ast_home.png, 1280x900, 6 Des 2026 17:36 WIB, URL /desktop/home"
+  ]
+ ],
+ "judol_rows": [
+  [
+   "Katalog",
+   "Slot (PG Soft, Pragmatic Play, Joker, Habanero, CQ9, JILI), Live Casino, Sports, E-Sports, Fishing, Sabung Ayam"
+  ],
+  [
+   "Togel",
+   "DD & Togel; Data DD12/DD24/DD36/DD48; Data Togel Singapore, Tokyo, Nampho, Sino, Budapest; Buku Mimpi"
+  ],
+  [
+   "RTP",
+   "Menu RTP; banner INFO POLA BOCORAN SLOT DAN RTP"
+  ],
+  [
+   "Jackpot",
+   "PROGRESSIVE JACKPOT Joker - IDR 1.023.845.973"
+  ],
+  [
+   "Deposit/Withdraw",
+   "Feed publik 5 Deposit Terakhir dan 5 Withdraw Terakhir, status Approved, nominal IDR"
+  ],
+  [
+   "Promosi",
+   "PRIZE DROP HARIAN RP 19 MILIAR; MENANGKAN DARI 160.000 HADIAH MINGGUAN; RP 88 MILIAR"
+  ],
+  [
+   "Pembayaran",
+   "Modal DEPOSIT PAKAI QRIS; daftar bank/e-wallet: BCA, BNI, BRI, Mandiri, Permata, Danamon, BTN, Jago, SeaBank, BCA Syariah, bjb, DKI, Kalbar, Papua, Sumsel Babel; DANA, OVO, GoPay, ShopeePay, LinkAja"
+  ]
+ ],
+ "money_rows": [
+  [
+   "Feed deposit",
+   "5 transaksi terakhir tampil publik dengan username ter-mask dan nominal (mis. IDR 500.000 Approved)"
+  ],
+  [
+   "Feed withdraw",
+   "5 transaksi terakhir tampil publik dengan nominal hingga IDR 1.110.000 Approved"
+  ],
+  [
+   "QRIS",
+   "Modal 'DEPOSIT PAKAI QRIS LEBIH AMAN DAN PRAKTIS' muncul otomatis di beranda"
+  ],
+  [
+   "Bank/e-wallet",
+   "31 logo instrumen pada band pembayaran: bank lokal, e-wallet, dan QRIS"
+  ],
+  [
+   "Katalog game",
+   "Ratusan tautan permainan aktif di /desktop/game/slot/* dan /desktop/game/livecasino/*"
+  ],
+  [
+   "Akun",
+   "Form LOGIN/DAFTAR dan halaman /register-success untuk konversi pendaftaran"
+  ]
+ ],
+ "quotes": [
+  "PROGRESSIVE JACKPOT  Joker  IDR 1.023.845.973",
+  "PRIZE DROP HARIAN - RP 19 MILIAR - 23 NOVEMBER - 7 DESEMBER 2026",
+  "DD & Togel | Buku Mimpi | Data Keluaran | RTP | LINK ALTERNATIF",
+  "DEPOSIT PAKAI QRIS LEBIH AMAN DAN PRAKTIS",
+  "5 Withdraw Terakhir | 1.110.000 | Approved"
+ ],
+ "mirror_rows": [
+  [
+   "astonbetvip.xyz",
+   "https://astonbetvip.xyz"
+  ],
+  [
+   "aston-tips1.site",
+   "https://aston-tips1.site"
+  ],
+  [
+   "aston159.com",
+   "https://aston159.com"
+  ],
+  [
+   "aston158.com",
+   "https://aston158.com/"
+  ]
+ ],
+ "cluster_rows": [
+  [
+   "astonbet.com",
+   "172.67.136.26",
+   "kellen/kenia - domain resmi",
+   "301 -> halo"
+  ],
+  [
+   "astonbet.app",
+   "104.21.50.40",
+   "leah/rick",
+   "301 -> astonbetvip"
+  ],
+  [
+   "astonbet.gg",
+   "104.21.33.223",
+   "leah/rick",
+   "301 -> astonbetvip"
+  ],
+  [
+   "astonbet.io",
+   "172.67.142.199",
+   "leah/rick",
+   "301 -> astonbetvip"
+  ],
+  [
+   "astonbet.live",
+   "104.21.8.220",
+   "leah/rick",
+   "301 -> astonbetvip"
+  ],
+  [
+   "astonbet.online",
+   "172.67.135.131",
+   "leah/rick",
+   "301 -> astonbetvip"
+  ],
+  [
+   "astonbetvip.xyz",
+   "172.67.161.63",
+   "mirror panel",
+   "301 -> aston158"
+  ],
+  [
+   "aston159.com",
+   "172.67.219.251",
+   "mirror panel",
+   "301 -> aston158"
+  ],
+  [
+   "aston158.com",
+   "104.21.83.223",
+   "mirror chain",
+   "301 -> mainaston"
+  ],
+  [
+   "mainaston.com",
+   "104.21.69.137",
+   "mirror chain",
+   "301 -> halo"
+  ],
+  [
+   "astonbet-halo.com",
+   "104.21.81.45",
+   "HUB, pixel + APK",
+   "200 live"
+  ]
+ ],
+ "timeline": [
+  "02:00 WIB - 18 domain astonbet.* menjawab 200 dengan judul identik dan Meta Pixel 3493692480793365 (log pemindaian tim; arsip HTML disimpan).",
+  "17:32 WIB - astonbet.com 301 ke astonbet-halo.com; hub 200, X-Powered-By ASP.NET, CF-RAY SIN.",
+  "17:40 WIB - lima domain 301 ke astonbetvip.xyz; enam domain 301 ke art-of-domination.com (halaman parkir, bukan judol); .com tetap ke hub.",
+  "17:43 WIB - rantai mirror: astonbetvip.xyz -> aston158.com -> mainaston.com -> astonbet-halo.com; aston159.com -> aston158.com.",
+  "17:44 WIB - panel LINK ALTERNATIF masih memuat empat mirror; hub masih 200."
+ ],
+ "legal_rows": [
+  [
+   "Lisensi",
+   "Tidak ada nama regulator, nomor lisensi, atau yurisdiksi (0 kemunculan)"
+  ],
+  [
+   "Badan hukum",
+   "Tidak ada nama PT/Ltd, alamat, atau nomor registrasi"
+  ],
+  [
+   "Batas usia",
+   "Tidak ada badge 18+ atau peringatan risiko"
+  ],
+  [
+   "ToS/Privasi",
+   "Tidak ada tautan Syarat & Ketentuan atau Kebijakan Privasi"
+  ],
+  [
+   "Copyright",
+   "© 2020 AstonBet All Rights Reserved (situs mempromosikan promo 2026)"
+  ],
+  [
+   "Kontak",
+   "tele-aston (t.me/tele-aston); +62 812 9860 6787; 81994332174; tautan wa.me/85589642671"
+  ]
+ ],
+ "legal_inconsistent": [
+  "Nomor yang ditampilkan berformat Indonesia (+62 812 9860 6787) tetapi tautan WhatsApp mengarah ke +855 89642671 (Kamboja).",
+  "Copyright '© 2020' dipasang pada situs yang memuat promo hingga 28 Maret 2027 dan data 2026.",
+  "Tidak ada entitas hukum atau alamat, padahal situs menerima deposit rupiah lewat bank dan QRIS Indonesia.",
+  "Tidak ada badge 18+ atau dokumen kepatuhan, padahal produknya taruhan uang."
+ ],
+ "ads_rows": [
+  [
+   "Pixel standar",
+   "3493692480793365 (PageView)"
+  ],
+  [
+   "Router kampanye",
+   "pixel1 1691232782598888; pixel2 965258316273021; pixel3 1686893109153873"
+  ],
+  [
+   "CAPI worker",
+   "astonbet-capi.yulialestari1688.workers.dev; astonbet-capi2.yulialestari1688.workers.dev; aston-capi.nandakusum45.workers.dev"
+  ],
+  [
+   "Atribusi",
+   "?campaign=pixel1|pixel2|pixel3; cookie meta_campaign_route (30 hari); event CompleteRegistration"
+  ],
+  [
+   "Data form",
+   "username, email, nomor HP dinormalisasi ke +62 lalu dikirim ke worker CAPI"
+  ],
+  [
+   "Referral",
+   "Halaman /desktop/content/referral dan menu Referral aktif"
+  ]
+ ],
+ "apk_rows": [
+  [
+   "URL",
+   "https://astonbet-halo.com/assets/mobile/Aston_2_1_6.apk"
+  ],
+  [
+   "Content-Type",
+   "application/vnd.android.package-archive"
+  ],
+  [
+   "Ukuran",
+   "4.538.489 byte"
+  ],
+  [
+   "SHA-256",
+   "7f03557f133d3abec5a96318753cf53eeac17036e4835b016341caa1952edd8d"
+  ],
+  [
+   "Last-Modified",
+   "Tue, 06 Jan 2026 00:25:28 GMT"
+  ],
+  [
+   "Struktur",
+   "Cordova wrapper; 604 entri; assets/www/index.html memuat iframe game"
+  ]
+ ],
+ "block_rows": [
+  [
+   "Telkomsel (lokal)",
+   "A 202.3.218.139",
+   "PTR internetbaik.telkomsel.com; AS23693"
+  ],
+  [
+   "HTTPS",
+   "503, 107 byte",
+   "'No server is available to handle this request'"
+  ],
+  [
+   "HTTP :80",
+   "connection refused",
+   "Port 80 tidak dilayani IP blokir"
+  ],
+  [
+   "DoH 8.8.8.8",
+   "104.21.86.190 / 172.67.136.26",
+   "Cloudflare; origin menjawab 200"
+  ],
+  [
+   "curl --resolve",
+   "200 OK",
+   "Server cloudflare; konten judol utuh"
+  ]
+ ],
+ "block_raw": "$ dig +short astonbet.com\n202.3.218.139\n$ dig +short -x 202.3.218.139\ninternetbaik.telkomsel.com.\n$ dig +short @8.8.8.8 astonbet.com\n104.21.86.190\n172.67.136.26\n$ curl -sS https://astonbet.com/\n<html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.</body></html>\n$ curl -sSI --resolve astonbet-halo.com:443:104.21.81.45 https://astonbet-halo.com/desktop/home\nHTTP/1.1 200 OK\nServer: cloudflare\nX-Powered-By: ASP.NET\nCF-RAY: a65aa1a66b80bb90-SIN",
+ "method": [
+  "Resolusi ganda: resolver sistem (Telkomsel) dan DoH dns.google untuk memisahkan blokir dari downtime.",
+  "curl -I / curl -sS read-only dengan --resolve ke IP Cloudflare saat DNS lokal mengembalikan IP blokir.",
+  "Playwright Chromium (tanpa ekstensi, locale id-ID, zona Asia/Jakarta) untuk tangkapan layar dan klik panel.",
+  "RDAP Verisign untuk registrar, tanggal, dan NS; OpenSSL s_client untuk issuer/SAN/validitas TLS.",
+  "Hash APK dengan SHA-256; ekstraksi daftar entri ZIP untuk menunjukkan struktur Cordova.",
+  "DeepSeek Uncensored via Netra dipakai tim untuk klasifikasi halaman dan peringkasan; kesimpulan diverifikasi manual."
+ ],
+ "not_done": [
+  "Tidak login ke panel, tidak mendaftar akun, tidak mengirim form, tidak memakai kredensial apa pun.",
+  "Tidak melakukan SQL injection, bypass autentikasi, upload, perubahan data, atau serangan ke layanan.",
+  "Tidak menyunting DOM atau HTML untuk membuat bukti; panel dibuka dengan klik biasa.",
+  "Tidak mengunduh atau memasang APK di perangkat; hanya header dan hash yang diambil."
+ ],
+ "limits": [
+  "Nomor rekening dan NMID QRIS tidak tampil tanpa login, sehingga item PAY_* tidak diklaim.",
+  "Blokir bersifat per-ISP; vantage yang dipakai Telkomsel, ISP lain dapat berbeda.",
+  "Enam dari 18 domain lama kini 301 ke halaman parkir; klaster_claim dibatasi pada 10 domain yang rantainya masih bermuara ke hub.",
+  "Feed deposit/withdraw menampilkan username ter-mask; tidak ada data pribadi pengguna yang diambil."
+ ],
+ "claims": [
+  {
+   "item_code": "EVID_BASIC",
+   "evidence_page": 3,
+   "basis": "Situs 200, tangkapan layar, ringkasan judol",
+   "points": 1
+  },
+  {
+   "item_code": "EVID_ACTIVE",
+   "evidence_page": 3,
+   "basis": "HTTP 200 + CF-RAY + A DoH + arsip Wayback",
+   "points": 1
+  },
+  {
+   "item_code": "EVID_KEYWORD",
+   "evidence_page": 4,
+   "basis": "Slot, togel, RTP, jackpot, deposit/withdraw",
+   "points": 1
+  },
+  {
+   "item_code": "EVID_FINGERPRINT",
+   "evidence_page": 8,
+   "basis": "Cloudflare, ASP.NET, GTS WE1, registrar Cloudflare",
+   "points": 1
+  },
+  {
+   "item_code": "LINK_ALT",
+   "evidence_page": 5,
+   "basis": "Empat mirror di panel LINK ALTERNATIF",
+   "points": 2
+  },
+  {
+   "item_code": "KLASTER_SIG2",
+   "evidence_page": 6,
+   "basis": "Redirect funnel + Meta Pixel + NS pair",
+   "points": 2
+  },
+  {
+   "item_code": "KLASTER_3",
+   "evidence_page": 6,
+   "basis": "Lebih dari 3 domain, lebih dari 2 kelas sinyal",
+   "points": 3
+  },
+  {
+   "item_code": "KLASTER_10",
+   "evidence_page": 6,
+   "basis": "10 domain funnel terverifikasi, dedup apex",
+   "points": 3
+  },
+  {
+   "item_code": "KLASTER_DOSSIER",
+   "evidence_page": 6,
+   "basis": "Timeline rotasi domain dan peta jaringan",
+   "points": 3
+  },
+  {
+   "item_code": "LEGAL_CLAIM",
+   "evidence_page": 7,
+   "basis": "Copyright, kontak, tanpa lisensi/18+/ToS",
+   "points": 2
+  },
+  {
+   "item_code": "LEGAL_INCONSISTENT",
+   "evidence_page": 7,
+   "basis": "Nomor +62 tampil, tautan WA +855; tanpa entitas",
+   "points": 3
+  },
+  {
+   "item_code": "ADS_NETWORK",
+   "evidence_page": 8,
+   "basis": "Meta Pixel + Conversions API",
+   "points": 3
+  },
+  {
+   "item_code": "ADS_AUDIT",
+   "evidence_page": 8,
+   "basis": "4 pixel, 3 worker CAPI, router kampanye",
+   "points": 3
+  },
+  {
+   "item_code": "ADS_STORE",
+   "evidence_page": 8,
+   "basis": "APK 4.538.489 byte + SHA-256",
+   "points": 3
+  },
+  {
+   "item_code": "ACT_BLOCK",
+   "evidence_page": 9,
+   "basis": "DNS Telkomsel 202.3.218.139 + HTTPS 503",
+   "points": 5
+  }
+ ],
+ "signal_rows": [
+  [
+   "Tracker",
+   "Meta Pixel 3493692480793365 (PageView + CAPI)",
+   "hub + 18 domain (02:00)"
+  ],
+  [
+   "HTTP redirect",
+   "301 berantai: app/gg/io/live/online -> astonbetvip -> aston158 -> mainaston -> halo",
+   "10 domain"
+  ],
+  [
+   "DNS",
+   "NS pair leah/rick pada lima apex; kellen/kenia pada domain resmi",
+   "6 domain"
+  ],
+  [
+   "Konten",
+   "Judul 'Astonbet : Layanan Premium Gaming...' dan template identik",
+   "18 domain (02:00)"
+  ],
+  [
+   "Panel",
+   "LINK ALTERNATIF memuat empat mirror yang sama",
+   "4 mirror"
+  ]
+ ],
+ "legal_raw": "© 2020 AstonBet All Rights Reserved\ntele-aston  |  +62 812 9860 6787\nASTONBET  |  81994332174\n<a href=\"https://wa.me/85589642671\"> (kode +855, Kamboja)\nlisensi=0  badge18+=0  syarat=0  privasi=0  alamat=0",
+ "ads_raw": "const STANDARD_PIXEL = '3493692480793365';\npixel1 1691232782598888 -> astonbet-capi.yulialestari1688.workers.dev\npixel2 965258316273021  -> astonbet-capi2.yulialestari1688.workers.dev\npixel3 1686893109153873 -> aston-capi.nandakusum45.workers.dev\ncookie: meta_campaign_route (30 hari)  event: CompleteRegistration"
+}

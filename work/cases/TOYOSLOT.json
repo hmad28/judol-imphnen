@@ -1,0 +1,559 @@
+{
+ "brand": "TOYOSLOT",
+ "seed": "toyoslot.net",
+ "members": [
+  {
+   "domain": "toyoslot.app",
+   "signals": {
+    "ns": {
+     "value": [
+      "carl.ns.cloudflare.com",
+      "pam.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.one",
+      "hobi188.app",
+      "supraslot.site"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "toyoslot.bet",
+   "signals": {
+    "ns": {
+     "value": [
+      "ophelia.ns.cloudflare.com",
+      "tom.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.im",
+      "bola99.app",
+      "depo168.app",
+      "depoxito.app",
+      "hokbet.bet",
+      "iconwin.bet"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "toyoslot.biz",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "hiewr.h85cndf2moxnwjz.com",
+      "member.aryagames.com",
+      "iili.io",
+      "tinyurl.com",
+      "toyoslotvvip.com",
+      "tyxmp78.xyz"
+     ],
+     "shared_with": [
+      "toyoslot.cc",
+      "toyoslot.club",
+      "toyoslot.gg",
+      "toyoslot.info",
+      "toyoslot.me",
+      "toyoslot.net"
+     ]
+    },
+    "ns": {
+     "value": [
+      "leah.ns.cloudflare.com",
+      "rick.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.app",
+      "astonbet.gg",
+      "astonbet.io",
+      "astonbet.live",
+      "astonbet.online",
+      "ezebet.app"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "toyoslot.cc",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "hiewr.h85cndf2moxnwjz.com",
+      "member.aryagames.com",
+      "iili.io",
+      "tinyurl.com",
+      "toyoslotvvip.com",
+      "tyxmp78.xyz"
+     ],
+     "shared_with": [
+      "toyoslot.biz",
+      "toyoslot.club",
+      "toyoslot.gg",
+      "toyoslot.info",
+      "toyoslot.me",
+      "toyoslot.net"
+     ]
+    },
+    "ns": {
+     "value": [
+      "leah.ns.cloudflare.com",
+      "rick.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.app",
+      "astonbet.gg",
+      "astonbet.io",
+      "astonbet.live",
+      "astonbet.online",
+      "ezebet.app"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "toyoslot.club",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "hiewr.h85cndf2moxnwjz.com",
+      "member.aryagames.com",
+      "iili.io",
+      "tinyurl.com",
+      "toyoslotvvip.com",
+      "tyxmp78.xyz"
+     ],
+     "shared_with": [
+      "toyoslot.biz",
+      "toyoslot.cc",
+      "toyoslot.gg",
+      "toyoslot.info",
+      "toyoslot.me",
+      "toyoslot.net"
+     ]
+    },
+    "ns": {
+     "value": [
+      "leah.ns.cloudflare.com",
+      "rick.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.app",
+      "astonbet.gg",
+      "astonbet.io",
+      "astonbet.live",
+      "astonbet.online",
+      "ezebet.app"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "toyoslot.fun",
+   "signals": {
+    "ns": {
+     "value": [
+      "arturo.ns.cloudflare.com",
+      "diva.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "bandar55.vip",
+      "betberry.bet",
+      "bola99.vip",
+      "hokbet.pro",
+      "iconwin.vip",
+      "nusabet.pro"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "toyoslot.gg",
+   "signals": {
+    "favicon": {
+     "value": -472230015,
+     "shared_with": [
+      "toyoslot.me"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "301toyo.store",
+      "tyemp.xyz",
+      "toyoslotvip.cc",
+      "tinyurl.com",
+      "api.whatsapp.com"
+     ],
+     "shared_with": [
+      "ezebet.gg",
+      "mabosbet.xyz",
+      "supraslot.app",
+      "supraslot.asia",
+      "toyoslot.biz",
+      "toyoslot.cc"
+     ]
+    },
+    "ns": {
+     "value": [
+      "leah.ns.cloudflare.com",
+      "rick.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.app",
+      "astonbet.gg",
+      "astonbet.io",
+      "astonbet.live",
+      "astonbet.online",
+      "ezebet.app"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "toyoslot.info",
+   "signals": {
+    "favicon": {
+     "value": -2099891829,
+     "shared_with": [
+      "toyoslot.xyz"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "hiewr.h85cndf2moxnwjz.com",
+      "member.aryagames.com",
+      "iili.io",
+      "tinyurl.com",
+      "toyoslotvvip.com",
+      "tyxmp78.xyz"
+     ],
+     "shared_with": [
+      "toyoslot.biz",
+      "toyoslot.cc",
+      "toyoslot.club",
+      "toyoslot.gg",
+      "toyoslot.me",
+      "toyoslot.net"
+     ]
+    },
+    "ns": {
+     "value": [
+      "blakely.ns.cloudflare.com",
+      "peyton.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "toyoslot.xyz"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "toyoslot.me",
+   "signals": {
+    "favicon": {
+     "value": -472230015,
+     "shared_with": [
+      "toyoslot.gg"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "301toyo.store",
+      "tyemp.xyz",
+      "toyoslotvip.cc",
+      "tinyurl.com",
+      "api.whatsapp.com"
+     ],
+     "shared_with": [
+      "ezebet.gg",
+      "mabosbet.xyz",
+      "supraslot.app",
+      "supraslot.asia",
+      "toyoslot.biz",
+      "toyoslot.cc"
+     ]
+    },
+    "ns": {
+     "value": [
+      "jermaine.ns.cloudflare.com",
+      "rosa.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "toyoslot.org"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "toyoslot.net",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "hiewr.h85cndf2moxnwjz.com",
+      "member.aryagames.com",
+      "iili.io",
+      "tinyurl.com",
+      "toyoslotvvip.com",
+      "tyxmp78.xyz"
+     ],
+     "shared_with": [
+      "toyoslot.biz",
+      "toyoslot.cc",
+      "toyoslot.club",
+      "toyoslot.gg",
+      "toyoslot.info",
+      "toyoslot.me"
+     ]
+    },
+    "ip": {
+     "value": [
+      "104.21.60.163",
+      "172.67.198.35"
+     ],
+     "shared_with": [
+      "ezebet.io"
+     ]
+    },
+    "ns": {
+     "value": [
+      "leah.ns.cloudflare.com",
+      "rick.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.app",
+      "astonbet.gg",
+      "astonbet.io",
+      "astonbet.live",
+      "astonbet.online",
+      "ezebet.app"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "toyoslot.org",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "hiewr.h85cndf2moxnwjz.com",
+      "member.aryagames.com",
+      "iili.io",
+      "tinyurl.com",
+      "toyoslotvvip.com",
+      "tyxmp78.xyz"
+     ],
+     "shared_with": [
+      "toyoslot.biz",
+      "toyoslot.cc",
+      "toyoslot.club",
+      "toyoslot.gg",
+      "toyoslot.info",
+      "toyoslot.me"
+     ]
+    },
+    "ns": {
+     "value": [
+      "jermaine.ns.cloudflare.com",
+      "rosa.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "toyoslot.me"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "toyoslot.top",
+   "signals": {
+    "ns": {
+     "value": [
+      "julio.ns.cloudflare.com",
+      "magdalena.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "bandar55.club",
+      "bola99.pro",
+      "depoxito.bet",
+      "hobi188.club",
+      "ibet44.bet",
+      "mabosbet.bet"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "toyoslot.win",
+   "signals": {
+    "ns": {
+     "value": [
+      "lovisa.ns.cloudflare.com",
+      "rudy.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "aoncash.bet",
+      "aoncash.win",
+      "bandar55.app",
+      "bola99.win",
+      "depo168.bet",
+      "hokbet.win"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "toyoslot.xyz",
+   "signals": {
+    "favicon": {
+     "value": -2099891829,
+     "shared_with": [
+      "toyoslot.info"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "hiewr.h85cndf2moxnwjz.com",
+      "member.aryagames.com",
+      "iili.io",
+      "tinyurl.com",
+      "toyoslotvvip.com",
+      "tyxmp78.xyz"
+     ],
+     "shared_with": [
+      "toyoslot.biz",
+      "toyoslot.cc",
+      "toyoslot.club",
+      "toyoslot.gg",
+      "toyoslot.info",
+      "toyoslot.me"
+     ]
+    },
+    "ns": {
+     "value": [
+      "blakely.ns.cloudflare.com",
+      "peyton.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "toyoslot.info"
+     ]
+    }
+   }
+  }
+ ],
+ "home": {
+  "url": "https://toyoslot.net/",
+  "status": 200,
+  "path": "work/shots/toyoslot.net_home.png",
+  "text": "ID\nMasuk\nDaftar\nHome\nSlot\nTogel\nSportsbook\nLive Casino\nFishing\nKeuntungan\nAndroid App\n1\n2\n3\n4\n5\n6\n7\nHOT GAMES\nMahjong Wins 3 - Black Scatter\nMahjong Treasures 2 Dragon Scatter\nGates of Olympus Super Scatter\nStarlight Princess 1000\nGates of Olympus\nMahjong Ways\nAngka Susun\nMahjong Ways 2\nGates of Olympus 1000\nWild Bounty Showdown\nWild Bandito\nMahjong Wins 3 - Black Scatter\nMahjong Treasures 2 Dragon Scatter\nGates of Olympus Super Scatter\nStarlight Princess 1000\nGates of Olympus\nMahjong Ways\nAngka Susun\nMahjong Ways 2\nGates of Olympus 1000\nWild Bounty Showdown\nHOT WINNER\n***********. *.Sos\n3,454,700\n**roso\n3,064,200\n******** *** *ayan\n3,000,740\n****iadi\n2,899,850\n***** *****ANTO\n2,806,800\n******* ****** R S\n12,493,500\n*anto\n11,559,950\n****** ***yadi\n6,820,370\n****** BUBA\n3,700,120\n***** ****awan\n3,670,750\n***********. *.Sos\n3,454,700\n**roso\n3,064,200\n******** *** *ayan\n3,000,740\n****iadi\n2,899,850\n***** *****ANTO\n2,806,800\n******* ****** R S\n12,493,500\n*anto\n11,559,950\n****** ***yadi\n6,820,370\n****** BUBA\n3,700,120\n***** ****awan\n3,670,750\nHASIL TOGEL\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:39\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:39\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:39\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:39\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:39\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:39\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:39\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:39\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:39\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:39\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:39\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:39\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:39\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:39\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:39\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:39\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:39\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:39\n1\n2\n3\n4\n5\n6\n7\n8\nReward\nPeringkat\nReferral\nHelp Center\nDeposit\n1 menit 28 detik\nWithdrawal\n5 menit 24 detik\nToyoslot : Agen Slot Terpercaya, Situs Judi Bola, Agen Casino Online\n\nToyoSlot merupakan sebuah situs Judi Slot Online dan Situs Judi Bola yang menyediakan berbagai jenis permainan slot terbaik dan terlengkap yang semua bisa dapat dimainkan Judi Slot Terlengkap hanya dengan menggunakan 1 userid saja. Situs Judi Bola ToyoSlot juga telah menggunakan enskripsi terbaru sehingga menjamin keamanan data para member yang melakukan Daftar Slot Online tidak akan terjadi kebocoran data. Banyak sekali jenis permainan yang ada pada situs ToyoSlot, karena Bandar Bola Terbaik memiliki berbagai permainan Judi Slot Terlengkap yang akan memberikan anda kemenangan dan keuntungan setiap harinya. Bukan hanya itu saja, kita juga telah menggunakan server terbaik sehingga para bettor bermain dan melakukan taruhan tidak akan ada terjadi gangguan atau hambatan dalam permainan Taruhan Bola Terbesar.\n\nSebagai partner Bandar Bola Terbaik kami menyediakan berbagai jenis pasaran yang bisa dapat anda lakukan untuk melakukan Daftar Slot Online dengan nilai odds terbaik di seluruh Asia. Pada situs kami ToyoSlot sebagai Agen Casino Online dan Situs Slot Pragmatic yang terpercaya, tentunya memiliki beragam jenis taruhan di permainan sportbook maupun casino terlengkap. Anda bisa menemukan berbagai jenis taruhan seperti HDP, OverUnder, 1x2, Mix Parlay, dan masih banyak jenis taruhan lainnya yang tentunya semua bisa membuat anda mendapatkan keuntungan setiap harinya bersama ToyoSlot.\n\nJudi Slot Terlengkap, Bandar Bola Terbaik, Judi Slot Online, Agen Slot Pulsa\n\nSebagai Agen Slot Pulsa terbaik dan Agen Slot Terpercaya di Indonesia, kami juga menyediakan berbagai jenis promo dan bonus Situs Judi Bola yang bisa anda dapatkan dengan melakukan pendaftaran dan melakukan taruhan di situs ToyoSlot. Di Agen Slot Terpercaya anda bisa mendapatkan bonus khusus permainan slot yang akan langsung masuk kedalam userid saat melakukan deposit dengan pilihan bonus 150%,100%,50% dan bonus 20%. Anda bisa memilih bonus Agen Casino Online mana yang ingin anda dapatkan dalam bermain Judi Slot Online\n\nSelain itu, kami sebagai partner Situs Slot Pragmatic bukan hanya bonus new member saja yang bisa anda dapatkan dalam Taruhan Bola Terbesar, namun anda juga bisa memilih bonus lain di permainan Judi Slot Terlengkap yang anda sukai. Dan bukan hanya itu saja, Agen Slot Terpercaya juga memberikan bonus referral kepada anda yang berhasil mengajak teman atau rekan anda dalam bergabung disitus Bandar Bola Terbaik dan melakukan taruhan Judi Slot Online permainan yang ada pada ToyoSlot.\n\nDaftar Slot Online, Situs Slot Pragmatic, Situs Judi Bola, Judi Slot Terlengkap\n\nKami ToyoSlot sebagai Agen Slot Pulsa yang terpercaya, kami menyediakan berbagai jenis transaksi yang bisa dapat anda gunakan untuk melakukan Taruhan Bola Terbesar deposit maupun withdraw. Kami memiliki layanan customer service terbaik dan berpengalaman, sehingga anda akan dilayani dengan sepenuh hati dan melakukan proses transaksi deposit dan withdraw hanya 1-3 menit saja di Agen Slot Pulsa. Karena kami dijuluki sebagai Judi Slot Terlengkap, kami menyediakan transaksi deposit melalui transfer bank Bca, Bni, Mandiri, Bri, Danamon, Cimb, Permata, dan juga bisa melalui e-wallet seperti Dana, Ovo, LinkAja, Gopay, ShopeePay, yang pastinya anda juga bisa menggunakan deposit Pulsa Telkomsel & XL tanpa potongan, maka dari itu buruan Daftar Slot Online jangan sampai ketinggalan.\n\nToyoSlot sebagai situs Agen Casino Online kami memiliki layanan livechat 24jam setiap harinya nonstop. Jika ada hal yang kurang dimengerti dan ada kendala yang terjadi dalam permainan Situs Slot Pragmatic, anda bisa mengubungi kami melalui livechat maupun whatsapp yang akan dilayani oleh customer service kami yang profesional. Jadi situs ToyoSlot anda tidak perlu ragu lagi, mari gabung sekarang bersama kami untuk mendapatkan keuntungan dan promo yang bisa didapatkan setiap harinya.\n\nChat\nToyoslot\nRTP & POLA SLOT\nWhatsapp\nLink Alternatif 1\nLink Alternatif 2\nAndroid App\n\nbrandFooter\n\nKategori Game\nSlot\nTogel\nSportsbook\nLive Casino\nFishing\nLevel\nReward\nKomisi\nPromosi\nPembayaran\nonline\ndepo: \n10,000\nonline\ndepo: \n10,000\nonline\ndepo: \n10,000\nonline\ndepo: \n10,000\nSecurity\n\n© 2021 ToyoSlot, Inc. All rights reserved.\n\nJangan tampilkan hari ini\nX\nHackathon 303 | https://toyoslotvvip.com/ | 6/12/2026, 03.15.20 WIB | 2026-12-05T20:15:20.932Z\nHackathon 303 | https://toyoslotvvip.com/ | 6/12/2026, 03.15.20 WIB | 2026-12-05T20:15:20.952Z"
+ },
+ "pay": null,
+ "alt": {
+  "url": "https://toyoslot.net/linkalternatif",
+  "status": 200,
+  "path": "work/shots/toyoslot.net_alt.png",
+  "text": "ID\nMasuk\nDaftar\nHome\nSlot\nTogel\nSportsbook\nLive Casino\nFishing\nKeuntungan\nAndroid App\n1\n2\n3\n4\n5\n6\n7\nHOT GAMES\nMahjong Wins 3 - Black Scatter\nMahjong Treasures 2 Dragon Scatter\nGates of Olympus Super Scatter\nStarlight Princess 1000\nGates of Olympus\nMahjong Ways\nAngka Susun\nMahjong Ways 2\nGates of Olympus 1000\nWild Bounty Showdown\nWild Bandito\nMahjong Wins 3 - Black Scatter\nMahjong Treasures 2 Dragon Scatter\nGates of Olympus Super Scatter\nStarlight Princess 1000\nGates of Olympus\nMahjong Ways\nAngka Susun\nMahjong Ways 2\nGates of Olympus 1000\nWild Bounty Showdown\nHOT WINNER\n***********. *.Sos\n3,454,700\n**roso\n3,064,200\n******** *** *ayan\n3,000,740\n****iadi\n2,899,850\n***** *****ANTO\n2,806,800\n******* ****** R S\n12,493,500\n*anto\n11,559,950\n****** ***yadi\n6,820,370\n****** BUBA\n3,700,120\n***** ****awan\n3,670,750\n***********. *.Sos\n3,454,700\n**roso\n3,064,200\n******** *** *ayan\n3,000,740\n****iadi\n2,899,850\n***** *****ANTO\n2,806,800\n******* ****** R S\n12,493,500\n*anto\n11,559,950\n****** ***yadi\n6,820,370\n****** BUBA\n3,700,120\n***** ****awan\n3,670,750\nHASIL TOGEL\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:33\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:33\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:33\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:33\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:33\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:33\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:33\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:33\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:33\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:33\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:33\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:33\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:33\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:33\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:33\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:33\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:33\nSingapore\n5635\n05-12-2026\nTutup dalam:\n13:44:33\n1\n2\n3\n4\n5\n6\n7\n8\nReward\nPeringkat\nReferral\nHelp Center\nDeposit\n1 menit 28 detik\nWithdrawal\n5 menit 24 detik\nToyoslot : Agen Slot Terpercaya, Situs Judi Bola, Agen Casino Online\n\nToyoSlot merupakan sebuah situs Judi Slot Online dan Situs Judi Bola yang menyediakan berbagai jenis permainan slot terbaik dan terlengkap yang semua bisa dapat dimainkan Judi Slot Terlengkap hanya dengan menggunakan 1 userid saja. Situs Judi Bola ToyoSlot juga telah menggunakan enskripsi terbaru sehingga menjamin keamanan data para member yang melakukan Daftar Slot Online tidak akan terjadi kebocoran data. Banyak sekali jenis permainan yang ada pada situs ToyoSlot, karena Bandar Bola Terbaik memiliki berbagai permainan Judi Slot Terlengkap yang akan memberikan anda kemenangan dan keuntungan setiap harinya. Bukan hanya itu saja, kita juga telah menggunakan server terbaik sehingga para bettor bermain dan melakukan taruhan tidak akan ada terjadi gangguan atau hambatan dalam permainan Taruhan Bola Terbesar.\n\nSebagai partner Bandar Bola Terbaik kami menyediakan berbagai jenis pasaran yang bisa dapat anda lakukan untuk melakukan Daftar Slot Online dengan nilai odds terbaik di seluruh Asia. Pada situs kami ToyoSlot sebagai Agen Casino Online dan Situs Slot Pragmatic yang terpercaya, tentunya memiliki beragam jenis taruhan di permainan sportbook maupun casino terlengkap. Anda bisa menemukan berbagai jenis taruhan seperti HDP, OverUnder, 1x2, Mix Parlay, dan masih banyak jenis taruhan lainnya yang tentunya semua bisa membuat anda mendapatkan keuntungan setiap harinya bersama ToyoSlot.\n\nJudi Slot Terlengkap, Bandar Bola Terbaik, Judi Slot Online, Agen Slot Pulsa\n\nSebagai Agen Slot Pulsa terbaik dan Agen Slot Terpercaya di Indonesia, kami juga menyediakan berbagai jenis promo dan bonus Situs Judi Bola yang bisa anda dapatkan dengan melakukan pendaftaran dan melakukan taruhan di situs ToyoSlot. Di Agen Slot Terpercaya anda bisa mendapatkan bonus khusus permainan slot yang akan langsung masuk kedalam userid saat melakukan deposit dengan pilihan bonus 150%,100%,50% dan bonus 20%. Anda bisa memilih bonus Agen Casino Online mana yang ingin anda dapatkan dalam bermain Judi Slot Online\n\nSelain itu, kami sebagai partner Situs Slot Pragmatic bukan hanya bonus new member saja yang bisa anda dapatkan dalam Taruhan Bola Terbesar, namun anda juga bisa memilih bonus lain di permainan Judi Slot Terlengkap yang anda sukai. Dan bukan hanya itu saja, Agen Slot Terpercaya juga memberikan bonus referral kepada anda yang berhasil mengajak teman atau rekan anda dalam bergabung disitus Bandar Bola Terbaik dan melakukan taruhan Judi Slot Online permainan yang ada pada ToyoSlot.\n\nDaftar Slot Online, Situs Slot Pragmatic, Situs Judi Bola, Judi Slot Terlengkap\n\nKami ToyoSlot sebagai Agen Slot Pulsa yang terpercaya, kami menyediakan berbagai jenis transaksi yang bisa dapat anda gunakan untuk melakukan Taruhan Bola Terbesar deposit maupun withdraw. Kami memiliki layanan customer service terbaik dan berpengalaman, sehingga anda akan dilayani dengan sepenuh hati dan melakukan proses transaksi deposit dan withdraw hanya 1-3 menit saja di Agen Slot Pulsa. Karena kami dijuluki sebagai Judi Slot Terlengkap, kami menyediakan transaksi deposit melalui transfer bank Bca, Bni, Mandiri, Bri, Danamon, Cimb, Permata, dan juga bisa melalui e-wallet seperti Dana, Ovo, LinkAja, Gopay, ShopeePay, yang pastinya anda juga bisa menggunakan deposit Pulsa Telkomsel & XL tanpa potongan, maka dari itu buruan Daftar Slot Online jangan sampai ketinggalan.\n\nToyoSlot sebagai situs Agen Casino Online kami memiliki layanan livechat 24jam setiap harinya nonstop. Jika ada hal yang kurang dimengerti dan ada kendala yang terjadi dalam permainan Situs Slot Pragmatic, anda bisa mengubungi kami melalui livechat maupun whatsapp yang akan dilayani oleh customer service kami yang profesional. Jadi situs ToyoSlot anda tidak perlu ragu lagi, mari gabung sekarang bersama kami untuk mendapatkan keuntungan dan promo yang bisa didapatkan setiap harinya.\n\nChat\nToyoslot\nRTP & POLA SLOT\nWhatsapp\nLink Alternatif 1\nLink Alternatif 2\nAndroid App\n\nbrandFooter\n\nKategori Game\nSlot\nTogel\nSportsbook\nLive Casino\nFishing\nLevel\nReward\nKomisi\nPromosi\nPembayaran\nonline\ndepo: \n10,000\nonline\ndepo: \n10,000\nonline\ndepo: \n10,000\nonline\ndepo: \n10,000\nSecurity\n\n© 2021 ToyoSlot, Inc. All rights reserved.\n\nX\nHackathon 303 | https://toyoslotvvip.com/ | 6/12/2026, 03.15.26 WIB | 2026-12-05T20:15:26.729Z\nHackathon 303 | https://toyoslotvvip.com/ | 6/12/2026, 03.15.26 WIB | 2026-12-05T20:15:26.733Z"
+ },
+ "pay_url": null,
+ "alt_url": "https://toyoslot.net/linkalternatif",
+ "alt_doms": [
+  "aryagames.com",
+  "h85cndf2moxnwjz.com",
+  "lf2hzmpcsbr9elaw4c.com",
+  "paran01a.com",
+  "style.top",
+  "tinyurl.com",
+  "toyo78.com",
+  "toyoslotvvip.com",
+  "tyxmp78.xyz",
+  "u002ftoyoslotvip.cc",
+  "u002ftoyoslotvip.club",
+  "u002ftoyoslotvip.info",
+  "u002ftoyoslotvvip.com"
+ ],
+ "headers": "GET https://toyoslot.net/ HTTP/1.1\nHost: toyoslot.net\n\nHTTP/1.1 200 OK\nDate: Sat, 05 Dec 2026 20:15:12 GMT\nContent-Type: text/html\nServer: cloudflare\nstrict-transport-security: max-age=2592000\ncf-cache-status: DYNAMIC\nNel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}\nCF-RAY: a655b8b9dc56a3ec-SIN\nalt-svc: h3=\":443\"; ma=86400",
+ "inf": {
+  "domain": "toyoslot.net",
+  "a": [
+   "104.21.60.163",
+   "172.67.198.35"
+  ],
+  "ns": [
+   "leah.ns.cloudflare.com",
+   "rick.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "4905dff5cbd34c3d2353a08244e033d8d4b7b2ed2c72b56f15bf5441c795b706",
+   "san": [
+    "*.toyoslot.net",
+    "toyoslot.net"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-05",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://toyoslot.net/favicon.ico",
+   "sha256": "d7f048315e004bb5734a581a16acec9e",
+   "bytes": 55257,
+   "mmh3": -1101206950
+  }
+ },
+ "en": {
+  "domain": "toyoslot.net",
+  "status": 200,
+  "server": "cloudflare",
+  "powered": "",
+  "cf_ray": "a65551eb3877a3ec-SIN",
+  "title": "Toyoslot : Link : Toyo78.com Situs Daftar Toyoslot Login",
+  "desc": "WHATSAPP : +62 813-8828-3388 | Toyoslot, Toyo4D adalah Situs Daftar Toyoslot, Link Alternatif Toyoslot, Website Login Toyoslot, Web Daftar Toyoslot, Toyoslot Login, Toyoslot Daftar",
+  "asset_hosts": [
+   "hiewr.h85cndf2moxnwjz.com",
+   "member.aryagames.com",
+   "iili.io",
+   "tinyurl.com",
+   "toyoslotvvip.com",
+   "tyxmp78.xyz"
+  ],
+  "ga": [],
+  "gtm": [],
+  "adsense": [],
+  "pixel": [],
+  "tiktok": [],
+  "judol": [
+   "slot",
+   "deposit",
+   "withdraw",
+   "togel",
+   "casino",
+   "sportsbook"
+  ],
+  "legal": [
+   "copyright"
+  ],
+  "mirrors": [
+   "aryagames.com",
+   "google.com",
+   "h85cndf2moxnwjz.com",
+   "lf2hzmpcsbr9elaw4c.com",
+   "paran01a.com",
+   "style.top",
+   "toyo78.com",
+   "u002ftoyoslotvip.cc",
+   "u002ftoyoslotvip.club",
+   "u002ftoyoslotvip.info",
+   "u002ftoyoslotvvip.com",
+   "w3.org"
+  ],
+  "favicon": {
+   "url": "https://toyoslot.net/favicon0000036.ico",
+   "mmh3": -829352966,
+   "sha": "46aa9d04bc179d24606bdfb2",
+   "size": 55257
+  },
+  "has_linkalt": false
+ },
+ "status": 200,
+ "fetched_at": "2026-12-06T03:15:28+07:00"
+}

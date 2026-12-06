@@ -1,0 +1,318 @@
+{
+ "brand": "SUPRASLOT",
+ "seed": "supraslot.co",
+ "members": [
+  {
+   "domain": "supraslot.app",
+   "signals": {
+    "favicon": {
+     "value": -1669404627,
+     "shared_with": [
+      "supraslot.asia"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "301supra.store",
+      "supraslot.net",
+      "api.whatsapp.com",
+      "direct.lc.chat"
+     ],
+     "shared_with": [
+      "depo168.live",
+      "depo168.store",
+      "ezebet.gg",
+      "interwin.net",
+      "interwin.org",
+      "mabosbet.xyz"
+     ]
+    },
+    "ns": {
+     "value": [
+      "leah.ns.cloudflare.com",
+      "rick.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.app",
+      "astonbet.gg",
+      "astonbet.io",
+      "astonbet.live",
+      "astonbet.online",
+      "ezebet.app"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "supraslot.asia",
+   "signals": {
+    "favicon": {
+     "value": -1669404627,
+     "shared_with": [
+      "supraslot.app"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "301supra.store",
+      "supraslot.net",
+      "api.whatsapp.com",
+      "direct.lc.chat"
+     ],
+     "shared_with": [
+      "depo168.live",
+      "depo168.store",
+      "ezebet.gg",
+      "interwin.net",
+      "interwin.org",
+      "mabosbet.xyz"
+     ]
+    },
+    "ns": {
+     "value": [
+      "leah.ns.cloudflare.com",
+      "rick.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.app",
+      "astonbet.gg",
+      "astonbet.io",
+      "astonbet.live",
+      "astonbet.online",
+      "ezebet.app"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "supraslot.co",
+   "signals": {
+    "favicon": {
+     "value": -846761830,
+     "shared_with": [
+      "supraslot.fun"
+     ]
+    },
+    "ns": {
+     "value": [
+      "magali.ns.cloudflare.com",
+      "nero.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "supraslot.fun"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "supraslot.fun",
+   "signals": {
+    "favicon": {
+     "value": -846761830,
+     "shared_with": [
+      "supraslot.co"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "dsuown9evwz4y.cloudfront.net",
+      "d24m60q82dzu8y.cloudfront.net",
+      "t.me",
+      "301supra.store"
+     ],
+     "shared_with": [
+      "bola99.com",
+      "depo168.live",
+      "depo168.store",
+      "ezebet.gg",
+      "mabosway.pro",
+      "maha168.one"
+     ]
+    },
+    "ip": {
+     "value": [
+      "104.21.36.242",
+      "172.67.201.96"
+     ],
+     "shared_with": [
+      "bola99.vip"
+     ]
+    },
+    "ns": {
+     "value": [
+      "magali.ns.cloudflare.com",
+      "nero.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "supraslot.co"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "supraslot.gg",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "direct.lc.chat",
+      "301supra.store"
+     ],
+     "shared_with": [
+      "depo168.live",
+      "depo168.store",
+      "interwin.net",
+      "interwin.org",
+      "maha168.one",
+      "nusabet.top"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "supraslot.im",
+   "signals": {
+    "ns": {
+     "value": [
+      "mary.ns.cloudflare.com",
+      "ram.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.bet",
+      "bandar55.asia",
+      "royalslot.im",
+      "royalslot.top"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "supraslot.online",
+   "signals": {
+    "ns": {
+     "value": [
+      "kellen.ns.cloudflare.com",
+      "poppy.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "purislot.online"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "supraslot.site",
+   "signals": {
+    "ns": {
+     "value": [
+      "carl.ns.cloudflare.com",
+      "pam.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.one",
+      "hobi188.app",
+      "toyoslot.app"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "supraslot.top",
+   "signals": {
+    "ns": {
+     "value": [
+      "clara.ns.cloudflare.com",
+      "howard.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "ezebet.top",
+      "idola188.app",
+      "nusabet.bet",
+      "oribet.bet"
+     ]
+    }
+   }
+  }
+ ],
+ "home": {
+  "url": "https://supraslot.co/",
+  "status": 200,
+  "path": "work/shots/supraslot.co_home.png",
+  "text": "Cari di Google: Supraslot\nMasuk\nDaftar\nSUPRASLOT Link Resmi Situs Game Online Terbaik & Terpercaya 2026\n4.9\n95821 Ulasan\nBrand: SUPRASLOT\nRp 10.000\n\nS&K Berlaku\n\nCicilan dan PayLater nikmati dulu, bayar bulan depan\n\nPenyedia produk ini\nSpesifikasi Produk\nInformasi Produk\nSpesifikasi & Informasi Resmi Situs SUPRASLOT\nKomponen Situs\tInformasi Resmi SUPRASLOT\nNama Platform\tSUPRASLOT\nJenis Permainan\tGame Online, Strategi, Casual Game, Simulasi Ketangkasan\nTahun Operasional\t2026 (Terbaru & Terupdate)\nMinimal Deposit\tRp 10.000,-\nMetode Deposit\tBank Lokal (BCA, Mandiri, BNI, BRI), E-Wallet (Dana, OVO, GoPay, LinkAja), Pulsa & QRIS\nWaktu Transaksi\t± 1 - 3 Menit (Super Cepat) | QRIS (Instan)\nLayanan Support\tLive Chat & WhatsApp Online 24 Jam Nonstop\nSistem Keamanan\tSSL Encrypted & Anti-Hacking System\nBaca Selengkapnya\nSupraslot\nLink Login Alternatif\nSitus Game Online Terbaik\nAtur Jumlah\nStok Terbatas\n−\n+\nSubtotal Pembelian:\nRp10.000\nBeli Sekarang\n+ Keranjang\n♡\nWishlist\nShare\nUlasan Pelanggan\n4.9\n/5\n \n \n \n \n99 % pembeli merasa puas\n95821 Ulasan\n5\n88155\n4\n6707\n3\n950\n2\n8\n1\n1\nPendapat dari para pembeli\nProses Super Cepat\nPelayanan Ramah\nSitus Resmi Terpercaya\nGame Paling Lengkap\nAkses Lancar & Aman\nSesuai dengan deskripsi\nLayanan CS 24 Jam\nMetode Pembayaran Variatif\nKualitas Produk Baik\nSistem Aman & Valid\nRian_Gamerz\n★★★★★\n14/01/26\n👍\nMembantu\nGokil sih ini, proses depositnya beneran kilat gak pakai ribet. Pas dapet kendala login langsung dibantu CS fast respon. Recommended buat tahun 2026!\nProses Super Cepat\nPelayanan Ramah\nSitus Resmi Terpercaya\nDewahoki99\n★★★★★\n28/02/26\n👍\nMembantu\nAwalnya coba-coba karena dapet rekomendasi link resmi SUPRASLOT dari temen, ternyata emang sebagus itu game-gamenya lancar tanpa lag sama sekali.\nGame Paling Lengkap\nAkses Lancar & Aman\nSiti_Rahma\n★★★★★\n10/04/26\n👍\nMembantu\nSistem transaksinya mantap, dukung e-wallet jadi gampang banget buat top up saldo kapan aja. CS 24 jamnya juga sangat membantu pemula kayak saya.\nSesuai dengan deskripsi\nLayanan CS 24 Jam\nMetode Pembayaran Variatif\nAndika_Pratama\n★★★★★\n02/06/26\n👍\nMembantu\nNyaman banget main di sini karena keamanannya terjamin. Gak pernah ada masalah selama main di link resmi SUPRASLOT ini, pertahankan kualitasnya!\nKualitas Produk Baik\nSistem Aman & Valid\nLihat Semua Ulasan\nPertanyaan yang Sering Diajukan (FAQ)\nApa itu SUPRASLOT?\nBagaimana cara mengakses link resmi SUPRASLOT yang aman?\nBerapa minimal deposit untuk mulai bermain?\nMetode pembayaran apa saja yang didukung?\nApakah keamanan data pribadi pengguna dijamin?\nBagaimana jika mengalami kendala teknis atau gagal login?\n\nLayanan Konsumen\n\nPusat Bantuan\n\nProgram Cicilan & Paylater\n\nSupraslot bisnis\n\nCustom Furniture\n\nSupraslot\n\nTentang Kami\n\nBlog\n\nKebijakan Privasi\n\nE-catalogue\n\nKata Kunci Populer\n\naffiliate\n\nStore Location\n\nHubungi Kami\n\nLive Chat\nSenin-Minggu | Online 24 Jam\nEmail: help@supraslot.com\nSenin-Minggu | Online 24 Jam\nKementerian Perdagangan Republik Indonesia\nDirektorat Jenderal Perlindungan Konsumen dan Tertib Niaga\nWhatsApp: 0853 1111 1010\n\nDownload Aplikasi Supraslot\n\nDaftar Newsletter\n\nJadilah orang pertama yang mendapatkan informasi diskon dan penawaran menarik dari Supraslot\nKirim\n\n© 2026 Supraslot Situs Resmi Terpercaya\n\n×\nSUPRASLOT Link Resmi Situs Game Online Terbaik & Terpercaya 2026\n\nMain game online makin seru di SUPRASLOT! Nikmati akses link resmi terbaru 2026 yang aman, anti-blokir, dan terpercaya nomor 1 di Indonesia.\n\nLOGIN\nDAFTAR\n© 2026 SUPRASLOT. All Rights Reserved.\nHackathon 303 | https://supraslot.co/ | 6/12/2026, 03.14.29 WIB | 2026-12-05T20:14:29.258Z\nHackathon 303 | https://supraslot.co/ | 6/12/2026, 03.14.29 WIB | 2026-12-05T20:14:29.363Z"
+ },
+ "pay": null,
+ "alt": null,
+ "pay_url": null,
+ "alt_url": null,
+ "alt_doms": [],
+ "headers": "GET https://supraslot.co/ HTTP/1.1\nHost: supraslot.co\n\nHTTP/1.1 200 OK\nDate: Sat, 05 Dec 2026 20:14:20 GMT\nContent-Type: text/html\nNel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}\nvary: Accept-Encoding\nServer: cloudflare\nx-powered-by: CyberPanel-OLS/2.4.4\ncf-cache-status: DYNAMIC\nCF-RAY: a655b7733f9da3ec-SIN\nalt-svc: h3=\":443\"; ma=86400",
+ "inf": {
+  "domain": "supraslot.co",
+  "a": [
+   "104.21.87.9",
+   "172.67.139.32"
+  ],
+  "ns": [
+   "magali.ns.cloudflare.com",
+   "nero.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "5830024ae843e55143031a9b97e0cbc5fdd394b0ba352d576bd2ab88470ded18",
+   "san": [
+    "*.supraslot.co",
+    "supraslot.co"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-24",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "en": {
+  "domain": "supraslot.co",
+  "status": 200,
+  "server": "cloudflare",
+  "powered": "CyberPanel-OLS/2.4.4",
+  "cf_ray": "a655531f9bf6a3ec-SIN",
+  "title": "SUPRASLOT Link Resmi Situs Game Online Terbaik & Terpercaya 2026",
+  "desc": "SUPRASLOT Link Resmi Situs Game Online Terbaik & Terpercaya 2026",
+  "asset_hosts": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "ga": [],
+  "gtm": [],
+  "adsense": [],
+  "pixel": [],
+  "tiktok": [],
+  "judol": [
+   "slot",
+   "rtp",
+   "deposit"
+  ],
+  "legal": [
+   "lisensi",
+   "kebijakan privasi",
+   "resmi",
+   "berlisensi"
+  ],
+  "mirrors": [
+   "googleapis.com",
+   "gstatic.com",
+   "schema.org",
+   "supraslot.com",
+   "w3.org"
+  ],
+  "favicon": {
+   "url": "https://supraslot.co/assets/favicon.png",
+   "mmh3": -846761830,
+   "sha": "a0ec9295e0fbec39846b349f",
+   "size": 53212
+  },
+  "has_linkalt": true
+ },
+ "status": 200,
+ "fetched_at": "2026-12-06T03:14:30+07:00"
+}

@@ -1,0 +1,111 @@
+{
+  "submission_id": "SUB-48B63B",
+  "team": "KamiProgrammerPecut",
+  "seed_domain": "astonbet.com",
+  "category_claim": "judol",
+  "found_at": "2026-12-06T17:44:18+07:00",
+  "claims": [
+    {
+      "item_code": "EVID_BASIC",
+      "evidence_page": 3,
+      "basis": "Situs 200, tangkapan layar, ringkasan judol"
+    },
+    {
+      "item_code": "EVID_ACTIVE",
+      "evidence_page": 3,
+      "basis": "HTTP 200 + CF-RAY + A DoH + arsip Wayback"
+    },
+    {
+      "item_code": "EVID_KEYWORD",
+      "evidence_page": 4,
+      "basis": "Slot, togel, RTP, jackpot, deposit/withdraw"
+    },
+    {
+      "item_code": "EVID_FINGERPRINT",
+      "evidence_page": 8,
+      "basis": "Cloudflare, ASP.NET, GTS WE1, registrar Cloudflare"
+    },
+    {
+      "item_code": "LINK_ALT",
+      "evidence_page": 5,
+      "basis": "Empat mirror di panel LINK ALTERNATIF"
+    },
+    {
+      "item_code": "KLASTER_SIG2",
+      "evidence_page": 6,
+      "basis": "Redirect funnel + Meta Pixel + NS pair"
+    },
+    {
+      "item_code": "KLASTER_3",
+      "evidence_page": 6,
+      "basis": "Lebih dari 3 domain, lebih dari 2 kelas sinyal"
+    },
+    {
+      "item_code": "KLASTER_10",
+      "evidence_page": 6,
+      "basis": "10 domain funnel terverifikasi, dedup apex"
+    },
+    {
+      "item_code": "KLASTER_DOSSIER",
+      "evidence_page": 6,
+      "basis": "Timeline rotasi domain dan peta jaringan"
+    },
+    {
+      "item_code": "LEGAL_CLAIM",
+      "evidence_page": 7,
+      "basis": "Copyright, kontak, tanpa lisensi/18+/ToS"
+    },
+    {
+      "item_code": "LEGAL_INCONSISTENT",
+      "evidence_page": 7,
+      "basis": "Nomor +62 tampil, tautan WA +855; tanpa entitas"
+    },
+    {
+      "item_code": "ADS_NETWORK",
+      "evidence_page": 8,
+      "basis": "Meta Pixel + Conversions API"
+    },
+    {
+      "item_code": "ADS_AUDIT",
+      "evidence_page": 8,
+      "basis": "4 pixel, 3 worker CAPI, router kampanye"
+    },
+    {
+      "item_code": "ADS_STORE",
+      "evidence_page": 8,
+      "basis": "APK 4.538.489 byte + SHA-256"
+    },
+    {
+      "item_code": "ACT_BLOCK",
+      "evidence_page": 9,
+      "basis": "DNS Telkomsel 202.3.218.139 + HTTPS 503"
+    }
+  ],
+  "cluster_claim": [
+    "astonbet.com",
+    "astonbet.app",
+    "astonbet.gg",
+    "astonbet.io",
+    "astonbet.live",
+    "astonbet.online",
+    "astonbetvip.xyz",
+    "aston159.com",
+    "aston158.com",
+    "mainaston.com",
+    "astonbet-halo.com"
+  ],
+  "tools_used": [
+    "curl",
+    "python-requests",
+    "Playwright Chromium",
+    "dns.google DoH",
+    "RDAP Verisign",
+    "OpenSSL s_client",
+    "Python hashlib/zipfile",
+    "reportlab"
+  ],
+  "ai_used": [
+    "deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com); sesi tim 6 Des 2026"
+  ],
+  "contact": "ketua@example.com"
+}

@@ -1,0 +1,417 @@
+{
+ "brand": "EZEBET",
+ "seed": "ezebet.com",
+ "members": [
+  {
+   "domain": "ezebet.app",
+   "signals": {
+    "favicon": {
+     "value": -731351939,
+     "shared_with": [
+      "ezebet.com",
+      "ezebet.xyz"
+     ]
+    },
+    "tracker": {
+     "value": [
+      "1470239001652741",
+      "2051040622518120",
+      "696445992917179"
+     ],
+     "shared_with": [
+      "ezebet.com",
+      "ezebet.xyz"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "images.linkcdn.cloud",
+      "ezebet-goal.com",
+      "wa.me",
+      "line.me",
+      "bright.moonlightcodex.us",
+      "www.livechatinc.com"
+     ],
+     "shared_with": [
+      "bandar55.net",
+      "betberry.net",
+      "ezebet.com",
+      "ezebet.xyz",
+      "interwin.info",
+      "interwin.today"
+     ]
+    },
+    "ns": {
+     "value": [
+      "leah.ns.cloudflare.com",
+      "rick.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.app",
+      "astonbet.gg",
+      "astonbet.io",
+      "astonbet.live",
+      "astonbet.online",
+      "ezebet.xyz"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "ezebet.co",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "s3.envato.com",
+      "public-assets.envato-static.com",
+      "market-resized.envatousercontent.com",
+      "bat.bing.com"
+     ],
+     "shared_with": [
+      "agent855.org",
+      "depo168.net",
+      "depoxito.co",
+      "depoxito.com",
+      "ibet44.info",
+      "mabosway.cc"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "ezebet.com",
+   "signals": {
+    "favicon": {
+     "value": -731351939,
+     "shared_with": [
+      "ezebet.app",
+      "ezebet.xyz"
+     ]
+    },
+    "tracker": {
+     "value": [
+      "1470239001652741",
+      "2051040622518120",
+      "696445992917179"
+     ],
+     "shared_with": [
+      "ezebet.app",
+      "ezebet.xyz"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "images.linkcdn.cloud",
+      "ezebet-goal.com",
+      "wa.me",
+      "line.me",
+      "bright.moonlightcodex.us",
+      "www.livechatinc.com"
+     ],
+     "shared_with": [
+      "bandar55.net",
+      "betberry.net",
+      "ezebet.app",
+      "ezebet.xyz",
+      "interwin.info",
+      "interwin.today"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "ezebet.gg",
+   "signals": {
+    "favicon": {
+     "value": -311930374,
+     "shared_with": [
+      "ezebet.io"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "dsuown9evwz4y.cloudfront.net",
+      "api.whatsapp.com"
+     ],
+     "shared_with": [
+      "mabosbet.xyz",
+      "supraslot.app",
+      "supraslot.asia",
+      "supraslot.fun",
+      "toyoslot.gg",
+      "toyoslot.me"
+     ]
+    },
+    "ns": {
+     "value": [
+      "chris.ns.cloudflare.com",
+      "ryleigh.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "ezebet.net"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "ezebet.io",
+   "signals": {
+    "favicon": {
+     "value": -311930374,
+     "shared_with": [
+      "ezebet.gg"
+     ]
+    },
+    "ip": {
+     "value": [
+      "104.21.60.163",
+      "172.67.198.35"
+     ],
+     "shared_with": [
+      "toyoslot.net"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "ezebet.net",
+   "signals": {
+    "ns": {
+     "value": [
+      "chris.ns.cloudflare.com",
+      "ryleigh.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "ezebet.gg"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "ezebet.today",
+   "signals": {
+    "ns": {
+     "value": [
+      "cora.ns.cloudflare.com",
+      "harvey.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "hobi188.bet",
+      "oribet.online"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "ezebet.top",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "cdn.brigcloud.shop"
+     ],
+     "shared_with": [
+      "bandar55.org",
+      "ibet44.app",
+      "royalslot.bet"
+     ]
+    },
+    "ip": {
+     "value": [
+      "104.21.47.156",
+      "172.67.148.222"
+     ],
+     "shared_with": [
+      "maha168.cc"
+     ]
+    },
+    "ns": {
+     "value": [
+      "clara.ns.cloudflare.com",
+      "howard.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "idola188.app",
+      "nusabet.bet",
+      "oribet.bet",
+      "supraslot.top"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "ezebet.xyz",
+   "signals": {
+    "favicon": {
+     "value": -731351939,
+     "shared_with": [
+      "ezebet.app",
+      "ezebet.com"
+     ]
+    },
+    "tracker": {
+     "value": [
+      "1470239001652741",
+      "2051040622518120",
+      "696445992917179"
+     ],
+     "shared_with": [
+      "ezebet.app",
+      "ezebet.com"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "images.linkcdn.cloud",
+      "ezebet-goal.com",
+      "wa.me",
+      "line.me",
+      "bright.moonlightcodex.us",
+      "www.livechatinc.com"
+     ],
+     "shared_with": [
+      "bandar55.net",
+      "betberry.net",
+      "ezebet.app",
+      "ezebet.com",
+      "interwin.info",
+      "interwin.today"
+     ]
+    },
+    "ns": {
+     "value": [
+      "leah.ns.cloudflare.com",
+      "rick.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.app",
+      "astonbet.gg",
+      "astonbet.io",
+      "astonbet.live",
+      "astonbet.online",
+      "ezebet.app"
+     ]
+    }
+   }
+  }
+ ],
+ "home": {
+  "url": "https://ezebet.com/",
+  "status": 200,
+  "path": "work/shots/ezebet.com_home.png",
+  "text": "WhatsApp\nLine\nTelegram\nPhone\n\nKontak Kami\n\nSun, December 6, 3:16:19 AM\nSelamat datang di Situs Judi Online Terpercaya EZEBET\nRupiah\nMasuk\nDaftar\nLupa Kata Sandi ?\nStrimo live\nSlot\nLive Game\nCasino\nSportsbook\nLottery\nPoker\nArcade\nBerita\nPromosi\nSelamat Datang\nSilakan Login atau Mendaftar\nMasuk\nDaftar\nLupa Password?\n Home\n Promosi\n Download Aplikasi\n Berita\n Informasi Keluaran\n Bantuan\n Kontak Kami\n Event\nRupiah \nIDR\n53,353,407,991\nDOWNLOAD SEKARANG\nSPORTSBOOK\nSLOT\nCASINO\nLOTTERY\nLayanan Customer\n+6285939152126\nEZEBET\nLayanan Product\nPermainan Terlengkap dalam seluruh platform\nGame Favorit\nProvider Favorit\nSeoul\nSabtu, 2026-12-05\n6295\nSydneyPools\nSabtu, 2026-12-05\n2964\nTakeo 4D\nMinggu, 2026-12-06\n9775\nTokyo\nSabtu, 2026-12-05\n2897\nTimor\nSabtu, 2026-12-05\n1545\nAmsterdam\nSabtu, 2026-12-05\n3354\nBarcelona\nSabtu, 2026-12-05\n8176\nBeijing\nSabtu, 2026-12-05\n8435\nBerlin\nSabtu, 2026-12-05\n6622\nBangkok\nSabtu, 2026-12-05\n6019\nBullseye\nSabtu, 2026-12-05\n5925\nHongkong\nSabtu, 2026-12-05\n7353\nHongkong47\nSabtu, 2026-12-05\n1342\nHongkong49\nSabtu, 2026-12-05\n5746\nKampot 4D\nMinggu, 2026-12-06\n6051\nKampot Letter of Fortune\nMinggu, 2026-12-06\nAGGJ\nMagnum4D\nSabtu, 2026-12-05\n9489\nManila\nSabtu, 2026-12-05\n3519\nPCSO\nSabtu, 2026-12-05\n6096\n4DRome\nSabtu, 2026-12-05\n0891\nSingapore\nSabtu, 2026-12-05\n5635\nSiberiaPools\nSabtu, 2026-12-05\n4065\nSeoul\nSabtu, 2026-12-05\n6295\nSydneyPools\nSabtu, 2026-12-05\n2964\nTakeo 4D\nMinggu, 2026-12-06\n9775\nTokyo\nSabtu, 2026-12-05\n2897\nTimor\nSabtu, 2026-12-05\n1545\nAmsterdam\nSabtu, 2026-12-05\n3354\nBarcelona\nSabtu, 2026-12-05\n8176\nBeijing\nSabtu, 2026-12-05\n8435\nBerlin\nSabtu, 2026-12-05\n6622\nBangkok\nSabtu, 2026-12-05\n6019\nLayanan Member\nTambah Dana\nWaktu\n1\nMenit\nWITHDRAW\nWaktu\n2\nMenit\nSistem Pembayaran\nONLINE\nONLINE\nONLINE\nOFFLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nOFFLINE\nONLINE\nONLINE\nOFFLINE\nONLINE\nONLINE\nOFFLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nEzebet | Eksplorasi Dunia Gaming Online dalam Satu Platform\n\n \n\nPROVIDER\nSLOT\n                                  \nCASINO\n          \nSPORTSBOOK\n      \nARCADE\n            \nLIVE GAME\n     \nLOTTERY\nPOKER\n+21 Berita Promosi Tentang Kami Kontak Kami Persyaratan & Ketentuan FAQ\nCopyright © 2021 - 2026 ezebet is an international registered trademark. All rights reserved.\nX\nHackathon 303 | https://ezebet-goal.com/ | 6/12/2026, 03.16.18 WIB | 2026-12-05T20:16:18.637Z\nHackathon 303 | https://ezebet-goal.com/ | 6/12/2026, 03.16.18 WIB | 2026-12-05T20:16:18.719Z"
+ },
+ "pay": null,
+ "alt": {
+  "url": "https://ezebet.com/alternatif",
+  "status": 200,
+  "path": "work/shots/ezebet.com_alt.png",
+  "text": "WhatsApp\nLine\nTelegram\nPhone\n\nKontak Kami\n\nSun, December 6, 3:16:25 AM\nSelamat datang di Situs Judi Online Terpercaya EZEBET\nRupiah\nMasuk\nDaftar\nLupa Kata Sandi ?\nStrimo live\nSlot\nLive Game\nCasino\nSportsbook\nLottery\nPoker\nArcade\nBerita\nPromosi\nSelamat Datang\nSilakan Login atau Mendaftar\nMasuk\nDaftar\nLupa Password?\n Home\n Promosi\n Download Aplikasi\n Berita\n Informasi Keluaran\n Bantuan\n Kontak Kami\n Event\nRupiah \nIDR\n53,353,409,676\nDOWNLOAD SEKARANG\nSPORTSBOOK\nSLOT\nCASINO\nLOTTERY\nLayanan Customer\n+6285939152126\nEZEBET\nLayanan Product\nPermainan Terlengkap dalam seluruh platform\nGame Favorit\nProvider Favorit\nSeoul\nSabtu, 2026-12-05\n6295\nSydneyPools\nSabtu, 2026-12-05\n2964\nTakeo 4D\nMinggu, 2026-12-06\n9775\nTokyo\nSabtu, 2026-12-05\n2897\nTimor\nSabtu, 2026-12-05\n1545\nAmsterdam\nSabtu, 2026-12-05\n3354\nBarcelona\nSabtu, 2026-12-05\n8176\nBeijing\nSabtu, 2026-12-05\n8435\nBerlin\nSabtu, 2026-12-05\n6622\nBangkok\nSabtu, 2026-12-05\n6019\nBullseye\nSabtu, 2026-12-05\n5925\nHongkong\nSabtu, 2026-12-05\n7353\nHongkong47\nSabtu, 2026-12-05\n1342\nHongkong49\nSabtu, 2026-12-05\n5746\nKampot 4D\nMinggu, 2026-12-06\n6051\nKampot Letter of Fortune\nMinggu, 2026-12-06\nAGGJ\nMagnum4D\nSabtu, 2026-12-05\n9489\nManila\nSabtu, 2026-12-05\n3519\nPCSO\nSabtu, 2026-12-05\n6096\n4DRome\nSabtu, 2026-12-05\n0891\nSingapore\nSabtu, 2026-12-05\n5635\nSiberiaPools\nSabtu, 2026-12-05\n4065\nSeoul\nSabtu, 2026-12-05\n6295\nSydneyPools\nSabtu, 2026-12-05\n2964\nTakeo 4D\nMinggu, 2026-12-06\n9775\nTokyo\nSabtu, 2026-12-05\n2897\nTimor\nSabtu, 2026-12-05\n1545\nAmsterdam\nSabtu, 2026-12-05\n3354\nBarcelona\nSabtu, 2026-12-05\n8176\nBeijing\nSabtu, 2026-12-05\n8435\nBerlin\nSabtu, 2026-12-05\n6622\nBangkok\nSabtu, 2026-12-05\n6019\nLayanan Member\nTambah Dana\nWaktu\n1\nMenit\nWITHDRAW\nWaktu\n2\nMenit\nSistem Pembayaran\nONLINE\nONLINE\nONLINE\nOFFLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nOFFLINE\nONLINE\nONLINE\nOFFLINE\nONLINE\nONLINE\nOFFLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nONLINE\nEzebet | Eksplorasi Dunia Gaming Online dalam Satu Platform\n\n \n\nPROVIDER\nSLOT\n                                  \nCASINO\n          \nSPORTSBOOK\n      \nARCADE\n            \nLIVE GAME\n     \nLOTTERY\nPOKER\n+21 Berita Promosi Tentang Kami Kontak Kami Persyaratan & Ketentuan FAQ\nCopyright © 2021 - 2026 ezebet is an international registered trademark. All rights reserved.\nX\nHackathon 303 | https://ezebet-goal.com/ | 6/12/2026, 03.16.24 WIB | 2026-12-05T20:16:24.656Z\nHackathon 303 | https://ezebet-goal.com/ | 6/12/2026, 03.16.24 WIB | 2026-12-05T20:16:24.700Z"
+ },
+ "pay_url": null,
+ "alt_url": "https://ezebet.com/alternatif",
+ "alt_doms": [
+  "console.info",
+  "eze-amp757.xyz",
+  "ezebet-goal.com",
+  "line.me",
+  "livechatinc.com",
+  "opera.com",
+  "plvip-eze.xyz",
+  "schema.org",
+  "star-asset.store",
+  "telegram.me",
+  "tiktok.com"
+ ],
+ "headers": "GET https://ezebet.com/ HTTP/1.1\nHost: ezebet.com\n\nHTTP/1.1 200 OK\nDate: Sat, 05 Dec 2026 20:16:12 GMT\nContent-Type: text/html; charset=utf-8\nvary: Accept-Encoding\nstrict-transport-security: max-age=31536000; includeSubDomains\nNel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}\nCache-Control: public, max-age=60, s-maxage=300\ncf-cache-status: DYNAMIC\nServer: cloudflare\nCF-RAY: a655ba2e2a6ca3ec-SIN\nalt-svc: h3=\":443\"; ma=86400",
+ "inf": {
+  "domain": "ezebet.com",
+  "a": [
+   "104.21.94.31",
+   "172.67.218.253"
+  ],
+  "ns": [
+   "megan.ns.cloudflare.com",
+   "todd.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "d72c8706511ff195f3cb88e8bf7614c17dbb385a5d3b908e651c475a391cd608",
+   "san": [
+    "*.ezebet.com",
+    "ezebet.com"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-09",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://ezebet.com/favicon.ico",
+   "sha256": "7c461b002a4c0076a62cffc5dc893870",
+   "bytes": 232502,
+   "mmh3": 864757190
+  }
+ },
+ "en": {
+  "domain": "ezebet.com",
+  "status": 200,
+  "server": "cloudflare",
+  "powered": "",
+  "cf_ray": "a655516aa809a3ec-SIN",
+  "title": "Ezebet | Eksplorasi Dunia Gaming Online dalam Satu Platform",
+  "desc": "Ezebet menghadirkan gaming online dengan beragam pilihan permainan, tampilan modern, dan akses praktis di berbagai perangkat.",
+  "asset_hosts": [
+   "images.linkcdn.cloud",
+   "ezebet-goal.com",
+   "wa.me",
+   "line.me",
+   "bright.moonlightcodex.us",
+   "www.livechatinc.com"
+  ],
+  "ga": [],
+  "gtm": [],
+  "adsense": [],
+  "pixel": [
+   "1470239001652741",
+   "2051040622518120",
+   "696445992917179"
+  ],
+  "tiktok": [],
+  "judol": [
+   "slot",
+   "withdraw",
+   "togel",
+   "casino",
+   "sportsbook"
+  ],
+  "legal": [
+   "syarat",
+   "ketentuan",
+   "copyright"
+  ],
+  "mirrors": [
+   "console.info",
+   "eze-amp757.xyz",
+   "facebook.com",
+   "facebook.net",
+   "google.com",
+   "livechatinc.com",
+   "opera.com",
+   "plvip-eze.xyz",
+   "schema.org",
+   "star-asset.store",
+   "telegram.me",
+   "tiktok.com"
+  ],
+  "favicon": {
+   "url": "https://images.linkcdn.cloud/V2/360/favicon/favicon-1896556434.webp",
+   "mmh3": -731351939,
+   "sha": "b7d865216ff2fe9f6318f686",
+   "size": 860
+  },
+  "has_linkalt": false
+ },
+ "status": 200,
+ "fetched_at": "2026-12-06T03:16:26+07:00"
+}

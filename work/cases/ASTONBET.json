@@ -1,0 +1,506 @@
+{
+ "brand": "ASTONBET",
+ "seed": "astonbet.com",
+ "members": [
+  {
+   "domain": "astonbet.app",
+   "signals": {
+    "ns": {
+     "value": [
+      "leah.ns.cloudflare.com",
+      "rick.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.gg",
+      "astonbet.io",
+      "astonbet.live",
+      "astonbet.online",
+      "ezebet.app",
+      "ezebet.xyz"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "astonbet.asia",
+   "signals": {
+    "ns": {
+     "value": [
+      "bristol.ns.cloudflare.com",
+      "fonzie.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.biz",
+      "astonbet.cc",
+      "astonbet.club",
+      "astonbet.co",
+      "astonbet.in",
+      "astonbet.info"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "astonbet.bet",
+   "signals": {
+    "ns": {
+     "value": [
+      "mary.ns.cloudflare.com",
+      "ram.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "bandar55.asia",
+      "royalslot.im",
+      "royalslot.top",
+      "supraslot.im"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "astonbet.biz",
+   "signals": {
+    "ns": {
+     "value": [
+      "bristol.ns.cloudflare.com",
+      "fonzie.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.asia",
+      "astonbet.cc",
+      "astonbet.club",
+      "astonbet.co",
+      "astonbet.in",
+      "astonbet.info"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "astonbet.cc",
+   "signals": {
+    "ns": {
+     "value": [
+      "bristol.ns.cloudflare.com",
+      "fonzie.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.asia",
+      "astonbet.biz",
+      "astonbet.club",
+      "astonbet.co",
+      "astonbet.in",
+      "astonbet.info"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "astonbet.club",
+   "signals": {
+    "ns": {
+     "value": [
+      "bristol.ns.cloudflare.com",
+      "fonzie.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.asia",
+      "astonbet.biz",
+      "astonbet.cc",
+      "astonbet.co",
+      "astonbet.in",
+      "astonbet.info"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "astonbet.co",
+   "signals": {
+    "ns": {
+     "value": [
+      "bristol.ns.cloudflare.com",
+      "fonzie.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.asia",
+      "astonbet.biz",
+      "astonbet.cc",
+      "astonbet.club",
+      "astonbet.in",
+      "astonbet.info"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "astonbet.gg",
+   "signals": {
+    "ns": {
+     "value": [
+      "leah.ns.cloudflare.com",
+      "rick.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.app",
+      "astonbet.io",
+      "astonbet.live",
+      "astonbet.online",
+      "ezebet.app",
+      "ezebet.xyz"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "astonbet.im",
+   "signals": {
+    "ns": {
+     "value": [
+      "ophelia.ns.cloudflare.com",
+      "tom.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "bola99.app",
+      "depo168.app",
+      "depoxito.app",
+      "hokbet.bet",
+      "iconwin.bet",
+      "liga855.bet"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "astonbet.in",
+   "signals": {
+    "ns": {
+     "value": [
+      "bristol.ns.cloudflare.com",
+      "fonzie.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.asia",
+      "astonbet.biz",
+      "astonbet.cc",
+      "astonbet.club",
+      "astonbet.co",
+      "astonbet.info"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "astonbet.info",
+   "signals": {
+    "ns": {
+     "value": [
+      "bristol.ns.cloudflare.com",
+      "fonzie.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.asia",
+      "astonbet.biz",
+      "astonbet.cc",
+      "astonbet.club",
+      "astonbet.co",
+      "astonbet.in"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "astonbet.io",
+   "signals": {
+    "ns": {
+     "value": [
+      "leah.ns.cloudflare.com",
+      "rick.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.app",
+      "astonbet.gg",
+      "astonbet.live",
+      "astonbet.online",
+      "ezebet.app",
+      "ezebet.xyz"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "astonbet.link",
+   "signals": {
+    "ns": {
+     "value": [
+      "bristol.ns.cloudflare.com",
+      "fonzie.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.asia",
+      "astonbet.biz",
+      "astonbet.cc",
+      "astonbet.club",
+      "astonbet.co",
+      "astonbet.in"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "astonbet.live",
+   "signals": {
+    "ns": {
+     "value": [
+      "leah.ns.cloudflare.com",
+      "rick.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.app",
+      "astonbet.gg",
+      "astonbet.io",
+      "astonbet.online",
+      "ezebet.app",
+      "ezebet.xyz"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "astonbet.me",
+   "signals": {
+    "ns": {
+     "value": [
+      "bristol.ns.cloudflare.com",
+      "fonzie.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.asia",
+      "astonbet.biz",
+      "astonbet.cc",
+      "astonbet.club",
+      "astonbet.co",
+      "astonbet.in"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "astonbet.net",
+   "signals": {
+    "ns": {
+     "value": [
+      "bristol.ns.cloudflare.com",
+      "fonzie.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.asia",
+      "astonbet.biz",
+      "astonbet.cc",
+      "astonbet.club",
+      "astonbet.co",
+      "astonbet.in"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "astonbet.one",
+   "signals": {
+    "ns": {
+     "value": [
+      "carl.ns.cloudflare.com",
+      "pam.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "hobi188.app",
+      "supraslot.site",
+      "toyoslot.app"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "astonbet.online",
+   "signals": {
+    "ns": {
+     "value": [
+      "leah.ns.cloudflare.com",
+      "rick.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.app",
+      "astonbet.gg",
+      "astonbet.io",
+      "astonbet.live",
+      "ezebet.app",
+      "ezebet.xyz"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "astonbet.org",
+   "signals": {
+    "ns": {
+     "value": [
+      "bristol.ns.cloudflare.com",
+      "fonzie.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.asia",
+      "astonbet.biz",
+      "astonbet.cc",
+      "astonbet.club",
+      "astonbet.co",
+      "astonbet.in"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "astonbet.pro",
+   "signals": {
+    "ns": {
+     "value": [
+      "bristol.ns.cloudflare.com",
+      "fonzie.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.asia",
+      "astonbet.biz",
+      "astonbet.cc",
+      "astonbet.club",
+      "astonbet.co",
+      "astonbet.in"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "astonbet.vip",
+   "signals": {
+    "ns": {
+     "value": [
+      "bristol.ns.cloudflare.com",
+      "fonzie.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.asia",
+      "astonbet.biz",
+      "astonbet.cc",
+      "astonbet.club",
+      "astonbet.co",
+      "astonbet.in"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "astonbet.win",
+   "signals": {
+    "ns": {
+     "value": [
+      "bristol.ns.cloudflare.com",
+      "fonzie.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.asia",
+      "astonbet.biz",
+      "astonbet.cc",
+      "astonbet.club",
+      "astonbet.co",
+      "astonbet.in"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "astonbet.xyz",
+   "signals": {
+    "ns": {
+     "value": [
+      "bristol.ns.cloudflare.com",
+      "fonzie.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.asia",
+      "astonbet.biz",
+      "astonbet.cc",
+      "astonbet.club",
+      "astonbet.co",
+      "astonbet.in"
+     ]
+    }
+   }
+  }
+ ],
+ "home": {
+  "url": "https://astonbet.com/",
+  "status": 200,
+  "path": "work/shots/astonbet.com_home.png",
+  "text": "X\nUsername\nPassword\nValidation\nDAFTAR\nHome\nHot Games\nSlot\nDD & Togel\nSabung Ayam\nSports\nLive Casino\nE-Sports\nFishing\nCrash Game\nTable Game\nBingo\nArcade\nDownload\nReferral\nEVENT\nPROMO\nBuku Mimpi\nData Keluaran \nRTP\nLINK ALTERNATIF\n \nClose\n                       \nJoker\nIDR\n1.023.845.973\n5 Deposit Terakhir\nteb****\nIDR 35.000\nApproved\nGor****\nIDR 50.000\nApproved\nAki****\nIDR 20.200\nApproved\nluk****\nIDR 100.000\nApproved\nArg****\nIDR 50.000\nApproved\n5 Withdraw Terakhir\nJag****\nIDR 630.000\nApproved\nker****\nIDR 2.000.000\nApproved\nLou****\nIDR 450.000\nApproved\nJag****\nIDR 70.000\nApproved\nEza****\nIDR 100.000\nApproved\ntele-aston\n+62 812 9860 6787\nASTONBET\n81994332174\nASTONBET\n81994332174\nASTONBET COMMUNITY\n\n© 2020 AstonBet All Rights Reserved\n\nAstonbet : Platform Gaming Favorit dengan Akses Mudah\nAstonbet adalah platform gaming favorit dengan tampilan simpel, akses cepat, dan berbagai hiburan online menarik untuk isi waktu santai kamu.\nProvider Platform\nHackathon 303 | https://astonbet-halo.com/ | 6/12/2026, 03.17.50 WIB | 2026-12-05T20:17:50.322Z\nHackathon 303 | https://astonbet-halo.com/ | 6/12/2026, 03.17.50 WIB | 2026-12-05T20:17:50.364Z"
+ },
+ "pay": null,
+ "alt": null,
+ "pay_url": null,
+ "alt_url": null,
+ "alt_doms": [],
+ "headers": "GET https://astonbet.com/ HTTP/1.1\nHost: astonbet.com\n\nHTTP/1.1 200 OK\nDate: Sat, 05 Dec 2026 20:17:44 GMT\nContent-Type: text/html; charset=utf-8\nServer: cloudflare\nNel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}\nVary: Accept-Encoding\nCache-Control: private\nX-Powered-By: ASP.NET\nStrict-Transport-Security: max-age=31536000; includeSubDomains\ncf-cache-status: DYNAMIC\nCF-RAY: a655bc6cce2aa3ec-SIN\nalt-svc: h3=\":443\"; ma=86400",
+ "inf": {
+  "domain": "astonbet.com",
+  "a": [
+   "104.21.86.190",
+   "172.67.136.26"
+  ],
+  "ns": [
+   "kellen.ns.cloudflare.com",
+   "kenia.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "b56df96971a3727fdf42d59b1661155a6f046b7a9df26acb332aaf5ee909a096",
+   "san": [
+    "*.astonbet.com",
+    "astonbet.com"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-12",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://astonbet.com/favicon.ico",
+   "sha256": "777efe5b67f34c1aaf1ee64c1a7b7dc6",
+   "bytes": 15086,
+   "mmh3": 2005858626
+  }
+ },
+ "en": {
+  "domain": "astonbet.com",
+  "status": 403,
+  "server": "cloudflare",
+  "powered": "",
+  "cf_ray": "a65551802f86a3ec-SIN",
+  "title": "Attention Required! | Cloudflare",
+  "desc": "",
+  "asset_hosts": [
+   "www.cloudflare.com"
+  ],
+  "ga": [],
+  "gtm": [],
+  "adsense": [],
+  "pixel": [],
+  "tiktok": [],
+  "judol": [],
+  "legal": [],
+  "mirrors": [
+   "cloudflare.com"
+  ],
+  "favicon": {},
+  "has_linkalt": false
+ },
+ "status": 200,
+ "fetched_at": "2026-12-06T03:17:51+07:00"
+}

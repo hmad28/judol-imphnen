@@ -1,0 +1,6760 @@
+{
+ "BET2SLOT": {
+  "seed": "bet2slot.xyz",
+  "score": 7,
+  "members": [
+   {
+    "domain": "bet2slot.bet",
+    "signals": {
+     "ns": {
+      "value": [
+       "brady.ns.cloudflare.com",
+       "molly.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "aoncash.app",
+       "bandar55.org"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "bet2slot.cc",
+    "signals": {
+     "favicon": {
+      "value": 188832685,
+      "shared_with": [
+       "bet2slot.info"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "www.footlocker.id",
+       "www.magicframestudios.com",
+       "serp.bet2slot.lol",
+       "res.cloudinary.com",
+       "libraries.unbxdapi.com"
+      ],
+      "shared_with": [
+       "bet2slot.info",
+       "betberry.co",
+       "depoxito.net",
+       "hobi188.co",
+       "interwin.site",
+       "nusabet.top"
+      ]
+     },
+     "ns": {
+      "value": [
+       "fish.ns.cloudflare.com",
+       "yoxall.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bet2slot.info"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "bet2slot.club",
+    "signals": {
+     "ns": {
+      "value": [
+       "grace.ns.cloudflare.com",
+       "ryan.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "purislot.site",
+       "royalslot.club"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "bet2slot.info",
+    "signals": {
+     "favicon": {
+      "value": 188832685,
+      "shared_with": [
+       "bet2slot.cc"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "www.footlocker.id",
+       "www.magicframestudios.com",
+       "serp.bet2slot.lol",
+       "res.cloudinary.com",
+       "libraries.unbxdapi.com"
+      ],
+      "shared_with": [
+       "bet2slot.cc",
+       "betberry.co",
+       "depoxito.net",
+       "hobi188.co",
+       "interwin.site",
+       "nusabet.top"
+      ]
+     },
+     "ns": {
+      "value": [
+       "fish.ns.cloudflare.com",
+       "yoxall.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bet2slot.cc"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "bet2slot.pro",
+    "signals": {
+     "ns": {
+      "value": [
+       "howard.ns.cloudflare.com",
+       "mira.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "userslot.vip"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "bet2slot.xyz",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "linksa.fun",
+       "linkfb.io"
+      ],
+      "shared_with": [
+       "hokbet.top"
+      ]
+     },
+     "ip": {
+      "value": [
+       "103.21.220.130"
+      ],
+      "shared_with": [
+       "hokbet.top",
+       "nusabet.top"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 6,
+  "all_live": [
+   "bet2slot.bet",
+   "bet2slot.cc",
+   "bet2slot.club",
+   "bet2slot.info",
+   "bet2slot.pro",
+   "bet2slot.xyz"
+  ]
+ },
+ "NUSABET": {
+  "seed": "nusabet.one",
+  "score": 9,
+  "members": [
+   {
+    "domain": "nusabet.bet",
+    "signals": {
+     "ns": {
+      "value": [
+       "clara.ns.cloudflare.com",
+       "howard.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "ezebet.top",
+       "idola188.app",
+       "oribet.bet",
+       "supraslot.top"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "nusabet.club",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "s6w5.zh1-j9.com"
+      ],
+      "shared_with": [
+       "nusabet.lol",
+       "purislot.live",
+       "purislot.lol"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "nusabet.co",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "gmpg.org"
+      ],
+      "shared_with": [
+       "betberry.win",
+       "ibet44.net",
+       "royalslot.me"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "nusabet.lol",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "s6w5.zh1-j9.com"
+      ],
+      "shared_with": [
+       "nusabet.club",
+       "purislot.live",
+       "purislot.lol"
+      ]
+     },
+     "ns": {
+      "value": [
+       "destiny.ns.cloudflare.com",
+       "lochlan.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "purislot.live",
+       "purislot.lol"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "nusabet.one",
+    "signals": {
+     "favicon": {
+      "value": -1200739608,
+      "shared_with": [
+       "nusabet.store"
+      ]
+     },
+     "tracker": {
+      "value": [
+       "G-404GXE7LR3"
+      ],
+      "shared_with": [
+       "interwin.site",
+       "userslot.net"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "www.mothercare.co.id",
+       "platform-api.sharethis.com",
+       "js.klevu.com"
+      ],
+      "shared_with": [
+       "maha168.org",
+       "maha168.top",
+       "nusabet.vip",
+       "userslot.net"
+      ]
+     },
+     "ns": {
+      "value": [
+       "alexa.ns.cloudflare.com",
+       "malcolm.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "nusabet.vip"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "nusabet.pro",
+    "signals": {
+     "ns": {
+      "value": [
+       "arturo.ns.cloudflare.com",
+       "diva.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bandar55.vip",
+       "betberry.bet",
+       "bola99.vip",
+       "hokbet.pro",
+       "iconwin.vip",
+       "oribet.pro"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "nusabet.store",
+    "signals": {
+     "favicon": {
+      "value": -1200739608,
+      "shared_with": [
+       "nusabet.one"
+      ]
+     },
+     "tracker": {
+      "value": [
+       "GTM-KL7BC3L"
+      ],
+      "shared_with": [
+       "depo168.cc",
+       "depo168.org",
+       "depoxito.cc",
+       "interwin.me",
+       "interwin.site"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "nusabet.top",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "files.sitestatic.net",
+       "res.cloudinary.com",
+       "direct.lc.chat"
+      ],
+      "shared_with": [
+       "bet2slot.cc",
+       "bet2slot.info",
+       "depo168.live",
+       "depo168.store",
+       "hobi188.co",
+       "interwin.net"
+      ]
+     },
+     "ip": {
+      "value": [
+       "103.21.220.130"
+      ],
+      "shared_with": [
+       "bet2slot.xyz",
+       "hokbet.top"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "nusabet.vip",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "www.mothercare.co.id",
+       "platform-api.sharethis.com",
+       "www.instagram.com"
+      ],
+      "shared_with": [
+       "depoxito.net",
+       "maha168.org",
+       "maha168.top",
+       "nusabet.one",
+       "userslot.net"
+      ]
+     },
+     "ns": {
+      "value": [
+       "alexa.ns.cloudflare.com",
+       "malcolm.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "nusabet.one"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "nusabet.win",
+    "signals": {
+     "ns": {
+      "value": [
+       "julio.ns.cloudflare.com",
+       "magdalena.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bandar55.club",
+       "bola99.pro",
+       "depoxito.bet",
+       "hobi188.club",
+       "ibet44.bet",
+       "mabosbet.bet"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 10,
+  "all_live": [
+   "nusabet.bet",
+   "nusabet.club",
+   "nusabet.co",
+   "nusabet.im",
+   "nusabet.lol",
+   "nusabet.one",
+   "nusabet.pro",
+   "nusabet.store",
+   "nusabet.today",
+   "nusabet.top",
+   "nusabet.vip",
+   "nusabet.win"
+  ]
+ },
+ "HOKBET": {
+  "seed": "hokbet.win",
+  "score": 6,
+  "members": [
+   {
+    "domain": "hokbet.bet",
+    "signals": {
+     "ns": {
+      "value": [
+       "ophelia.ns.cloudflare.com",
+       "tom.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.im",
+       "bola99.app",
+       "depo168.app",
+       "depoxito.app",
+       "iconwin.bet",
+       "liga855.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "hokbet.pro",
+    "signals": {
+     "ns": {
+      "value": [
+       "arturo.ns.cloudflare.com",
+       "diva.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bandar55.vip",
+       "betberry.bet",
+       "bola99.vip",
+       "iconwin.vip",
+       "nusabet.pro",
+       "oribet.pro"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "hokbet.top",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "linkfb.io",
+       "linksa.fun",
+       "telegram.me"
+      ],
+      "shared_with": [
+       "bet2slot.xyz",
+       "betberry.live",
+       "betberry.one",
+       "interwin.net",
+       "interwin.org",
+       "userslot.live"
+      ]
+     },
+     "ip": {
+      "value": [
+       "103.21.220.130"
+      ],
+      "shared_with": [
+       "bet2slot.xyz",
+       "nusabet.top"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "hokbet.win",
+    "signals": {
+     "ns": {
+      "value": [
+       "lovisa.ns.cloudflare.com",
+       "rudy.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "aoncash.bet",
+       "aoncash.win",
+       "bandar55.app",
+       "bola99.win",
+       "depo168.bet",
+       "maha168.bet"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 4,
+  "all_live": [
+   "hokbet.bet",
+   "hokbet.org",
+   "hokbet.pro",
+   "hokbet.top",
+   "hokbet.win"
+  ]
+ },
+ "ORIBET": {
+  "seed": "oribet.co",
+  "score": 11,
+  "members": [
+   {
+    "domain": "oribet.app",
+    "signals": {
+     "ns": {
+      "value": [
+       "dion.ns.cloudflare.com",
+       "laura.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "iconwin.app",
+       "interwin.app",
+       "royalslot.app",
+       "slotking69.app"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "oribet.bet",
+    "signals": {
+     "ns": {
+      "value": [
+       "clara.ns.cloudflare.com",
+       "howard.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "ezebet.top",
+       "idola188.app",
+       "nusabet.bet",
+       "supraslot.top"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "oribet.co",
+    "signals": {
+     "favicon": {
+      "value": -1018460511,
+      "shared_with": [
+       "oribet.one"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "oribet.fun",
+    "signals": {
+     "ns": {
+      "value": [
+       "irma.ns.cloudflare.com",
+       "jasper.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "depo168.vip",
+       "hobi188.vip",
+       "ibet44.vip",
+       "liga855.pro",
+       "mabosbet.vip",
+       "maha168.vip"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "oribet.live",
+    "signals": {
+     "ns": {
+      "value": [
+       "bob.ns.cloudflare.com",
+       "violet.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bola99.fun",
+       "ibet44.pro",
+       "interwin.pro"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "oribet.one",
+    "signals": {
+     "favicon": {
+      "value": -1018460511,
+      "shared_with": [
+       "oribet.co"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "oribet.online",
+    "signals": {
+     "ns": {
+      "value": [
+       "cora.ns.cloudflare.com",
+       "harvey.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "ezebet.today",
+       "hobi188.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "oribet.pro",
+    "signals": {
+     "ns": {
+      "value": [
+       "arturo.ns.cloudflare.com",
+       "diva.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bandar55.vip",
+       "betberry.bet",
+       "bola99.vip",
+       "hokbet.pro",
+       "iconwin.vip",
+       "nusabet.pro"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "oribet.site",
+    "signals": {
+     "ns": {
+      "value": [
+       "garret.ns.cloudflare.com",
+       "teresa.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "aoncash.fun",
+       "betberry.club",
+       "interwin.im",
+       "maha168.fun"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "oribet.today",
+    "signals": {
+     "ns": {
+      "value": [
+       "greg.ns.cloudflare.com",
+       "lisa.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "maha168.club"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 10,
+  "all_live": [
+   "oribet.app",
+   "oribet.bet",
+   "oribet.co",
+   "oribet.fun",
+   "oribet.live",
+   "oribet.one",
+   "oribet.online",
+   "oribet.pro",
+   "oribet.site",
+   "oribet.today"
+  ]
+ },
+ "SUPRASLOT": {
+  "seed": "supraslot.co",
+  "score": 9,
+  "members": [
+   {
+    "domain": "supraslot.app",
+    "signals": {
+     "favicon": {
+      "value": -1669404627,
+      "shared_with": [
+       "supraslot.asia"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "301supra.store",
+       "supraslot.net",
+       "api.whatsapp.com",
+       "direct.lc.chat"
+      ],
+      "shared_with": [
+       "depo168.live",
+       "depo168.store",
+       "ezebet.gg",
+       "interwin.net",
+       "interwin.org",
+       "mabosbet.xyz"
+      ]
+     },
+     "ns": {
+      "value": [
+       "leah.ns.cloudflare.com",
+       "rick.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.app",
+       "astonbet.gg",
+       "astonbet.io",
+       "astonbet.live",
+       "astonbet.online",
+       "ezebet.app"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "supraslot.asia",
+    "signals": {
+     "favicon": {
+      "value": -1669404627,
+      "shared_with": [
+       "supraslot.app"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "301supra.store",
+       "supraslot.net",
+       "api.whatsapp.com",
+       "direct.lc.chat"
+      ],
+      "shared_with": [
+       "depo168.live",
+       "depo168.store",
+       "ezebet.gg",
+       "interwin.net",
+       "interwin.org",
+       "mabosbet.xyz"
+      ]
+     },
+     "ns": {
+      "value": [
+       "leah.ns.cloudflare.com",
+       "rick.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.app",
+       "astonbet.gg",
+       "astonbet.io",
+       "astonbet.live",
+       "astonbet.online",
+       "ezebet.app"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "supraslot.co",
+    "signals": {
+     "favicon": {
+      "value": -846761830,
+      "shared_with": [
+       "supraslot.fun"
+      ]
+     },
+     "ns": {
+      "value": [
+       "magali.ns.cloudflare.com",
+       "nero.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "supraslot.fun"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "supraslot.fun",
+    "signals": {
+     "favicon": {
+      "value": -846761830,
+      "shared_with": [
+       "supraslot.co"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "dsuown9evwz4y.cloudfront.net",
+       "d24m60q82dzu8y.cloudfront.net",
+       "t.me",
+       "301supra.store"
+      ],
+      "shared_with": [
+       "bola99.com",
+       "depo168.live",
+       "depo168.store",
+       "ezebet.gg",
+       "mabosway.pro",
+       "maha168.one"
+      ]
+     },
+     "ip": {
+      "value": [
+       "104.21.36.242",
+       "172.67.201.96"
+      ],
+      "shared_with": [
+       "bola99.vip"
+      ]
+     },
+     "ns": {
+      "value": [
+       "magali.ns.cloudflare.com",
+       "nero.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "supraslot.co"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "supraslot.gg",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "direct.lc.chat",
+       "301supra.store"
+      ],
+      "shared_with": [
+       "depo168.live",
+       "depo168.store",
+       "interwin.net",
+       "interwin.org",
+       "maha168.one",
+       "nusabet.top"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "supraslot.im",
+    "signals": {
+     "ns": {
+      "value": [
+       "mary.ns.cloudflare.com",
+       "ram.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.bet",
+       "bandar55.asia",
+       "royalslot.im",
+       "royalslot.top"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "supraslot.online",
+    "signals": {
+     "ns": {
+      "value": [
+       "kellen.ns.cloudflare.com",
+       "poppy.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "purislot.online"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "supraslot.site",
+    "signals": {
+     "ns": {
+      "value": [
+       "carl.ns.cloudflare.com",
+       "pam.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.one",
+       "hobi188.app",
+       "toyoslot.app"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "supraslot.top",
+    "signals": {
+     "ns": {
+      "value": [
+       "clara.ns.cloudflare.com",
+       "howard.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "ezebet.top",
+       "idola188.app",
+       "nusabet.bet",
+       "oribet.bet"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 9,
+  "all_live": [
+   "supraslot.app",
+   "supraslot.asia",
+   "supraslot.co",
+   "supraslot.fun",
+   "supraslot.gg",
+   "supraslot.im",
+   "supraslot.online",
+   "supraslot.site",
+   "supraslot.today",
+   "supraslot.top"
+  ]
+ },
+ "TOYOSLOT": {
+  "seed": "toyoslot.net",
+  "score": 8,
+  "members": [
+   {
+    "domain": "toyoslot.app",
+    "signals": {
+     "ns": {
+      "value": [
+       "carl.ns.cloudflare.com",
+       "pam.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.one",
+       "hobi188.app",
+       "supraslot.site"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "toyoslot.bet",
+    "signals": {
+     "ns": {
+      "value": [
+       "ophelia.ns.cloudflare.com",
+       "tom.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.im",
+       "bola99.app",
+       "depo168.app",
+       "depoxito.app",
+       "hokbet.bet",
+       "iconwin.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "toyoslot.biz",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "hiewr.h85cndf2moxnwjz.com",
+       "member.aryagames.com",
+       "iili.io",
+       "tinyurl.com",
+       "toyoslotvvip.com",
+       "tyxmp78.xyz"
+      ],
+      "shared_with": [
+       "toyoslot.cc",
+       "toyoslot.club",
+       "toyoslot.gg",
+       "toyoslot.info",
+       "toyoslot.me",
+       "toyoslot.net"
+      ]
+     },
+     "ns": {
+      "value": [
+       "leah.ns.cloudflare.com",
+       "rick.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.app",
+       "astonbet.gg",
+       "astonbet.io",
+       "astonbet.live",
+       "astonbet.online",
+       "ezebet.app"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "toyoslot.cc",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "hiewr.h85cndf2moxnwjz.com",
+       "member.aryagames.com",
+       "iili.io",
+       "tinyurl.com",
+       "toyoslotvvip.com",
+       "tyxmp78.xyz"
+      ],
+      "shared_with": [
+       "toyoslot.biz",
+       "toyoslot.club",
+       "toyoslot.gg",
+       "toyoslot.info",
+       "toyoslot.me",
+       "toyoslot.net"
+      ]
+     },
+     "ns": {
+      "value": [
+       "leah.ns.cloudflare.com",
+       "rick.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.app",
+       "astonbet.gg",
+       "astonbet.io",
+       "astonbet.live",
+       "astonbet.online",
+       "ezebet.app"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "toyoslot.club",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "hiewr.h85cndf2moxnwjz.com",
+       "member.aryagames.com",
+       "iili.io",
+       "tinyurl.com",
+       "toyoslotvvip.com",
+       "tyxmp78.xyz"
+      ],
+      "shared_with": [
+       "toyoslot.biz",
+       "toyoslot.cc",
+       "toyoslot.gg",
+       "toyoslot.info",
+       "toyoslot.me",
+       "toyoslot.net"
+      ]
+     },
+     "ns": {
+      "value": [
+       "leah.ns.cloudflare.com",
+       "rick.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.app",
+       "astonbet.gg",
+       "astonbet.io",
+       "astonbet.live",
+       "astonbet.online",
+       "ezebet.app"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "toyoslot.fun",
+    "signals": {
+     "ns": {
+      "value": [
+       "arturo.ns.cloudflare.com",
+       "diva.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bandar55.vip",
+       "betberry.bet",
+       "bola99.vip",
+       "hokbet.pro",
+       "iconwin.vip",
+       "nusabet.pro"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "toyoslot.gg",
+    "signals": {
+     "favicon": {
+      "value": -472230015,
+      "shared_with": [
+       "toyoslot.me"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "301toyo.store",
+       "tyemp.xyz",
+       "toyoslotvip.cc",
+       "tinyurl.com",
+       "api.whatsapp.com"
+      ],
+      "shared_with": [
+       "ezebet.gg",
+       "mabosbet.xyz",
+       "supraslot.app",
+       "supraslot.asia",
+       "toyoslot.biz",
+       "toyoslot.cc"
+      ]
+     },
+     "ns": {
+      "value": [
+       "leah.ns.cloudflare.com",
+       "rick.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.app",
+       "astonbet.gg",
+       "astonbet.io",
+       "astonbet.live",
+       "astonbet.online",
+       "ezebet.app"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "toyoslot.info",
+    "signals": {
+     "favicon": {
+      "value": -2099891829,
+      "shared_with": [
+       "toyoslot.xyz"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "hiewr.h85cndf2moxnwjz.com",
+       "member.aryagames.com",
+       "iili.io",
+       "tinyurl.com",
+       "toyoslotvvip.com",
+       "tyxmp78.xyz"
+      ],
+      "shared_with": [
+       "toyoslot.biz",
+       "toyoslot.cc",
+       "toyoslot.club",
+       "toyoslot.gg",
+       "toyoslot.me",
+       "toyoslot.net"
+      ]
+     },
+     "ns": {
+      "value": [
+       "blakely.ns.cloudflare.com",
+       "peyton.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "toyoslot.xyz"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "toyoslot.me",
+    "signals": {
+     "favicon": {
+      "value": -472230015,
+      "shared_with": [
+       "toyoslot.gg"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "301toyo.store",
+       "tyemp.xyz",
+       "toyoslotvip.cc",
+       "tinyurl.com",
+       "api.whatsapp.com"
+      ],
+      "shared_with": [
+       "ezebet.gg",
+       "mabosbet.xyz",
+       "supraslot.app",
+       "supraslot.asia",
+       "toyoslot.biz",
+       "toyoslot.cc"
+      ]
+     },
+     "ns": {
+      "value": [
+       "jermaine.ns.cloudflare.com",
+       "rosa.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "toyoslot.org"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "toyoslot.net",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "hiewr.h85cndf2moxnwjz.com",
+       "member.aryagames.com",
+       "iili.io",
+       "tinyurl.com",
+       "toyoslotvvip.com",
+       "tyxmp78.xyz"
+      ],
+      "shared_with": [
+       "toyoslot.biz",
+       "toyoslot.cc",
+       "toyoslot.club",
+       "toyoslot.gg",
+       "toyoslot.info",
+       "toyoslot.me"
+      ]
+     },
+     "ip": {
+      "value": [
+       "104.21.60.163",
+       "172.67.198.35"
+      ],
+      "shared_with": [
+       "ezebet.io"
+      ]
+     },
+     "ns": {
+      "value": [
+       "leah.ns.cloudflare.com",
+       "rick.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.app",
+       "astonbet.gg",
+       "astonbet.io",
+       "astonbet.live",
+       "astonbet.online",
+       "ezebet.app"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "toyoslot.org",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "hiewr.h85cndf2moxnwjz.com",
+       "member.aryagames.com",
+       "iili.io",
+       "tinyurl.com",
+       "toyoslotvvip.com",
+       "tyxmp78.xyz"
+      ],
+      "shared_with": [
+       "toyoslot.biz",
+       "toyoslot.cc",
+       "toyoslot.club",
+       "toyoslot.gg",
+       "toyoslot.info",
+       "toyoslot.me"
+      ]
+     },
+     "ns": {
+      "value": [
+       "jermaine.ns.cloudflare.com",
+       "rosa.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "toyoslot.me"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "toyoslot.top",
+    "signals": {
+     "ns": {
+      "value": [
+       "julio.ns.cloudflare.com",
+       "magdalena.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bandar55.club",
+       "bola99.pro",
+       "depoxito.bet",
+       "hobi188.club",
+       "ibet44.bet",
+       "mabosbet.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "toyoslot.win",
+    "signals": {
+     "ns": {
+      "value": [
+       "lovisa.ns.cloudflare.com",
+       "rudy.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "aoncash.bet",
+       "aoncash.win",
+       "bandar55.app",
+       "bola99.win",
+       "depo168.bet",
+       "hokbet.win"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "toyoslot.xyz",
+    "signals": {
+     "favicon": {
+      "value": -2099891829,
+      "shared_with": [
+       "toyoslot.info"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "hiewr.h85cndf2moxnwjz.com",
+       "member.aryagames.com",
+       "iili.io",
+       "tinyurl.com",
+       "toyoslotvvip.com",
+       "tyxmp78.xyz"
+      ],
+      "shared_with": [
+       "toyoslot.biz",
+       "toyoslot.cc",
+       "toyoslot.club",
+       "toyoslot.gg",
+       "toyoslot.info",
+       "toyoslot.me"
+      ]
+     },
+     "ns": {
+      "value": [
+       "blakely.ns.cloudflare.com",
+       "peyton.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "toyoslot.info"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 14,
+  "all_live": [
+   "toyoslot.app",
+   "toyoslot.bet",
+   "toyoslot.biz",
+   "toyoslot.cc",
+   "toyoslot.club",
+   "toyoslot.fun",
+   "toyoslot.gg",
+   "toyoslot.info",
+   "toyoslot.me",
+   "toyoslot.net",
+   "toyoslot.org",
+   "toyoslot.top",
+   "toyoslot.win",
+   "toyoslot.xyz"
+  ]
+ },
+ "EZEBET": {
+  "seed": "ezebet.com",
+  "score": 12,
+  "members": [
+   {
+    "domain": "ezebet.app",
+    "signals": {
+     "favicon": {
+      "value": -731351939,
+      "shared_with": [
+       "ezebet.com",
+       "ezebet.xyz"
+      ]
+     },
+     "tracker": {
+      "value": [
+       "1470239001652741",
+       "2051040622518120",
+       "696445992917179"
+      ],
+      "shared_with": [
+       "ezebet.com",
+       "ezebet.xyz"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "images.linkcdn.cloud",
+       "ezebet-goal.com",
+       "wa.me",
+       "line.me",
+       "bright.moonlightcodex.us",
+       "www.livechatinc.com"
+      ],
+      "shared_with": [
+       "bandar55.net",
+       "betberry.net",
+       "ezebet.com",
+       "ezebet.xyz",
+       "interwin.info",
+       "interwin.today"
+      ]
+     },
+     "ns": {
+      "value": [
+       "leah.ns.cloudflare.com",
+       "rick.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.app",
+       "astonbet.gg",
+       "astonbet.io",
+       "astonbet.live",
+       "astonbet.online",
+       "ezebet.xyz"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "ezebet.co",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "s3.envato.com",
+       "public-assets.envato-static.com",
+       "market-resized.envatousercontent.com",
+       "bat.bing.com"
+      ],
+      "shared_with": [
+       "agent855.org",
+       "depo168.net",
+       "depoxito.co",
+       "depoxito.com",
+       "ibet44.info",
+       "mabosway.cc"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "ezebet.com",
+    "signals": {
+     "favicon": {
+      "value": -731351939,
+      "shared_with": [
+       "ezebet.app",
+       "ezebet.xyz"
+      ]
+     },
+     "tracker": {
+      "value": [
+       "1470239001652741",
+       "2051040622518120",
+       "696445992917179"
+      ],
+      "shared_with": [
+       "ezebet.app",
+       "ezebet.xyz"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "images.linkcdn.cloud",
+       "ezebet-goal.com",
+       "wa.me",
+       "line.me",
+       "bright.moonlightcodex.us",
+       "www.livechatinc.com"
+      ],
+      "shared_with": [
+       "bandar55.net",
+       "betberry.net",
+       "ezebet.app",
+       "ezebet.xyz",
+       "interwin.info",
+       "interwin.today"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "ezebet.gg",
+    "signals": {
+     "favicon": {
+      "value": -311930374,
+      "shared_with": [
+       "ezebet.io"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "dsuown9evwz4y.cloudfront.net",
+       "api.whatsapp.com"
+      ],
+      "shared_with": [
+       "mabosbet.xyz",
+       "supraslot.app",
+       "supraslot.asia",
+       "supraslot.fun",
+       "toyoslot.gg",
+       "toyoslot.me"
+      ]
+     },
+     "ns": {
+      "value": [
+       "chris.ns.cloudflare.com",
+       "ryleigh.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "ezebet.net"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "ezebet.io",
+    "signals": {
+     "favicon": {
+      "value": -311930374,
+      "shared_with": [
+       "ezebet.gg"
+      ]
+     },
+     "ip": {
+      "value": [
+       "104.21.60.163",
+       "172.67.198.35"
+      ],
+      "shared_with": [
+       "toyoslot.net"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "ezebet.net",
+    "signals": {
+     "ns": {
+      "value": [
+       "chris.ns.cloudflare.com",
+       "ryleigh.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "ezebet.gg"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "ezebet.today",
+    "signals": {
+     "ns": {
+      "value": [
+       "cora.ns.cloudflare.com",
+       "harvey.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "hobi188.bet",
+       "oribet.online"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "ezebet.top",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "cdn.brigcloud.shop"
+      ],
+      "shared_with": [
+       "bandar55.org",
+       "ibet44.app",
+       "royalslot.bet"
+      ]
+     },
+     "ip": {
+      "value": [
+       "104.21.47.156",
+       "172.67.148.222"
+      ],
+      "shared_with": [
+       "maha168.cc"
+      ]
+     },
+     "ns": {
+      "value": [
+       "clara.ns.cloudflare.com",
+       "howard.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "idola188.app",
+       "nusabet.bet",
+       "oribet.bet",
+       "supraslot.top"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "ezebet.xyz",
+    "signals": {
+     "favicon": {
+      "value": -731351939,
+      "shared_with": [
+       "ezebet.app",
+       "ezebet.com"
+      ]
+     },
+     "tracker": {
+      "value": [
+       "1470239001652741",
+       "2051040622518120",
+       "696445992917179"
+      ],
+      "shared_with": [
+       "ezebet.app",
+       "ezebet.com"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "images.linkcdn.cloud",
+       "ezebet-goal.com",
+       "wa.me",
+       "line.me",
+       "bright.moonlightcodex.us",
+       "www.livechatinc.com"
+      ],
+      "shared_with": [
+       "bandar55.net",
+       "betberry.net",
+       "ezebet.app",
+       "ezebet.com",
+       "interwin.info",
+       "interwin.today"
+      ]
+     },
+     "ns": {
+      "value": [
+       "leah.ns.cloudflare.com",
+       "rick.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.app",
+       "astonbet.gg",
+       "astonbet.io",
+       "astonbet.live",
+       "astonbet.online",
+       "ezebet.app"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 9,
+  "all_live": [
+   "ezebet.app",
+   "ezebet.co",
+   "ezebet.com",
+   "ezebet.gg",
+   "ezebet.im",
+   "ezebet.io",
+   "ezebet.net",
+   "ezebet.today",
+   "ezebet.top",
+   "ezebet.xyz"
+  ]
+ },
+ "PURISLOT": {
+  "seed": "purislot.co",
+  "score": 10,
+  "members": [
+   {
+    "domain": "purislot.co",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "www.footlocker.id",
+       "libraries.unbxdapi.com"
+      ],
+      "shared_with": [
+       "bet2slot.cc",
+       "bet2slot.info",
+       "betberry.co",
+       "depoxito.net"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "purislot.live",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "s6w5.zh1-j9.com"
+      ],
+      "shared_with": [
+       "nusabet.club",
+       "nusabet.lol",
+       "purislot.lol"
+      ]
+     },
+     "ns": {
+      "value": [
+       "destiny.ns.cloudflare.com",
+       "lochlan.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "nusabet.lol",
+       "purislot.lol"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "purislot.lol",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "s6w5.zh1-j9.com"
+      ],
+      "shared_with": [
+       "nusabet.club",
+       "nusabet.lol",
+       "purislot.live"
+      ]
+     },
+     "ns": {
+      "value": [
+       "destiny.ns.cloudflare.com",
+       "lochlan.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "nusabet.lol",
+       "purislot.live"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "purislot.online",
+    "signals": {
+     "ns": {
+      "value": [
+       "kellen.ns.cloudflare.com",
+       "poppy.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "supraslot.online"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "purislot.site",
+    "signals": {
+     "ns": {
+      "value": [
+       "grace.ns.cloudflare.com",
+       "ryan.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bet2slot.club",
+       "royalslot.club"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 5,
+  "all_live": [
+   "purislot.co",
+   "purislot.im",
+   "purislot.live",
+   "purislot.lol",
+   "purislot.online",
+   "purislot.site",
+   "purislot.top"
+  ]
+ },
+ "ASTONBET": {
+  "seed": "astonbet.com",
+  "score": 6,
+  "members": [
+   {
+    "domain": "astonbet.app",
+    "signals": {
+     "ns": {
+      "value": [
+       "leah.ns.cloudflare.com",
+       "rick.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.gg",
+       "astonbet.io",
+       "astonbet.live",
+       "astonbet.online",
+       "ezebet.app",
+       "ezebet.xyz"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "astonbet.asia",
+    "signals": {
+     "ns": {
+      "value": [
+       "bristol.ns.cloudflare.com",
+       "fonzie.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.biz",
+       "astonbet.cc",
+       "astonbet.club",
+       "astonbet.co",
+       "astonbet.in",
+       "astonbet.info"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "astonbet.bet",
+    "signals": {
+     "ns": {
+      "value": [
+       "mary.ns.cloudflare.com",
+       "ram.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bandar55.asia",
+       "royalslot.im",
+       "royalslot.top",
+       "supraslot.im"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "astonbet.biz",
+    "signals": {
+     "ns": {
+      "value": [
+       "bristol.ns.cloudflare.com",
+       "fonzie.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.asia",
+       "astonbet.cc",
+       "astonbet.club",
+       "astonbet.co",
+       "astonbet.in",
+       "astonbet.info"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "astonbet.cc",
+    "signals": {
+     "ns": {
+      "value": [
+       "bristol.ns.cloudflare.com",
+       "fonzie.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.asia",
+       "astonbet.biz",
+       "astonbet.club",
+       "astonbet.co",
+       "astonbet.in",
+       "astonbet.info"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "astonbet.club",
+    "signals": {
+     "ns": {
+      "value": [
+       "bristol.ns.cloudflare.com",
+       "fonzie.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.asia",
+       "astonbet.biz",
+       "astonbet.cc",
+       "astonbet.co",
+       "astonbet.in",
+       "astonbet.info"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "astonbet.co",
+    "signals": {
+     "ns": {
+      "value": [
+       "bristol.ns.cloudflare.com",
+       "fonzie.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.asia",
+       "astonbet.biz",
+       "astonbet.cc",
+       "astonbet.club",
+       "astonbet.in",
+       "astonbet.info"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "astonbet.gg",
+    "signals": {
+     "ns": {
+      "value": [
+       "leah.ns.cloudflare.com",
+       "rick.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.app",
+       "astonbet.io",
+       "astonbet.live",
+       "astonbet.online",
+       "ezebet.app",
+       "ezebet.xyz"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "astonbet.im",
+    "signals": {
+     "ns": {
+      "value": [
+       "ophelia.ns.cloudflare.com",
+       "tom.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bola99.app",
+       "depo168.app",
+       "depoxito.app",
+       "hokbet.bet",
+       "iconwin.bet",
+       "liga855.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "astonbet.in",
+    "signals": {
+     "ns": {
+      "value": [
+       "bristol.ns.cloudflare.com",
+       "fonzie.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.asia",
+       "astonbet.biz",
+       "astonbet.cc",
+       "astonbet.club",
+       "astonbet.co",
+       "astonbet.info"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "astonbet.info",
+    "signals": {
+     "ns": {
+      "value": [
+       "bristol.ns.cloudflare.com",
+       "fonzie.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.asia",
+       "astonbet.biz",
+       "astonbet.cc",
+       "astonbet.club",
+       "astonbet.co",
+       "astonbet.in"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "astonbet.io",
+    "signals": {
+     "ns": {
+      "value": [
+       "leah.ns.cloudflare.com",
+       "rick.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.app",
+       "astonbet.gg",
+       "astonbet.live",
+       "astonbet.online",
+       "ezebet.app",
+       "ezebet.xyz"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "astonbet.link",
+    "signals": {
+     "ns": {
+      "value": [
+       "bristol.ns.cloudflare.com",
+       "fonzie.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.asia",
+       "astonbet.biz",
+       "astonbet.cc",
+       "astonbet.club",
+       "astonbet.co",
+       "astonbet.in"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "astonbet.live",
+    "signals": {
+     "ns": {
+      "value": [
+       "leah.ns.cloudflare.com",
+       "rick.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.app",
+       "astonbet.gg",
+       "astonbet.io",
+       "astonbet.online",
+       "ezebet.app",
+       "ezebet.xyz"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "astonbet.me",
+    "signals": {
+     "ns": {
+      "value": [
+       "bristol.ns.cloudflare.com",
+       "fonzie.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.asia",
+       "astonbet.biz",
+       "astonbet.cc",
+       "astonbet.club",
+       "astonbet.co",
+       "astonbet.in"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "astonbet.net",
+    "signals": {
+     "ns": {
+      "value": [
+       "bristol.ns.cloudflare.com",
+       "fonzie.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.asia",
+       "astonbet.biz",
+       "astonbet.cc",
+       "astonbet.club",
+       "astonbet.co",
+       "astonbet.in"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "astonbet.one",
+    "signals": {
+     "ns": {
+      "value": [
+       "carl.ns.cloudflare.com",
+       "pam.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "hobi188.app",
+       "supraslot.site",
+       "toyoslot.app"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "astonbet.online",
+    "signals": {
+     "ns": {
+      "value": [
+       "leah.ns.cloudflare.com",
+       "rick.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.app",
+       "astonbet.gg",
+       "astonbet.io",
+       "astonbet.live",
+       "ezebet.app",
+       "ezebet.xyz"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "astonbet.org",
+    "signals": {
+     "ns": {
+      "value": [
+       "bristol.ns.cloudflare.com",
+       "fonzie.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.asia",
+       "astonbet.biz",
+       "astonbet.cc",
+       "astonbet.club",
+       "astonbet.co",
+       "astonbet.in"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "astonbet.pro",
+    "signals": {
+     "ns": {
+      "value": [
+       "bristol.ns.cloudflare.com",
+       "fonzie.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.asia",
+       "astonbet.biz",
+       "astonbet.cc",
+       "astonbet.club",
+       "astonbet.co",
+       "astonbet.in"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "astonbet.vip",
+    "signals": {
+     "ns": {
+      "value": [
+       "bristol.ns.cloudflare.com",
+       "fonzie.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.asia",
+       "astonbet.biz",
+       "astonbet.cc",
+       "astonbet.club",
+       "astonbet.co",
+       "astonbet.in"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "astonbet.win",
+    "signals": {
+     "ns": {
+      "value": [
+       "bristol.ns.cloudflare.com",
+       "fonzie.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.asia",
+       "astonbet.biz",
+       "astonbet.cc",
+       "astonbet.club",
+       "astonbet.co",
+       "astonbet.in"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "astonbet.xyz",
+    "signals": {
+     "ns": {
+      "value": [
+       "bristol.ns.cloudflare.com",
+       "fonzie.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.asia",
+       "astonbet.biz",
+       "astonbet.cc",
+       "astonbet.club",
+       "astonbet.co",
+       "astonbet.in"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 23,
+  "all_live": [
+   "astonbet.app",
+   "astonbet.asia",
+   "astonbet.bet",
+   "astonbet.biz",
+   "astonbet.cc",
+   "astonbet.club",
+   "astonbet.co",
+   "astonbet.com",
+   "astonbet.gg",
+   "astonbet.im",
+   "astonbet.in",
+   "astonbet.info",
+   "astonbet.io",
+   "astonbet.link",
+   "astonbet.live",
+   "astonbet.me",
+   "astonbet.net",
+   "astonbet.one",
+   "astonbet.online",
+   "astonbet.org",
+   "astonbet.pro",
+   "astonbet.vip",
+   "astonbet.win",
+   "astonbet.xyz"
+  ]
+ },
+ "AGENT855": {
+  "seed": "agent855.org",
+  "score": 7,
+  "members": [
+   {
+    "domain": "agent855.org",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "s3.envato.com",
+       "public-assets.envato-static.com",
+       "imgstore.io",
+       "market-resized.envatousercontent.com",
+       "bat.bing.com"
+      ],
+      "shared_with": [
+       "depo168.net",
+       "depoxito.co",
+       "depoxito.com",
+       "ezebet.co",
+       "ibet44.info",
+       "mabosway.cc"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 1,
+  "all_live": [
+   "agent855.org"
+  ]
+ },
+ "ALADINCASH": {
+  "seed": null,
+  "members": [],
+  "note": "no live domain"
+ },
+ "AON888": {
+  "seed": null,
+  "members": [],
+  "note": "no live domain"
+ },
+ "AONCASH": {
+  "seed": "aoncash.win",
+  "score": 6,
+  "members": [
+   {
+    "domain": "aoncash.app",
+    "signals": {
+     "ns": {
+      "value": [
+       "brady.ns.cloudflare.com",
+       "molly.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bandar55.org",
+       "bet2slot.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "aoncash.bet",
+    "signals": {
+     "ns": {
+      "value": [
+       "lovisa.ns.cloudflare.com",
+       "rudy.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "aoncash.win",
+       "bandar55.app",
+       "bola99.win",
+       "depo168.bet",
+       "hokbet.win",
+       "maha168.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "aoncash.fun",
+    "signals": {
+     "ns": {
+      "value": [
+       "garret.ns.cloudflare.com",
+       "teresa.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "betberry.club",
+       "interwin.im",
+       "maha168.fun",
+       "oribet.site"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "aoncash.pro",
+    "signals": {
+     "ns": {
+      "value": [
+       "karina.ns.cloudflare.com",
+       "nicolas.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "mabosway.xyz"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "aoncash.win",
+    "signals": {
+     "ns": {
+      "value": [
+       "lovisa.ns.cloudflare.com",
+       "rudy.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "aoncash.bet",
+       "bandar55.app",
+       "bola99.win",
+       "depo168.bet",
+       "hokbet.win",
+       "maha168.bet"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 5,
+  "all_live": [
+   "aoncash.app",
+   "aoncash.bet",
+   "aoncash.fun",
+   "aoncash.pro",
+   "aoncash.win"
+  ]
+ },
+ "GOODBOLA": {
+  "seed": "goodbola.biz",
+  "score": 5,
+  "members": [
+   {
+    "domain": "goodbola.biz",
+    "signals": {}
+   },
+   {
+    "domain": "goodbola.net",
+    "signals": {}
+   }
+  ],
+  "n_members": 2,
+  "all_live": [
+   "goodbola.biz",
+   "goodbola.net"
+  ]
+ },
+ "LIGA855": {
+  "seed": "liga855.net",
+  "score": 12,
+  "members": [
+   {
+    "domain": "liga855.bet",
+    "signals": {
+     "ns": {
+      "value": [
+       "ophelia.ns.cloudflare.com",
+       "tom.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.im",
+       "bola99.app",
+       "depo168.app",
+       "depoxito.app",
+       "hokbet.bet",
+       "iconwin.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "liga855.net",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "files.sitestatic.net",
+       "cdn.sitestatic.net"
+      ],
+      "shared_with": [
+       "interwin.net",
+       "interwin.org",
+       "maha168.com",
+       "nusabet.top",
+       "slotking69.com"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "liga855.pro",
+    "signals": {
+     "ns": {
+      "value": [
+       "irma.ns.cloudflare.com",
+       "jasper.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "depo168.vip",
+       "hobi188.vip",
+       "ibet44.vip",
+       "mabosbet.vip",
+       "maha168.vip",
+       "oribet.fun"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 3,
+  "all_live": [
+   "liga855.bet",
+   "liga855.net",
+   "liga855.pro",
+   "liga855.xyz"
+  ]
+ },
+ "SLOTKING69": {
+  "seed": "slotking69.com",
+  "score": 16,
+  "members": [
+   {
+    "domain": "slotking69.app",
+    "signals": {
+     "ns": {
+      "value": [
+       "dion.ns.cloudflare.com",
+       "laura.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "iconwin.app",
+       "interwin.app",
+       "oribet.app",
+       "royalslot.app"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "slotking69.bet",
+    "signals": {
+     "ns": {
+      "value": [
+       "ignat.ns.cloudflare.com",
+       "rihana.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "ibet44.app",
+       "royalslot.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "slotking69.com",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "files.sitestatic.net",
+       "cdn.sitestatic.net"
+      ],
+      "shared_with": [
+       "interwin.net",
+       "interwin.org",
+       "liga855.net",
+       "maha168.com",
+       "nusabet.top"
+      ]
+     },
+     "ip": {
+      "value": [
+       "45.194.53.26",
+       "45.194.53.52"
+      ],
+      "shared_with": [
+       "interwin.net",
+       "interwin.org"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "slotking69.pro",
+    "signals": {
+     "ns": {
+      "value": [
+       "arturo.ns.cloudflare.com",
+       "diva.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bandar55.vip",
+       "betberry.bet",
+       "bola99.vip",
+       "hokbet.pro",
+       "iconwin.vip",
+       "nusabet.pro"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "slotking69.win",
+    "signals": {
+     "ns": {
+      "value": [
+       "julio.ns.cloudflare.com",
+       "magdalena.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bandar55.club",
+       "bola99.pro",
+       "depoxito.bet",
+       "hobi188.club",
+       "ibet44.bet",
+       "mabosbet.bet"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 5,
+  "all_live": [
+   "slotking69.app",
+   "slotking69.asia",
+   "slotking69.bet",
+   "slotking69.com",
+   "slotking69.id",
+   "slotking69.org",
+   "slotking69.pro",
+   "slotking69.win"
+  ]
+ },
+ "BANDAR55": {
+  "seed": "bandar55.org",
+  "score": 7,
+  "members": [
+   {
+    "domain": "bandar55.app",
+    "signals": {
+     "ns": {
+      "value": [
+       "lovisa.ns.cloudflare.com",
+       "rudy.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "aoncash.bet",
+       "aoncash.win",
+       "bola99.win",
+       "depo168.bet",
+       "hokbet.win",
+       "maha168.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "bandar55.asia",
+    "signals": {
+     "ns": {
+      "value": [
+       "mary.ns.cloudflare.com",
+       "ram.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.bet",
+       "royalslot.im",
+       "royalslot.top",
+       "supraslot.im"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "bandar55.club",
+    "signals": {
+     "ns": {
+      "value": [
+       "julio.ns.cloudflare.com",
+       "magdalena.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bola99.pro",
+       "depoxito.bet",
+       "hobi188.club",
+       "ibet44.bet",
+       "mabosbet.bet",
+       "mabosway.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "bandar55.net",
+    "signals": {
+     "tracker": {
+      "value": [
+       "G-0LSM1YJSPZ"
+      ],
+      "shared_with": [
+       "betberry.net",
+       "depoxito.co",
+       "interwin.info",
+       "interwin.today",
+       "royalslot.fun",
+       "virtusplay.net"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "wa.me"
+      ],
+      "shared_with": [
+       "betberry.net",
+       "ezebet.app",
+       "ezebet.com",
+       "ezebet.xyz",
+       "interwin.info",
+       "interwin.today"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "bandar55.org",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "cdn.brigcloud.shop"
+      ],
+      "shared_with": [
+       "ezebet.top",
+       "ibet44.app",
+       "royalslot.bet"
+      ]
+     },
+     "ns": {
+      "value": [
+       "brady.ns.cloudflare.com",
+       "molly.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "aoncash.app",
+       "bet2slot.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "bandar55.vip",
+    "signals": {
+     "ns": {
+      "value": [
+       "arturo.ns.cloudflare.com",
+       "diva.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "betberry.bet",
+       "bola99.vip",
+       "hokbet.pro",
+       "iconwin.vip",
+       "nusabet.pro",
+       "oribet.pro"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 6,
+  "all_live": [
+   "bandar55.app",
+   "bandar55.asia",
+   "bandar55.club",
+   "bandar55.net",
+   "bandar55.org",
+   "bandar55.vip"
+  ]
+ },
+ "INTERWIN": {
+  "seed": "interwin.org",
+  "score": 12,
+  "members": [
+   {
+    "domain": "interwin.app",
+    "signals": {
+     "ip": {
+      "value": [
+       "104.21.26.243",
+       "172.67.139.167"
+      ],
+      "shared_with": [
+       "mabosway.vip"
+      ]
+     },
+     "ns": {
+      "value": [
+       "dion.ns.cloudflare.com",
+       "laura.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "iconwin.app",
+       "oribet.app",
+       "royalslot.app",
+       "slotking69.app"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "interwin.biz",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "seginiaja.com",
+       "assets.adobedtm.com",
+       "use.typekit.net",
+       "www.jewson.co.uk"
+      ],
+      "shared_with": [
+       "ibet44.online",
+       "interwin.id",
+       "interwin.site",
+       "royalslot.fun"
+      ]
+     },
+     "ns": {
+      "value": [
+       "bailey.ns.cloudflare.com",
+       "terin.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "ibet44.online",
+       "interwin.me",
+       "royalslot.fun"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "interwin.fun",
+    "signals": {
+     "ns": {
+      "value": [
+       "jewel.ns.cloudflare.com",
+       "yahir.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "interwin.info",
+       "interwin.today",
+       "interwin.vip",
+       "interwin.win"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "interwin.id",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "imageslibrary.photos",
+       "assets.adobedtm.com",
+       "use.typekit.net",
+       "www.jewson.co.uk"
+      ],
+      "shared_with": [
+       "ibet44.info",
+       "ibet44.online",
+       "interwin.biz"
+      ]
+     },
+     "ns": {
+      "value": [
+       "karl.ns.cloudflare.com",
+       "paislee.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "ibet44.info",
+       "interwin.one",
+       "royalslot.online"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "interwin.im",
+    "signals": {
+     "ns": {
+      "value": [
+       "garret.ns.cloudflare.com",
+       "teresa.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "aoncash.fun",
+       "betberry.club",
+       "maha168.fun",
+       "oribet.site"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "interwin.info",
+    "signals": {
+     "tracker": {
+      "value": [
+       "G-0LSM1YJSPZ"
+      ],
+      "shared_with": [
+       "bandar55.net",
+       "betberry.net",
+       "depoxito.co",
+       "interwin.today",
+       "royalslot.fun",
+       "virtusplay.net"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "ik.imagekit.io",
+       "plazaitdotid.pages.dev",
+       "wa.me",
+       "api.qrserver.com"
+      ],
+      "shared_with": [
+       "bandar55.net",
+       "betberry.net",
+       "ezebet.app",
+       "ezebet.com",
+       "ezebet.xyz",
+       "interwin.one"
+      ]
+     },
+     "ns": {
+      "value": [
+       "jewel.ns.cloudflare.com",
+       "yahir.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "interwin.fun",
+       "interwin.today",
+       "interwin.vip",
+       "interwin.win"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "interwin.me",
+    "signals": {
+     "tracker": {
+      "value": [
+       "GTM-KL7BC3L"
+      ],
+      "shared_with": [
+       "depo168.cc",
+       "depo168.org",
+       "depoxito.cc",
+       "interwin.site",
+       "nusabet.store"
+      ]
+     },
+     "ns": {
+      "value": [
+       "bailey.ns.cloudflare.com",
+       "terin.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "ibet44.online",
+       "interwin.biz",
+       "royalslot.fun"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "interwin.net",
+    "signals": {
+     "favicon": {
+      "value": 549164559,
+      "shared_with": [
+       "interwin.org"
+      ]
+     },
+     "tracker": {
+      "value": [
+       "G-J7K9FF2SXT",
+       "G-L34GNCG36X",
+       "GTM-M6LJ4RV7",
+       "GTM-TWMKG8MB",
+       "1183783650754495"
+      ],
+      "shared_with": [
+       "interwin.org"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "files.sitestatic.net",
+       "www.interwin.com",
+       "telegram.me",
+       "direct.lc.chat"
+      ],
+      "shared_with": [
+       "betberry.live",
+       "betberry.one",
+       "depo168.live",
+       "depo168.store",
+       "hokbet.top",
+       "interwin.org"
+      ]
+     },
+     "ip": {
+      "value": [
+       "45.194.53.26",
+       "45.194.53.52"
+      ],
+      "shared_with": [
+       "interwin.org",
+       "slotking69.com"
+      ]
+     },
+     "ns": {
+      "value": [
+       "meiling.ns.cloudflare.com",
+       "theo.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "interwin.org"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "interwin.one",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "ik.imagekit.io",
+       "via.placeholder.com"
+      ],
+      "shared_with": [
+       "betberry.com",
+       "depo168.com",
+       "interwin.info",
+       "interwin.today",
+       "mabosbet.org",
+       "mabosway.co"
+      ]
+     },
+     "ns": {
+      "value": [
+       "karl.ns.cloudflare.com",
+       "paislee.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "ibet44.info",
+       "interwin.id",
+       "royalslot.online"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "interwin.org",
+    "signals": {
+     "favicon": {
+      "value": 549164559,
+      "shared_with": [
+       "interwin.net"
+      ]
+     },
+     "tracker": {
+      "value": [
+       "G-J7K9FF2SXT",
+       "G-L34GNCG36X",
+       "GTM-M6LJ4RV7",
+       "GTM-TWMKG8MB",
+       "1183783650754495"
+      ],
+      "shared_with": [
+       "interwin.net"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "files.sitestatic.net",
+       "www.interwin.com",
+       "telegram.me",
+       "direct.lc.chat"
+      ],
+      "shared_with": [
+       "betberry.live",
+       "betberry.one",
+       "depo168.live",
+       "depo168.store",
+       "hokbet.top",
+       "interwin.net"
+      ]
+     },
+     "ip": {
+      "value": [
+       "45.194.53.26",
+       "45.194.53.52"
+      ],
+      "shared_with": [
+       "interwin.net",
+       "slotking69.com"
+      ]
+     },
+     "ns": {
+      "value": [
+       "meiling.ns.cloudflare.com",
+       "theo.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "interwin.net"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "interwin.pro",
+    "signals": {
+     "ns": {
+      "value": [
+       "bob.ns.cloudflare.com",
+       "violet.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bola99.fun",
+       "ibet44.pro",
+       "oribet.live"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "interwin.site",
+    "signals": {
+     "tracker": {
+      "value": [
+       "G-404GXE7LR3",
+       "GTM-KL7BC3L"
+      ],
+      "shared_with": [
+       "depo168.cc",
+       "depo168.org",
+       "depoxito.cc",
+       "interwin.me",
+       "nusabet.one",
+       "nusabet.store"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "seginiaja.com",
+       "res.cloudinary.com"
+      ],
+      "shared_with": [
+       "bet2slot.cc",
+       "bet2slot.info",
+       "hobi188.co",
+       "interwin.biz",
+       "nusabet.top",
+       "royalslot.fun"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "interwin.today",
+    "signals": {
+     "tracker": {
+      "value": [
+       "G-0LSM1YJSPZ"
+      ],
+      "shared_with": [
+       "bandar55.net",
+       "betberry.net",
+       "depoxito.co",
+       "interwin.info",
+       "royalslot.fun",
+       "virtusplay.net"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "ik.imagekit.io",
+       "plazaitdotid.pages.dev",
+       "wa.me"
+      ],
+      "shared_with": [
+       "bandar55.net",
+       "betberry.net",
+       "ezebet.app",
+       "ezebet.com",
+       "ezebet.xyz",
+       "interwin.info"
+      ]
+     },
+     "ns": {
+      "value": [
+       "jewel.ns.cloudflare.com",
+       "yahir.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "interwin.fun",
+       "interwin.info",
+       "interwin.vip",
+       "interwin.win"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "interwin.vip",
+    "signals": {
+     "ns": {
+      "value": [
+       "jewel.ns.cloudflare.com",
+       "yahir.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "interwin.fun",
+       "interwin.info",
+       "interwin.today",
+       "interwin.win"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "interwin.win",
+    "signals": {
+     "ns": {
+      "value": [
+       "jewel.ns.cloudflare.com",
+       "yahir.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "interwin.fun",
+       "interwin.info",
+       "interwin.today",
+       "interwin.vip"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 15,
+  "all_live": [
+   "interwin.app",
+   "interwin.biz",
+   "interwin.fun",
+   "interwin.id",
+   "interwin.im",
+   "interwin.info",
+   "interwin.me",
+   "interwin.net",
+   "interwin.one",
+   "interwin.online",
+   "interwin.org",
+   "interwin.pro",
+   "interwin.site",
+   "interwin.today",
+   "interwin.vip",
+   "interwin.win"
+  ]
+ },
+ "IDOLA188": {
+  "seed": "idola188.id",
+  "score": 7,
+  "members": [
+   {
+    "domain": "idola188.app",
+    "signals": {
+     "ns": {
+      "value": [
+       "clara.ns.cloudflare.com",
+       "howard.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "ezebet.top",
+       "nusabet.bet",
+       "oribet.bet",
+       "supraslot.top"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "idola188.id",
+    "signals": {
+     "ns": {
+      "value": [
+       "cris.ns.cloudflare.com",
+       "evangeline.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "iconwin.win"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 2,
+  "all_live": [
+   "idola188.app",
+   "idola188.id"
+  ]
+ },
+ "IBET44": {
+  "seed": "ibet44.online",
+  "score": 6,
+  "members": [
+   {
+    "domain": "ibet44.app",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "cdn.brigcloud.shop"
+      ],
+      "shared_with": [
+       "bandar55.org",
+       "ezebet.top",
+       "royalslot.bet"
+      ]
+     },
+     "ns": {
+      "value": [
+       "ignat.ns.cloudflare.com",
+       "rihana.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "royalslot.bet",
+       "slotking69.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "ibet44.bet",
+    "signals": {
+     "ns": {
+      "value": [
+       "julio.ns.cloudflare.com",
+       "magdalena.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bandar55.club",
+       "bola99.pro",
+       "depoxito.bet",
+       "hobi188.club",
+       "mabosbet.bet",
+       "mabosway.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "ibet44.club",
+    "signals": {
+     "ns": {
+      "value": [
+       "gerardo.ns.cloudflare.com",
+       "teagan.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bola99.club",
+       "depo168.club"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "ibet44.info",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "s3.envato.com",
+       "imageslibrary.photos",
+       "public-assets.envato-static.com",
+       "market-resized.envatousercontent.com"
+      ],
+      "shared_with": [
+       "agent855.org",
+       "ezebet.co",
+       "ibet44.online",
+       "interwin.id",
+       "mabosway.cc"
+      ]
+     },
+     "ns": {
+      "value": [
+       "karl.ns.cloudflare.com",
+       "paislee.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "interwin.id",
+       "interwin.one",
+       "royalslot.online"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "ibet44.net",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "gmpg.org"
+      ],
+      "shared_with": [
+       "betberry.win",
+       "nusabet.co",
+       "royalslot.me"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "ibet44.online",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "imageslibrary.photos",
+       "assets.adobedtm.com",
+       "use.typekit.net",
+       "www.jewson.co.uk"
+      ],
+      "shared_with": [
+       "ibet44.info",
+       "interwin.biz",
+       "interwin.id"
+      ]
+     },
+     "ns": {
+      "value": [
+       "bailey.ns.cloudflare.com",
+       "terin.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "interwin.biz",
+       "interwin.me",
+       "royalslot.fun"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "ibet44.pro",
+    "signals": {
+     "ns": {
+      "value": [
+       "bob.ns.cloudflare.com",
+       "violet.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bola99.fun",
+       "interwin.pro",
+       "oribet.live"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "ibet44.vip",
+    "signals": {
+     "ns": {
+      "value": [
+       "irma.ns.cloudflare.com",
+       "jasper.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "depo168.vip",
+       "hobi188.vip",
+       "liga855.pro",
+       "mabosbet.vip",
+       "maha168.vip",
+       "oribet.fun"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 8,
+  "all_live": [
+   "ibet44.app",
+   "ibet44.bet",
+   "ibet44.club",
+   "ibet44.info",
+   "ibet44.net",
+   "ibet44.one",
+   "ibet44.online",
+   "ibet44.pro",
+   "ibet44.vip"
+  ]
+ },
+ "MABOSBET": {
+  "seed": "mabosbet.org",
+  "score": 12,
+  "members": [
+   {
+    "domain": "mabosbet.bet",
+    "signals": {
+     "ns": {
+      "value": [
+       "julio.ns.cloudflare.com",
+       "magdalena.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bandar55.club",
+       "bola99.pro",
+       "depoxito.bet",
+       "hobi188.club",
+       "ibet44.bet",
+       "mabosway.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "mabosbet.cc",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "wa.me",
+       "api.qrserver.com"
+      ],
+      "shared_with": [
+       "bandar55.net",
+       "betberry.net",
+       "ezebet.app",
+       "ezebet.com",
+       "ezebet.xyz",
+       "interwin.info"
+      ]
+     },
+     "ns": {
+      "value": [
+       "maxine.ns.cloudflare.com",
+       "tim.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "mabosbet.co",
+       "mabosbet.com"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "mabosbet.club",
+    "signals": {
+     "ns": {
+      "value": [
+       "denver.ns.cloudflare.com",
+       "jill.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "iconwin.club"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "mabosbet.co",
+    "signals": {
+     "ns": {
+      "value": [
+       "maxine.ns.cloudflare.com",
+       "tim.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "mabosbet.cc",
+       "mabosbet.com"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "mabosbet.com",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "linkku.vip"
+      ],
+      "shared_with": [
+       "depo168.com",
+       "mabosway.cc",
+       "mabosway.net",
+       "mabosway.pro"
+      ]
+     },
+     "ns": {
+      "value": [
+       "maxine.ns.cloudflare.com",
+       "tim.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "mabosbet.cc",
+       "mabosbet.co"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "mabosbet.net",
+    "signals": {
+     "favicon": {
+      "value": 624962861,
+      "shared_with": [
+       "mabosbet.org"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "ambengine.com"
+      ],
+      "shared_with": [
+       "mabosway.pro"
+      ]
+     },
+     "ns": {
+      "value": [
+       "destiny.ns.cloudflare.com",
+       "theo.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "depo168.net",
+       "maha168.co",
+       "maha168.live",
+       "maha168.online"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "mabosbet.org",
+    "signals": {
+     "favicon": {
+      "value": 624962861,
+      "shared_with": [
+       "mabosbet.net"
+      ]
+     },
+     "tracker": {
+      "value": [
+       "1048294223511789"
+      ],
+      "shared_with": [
+       "betberry.com",
+       "depo168.com",
+       "mabosway.com",
+       "userslot.org"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "via.placeholder.com"
+      ],
+      "shared_with": [
+       "betberry.com",
+       "depo168.com",
+       "interwin.one",
+       "mabosway.co",
+       "mabosway.com",
+       "userslot.co"
+      ]
+     },
+     "ns": {
+      "value": [
+       "sydney.ns.cloudflare.com",
+       "trey.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "betberry.co",
+       "betberry.com",
+       "betberry.net",
+       "depo168.com",
+       "mabosbet.xyz",
+       "maha168.biz"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "mabosbet.vip",
+    "signals": {
+     "ns": {
+      "value": [
+       "irma.ns.cloudflare.com",
+       "jasper.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "depo168.vip",
+       "hobi188.vip",
+       "ibet44.vip",
+       "liga855.pro",
+       "maha168.vip",
+       "oribet.fun"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "mabosbet.xyz",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "api.whatsapp.com"
+      ],
+      "shared_with": [
+       "ezebet.gg",
+       "supraslot.app",
+       "supraslot.asia",
+       "toyoslot.gg",
+       "toyoslot.me"
+      ]
+     },
+     "ns": {
+      "value": [
+       "sydney.ns.cloudflare.com",
+       "trey.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "betberry.co",
+       "betberry.com",
+       "betberry.net",
+       "depo168.com",
+       "mabosbet.org",
+       "maha168.biz"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 9,
+  "all_live": [
+   "mabosbet.bet",
+   "mabosbet.cc",
+   "mabosbet.club",
+   "mabosbet.co",
+   "mabosbet.com",
+   "mabosbet.net",
+   "mabosbet.org",
+   "mabosbet.vip",
+   "mabosbet.xyz"
+  ]
+ },
+ "MAHA168": {
+  "seed": "maha168.net",
+  "score": 15,
+  "members": [
+   {
+    "domain": "maha168.app",
+    "signals": {
+     "ns": {
+      "value": [
+       "ophelia.ns.cloudflare.com",
+       "tom.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.im",
+       "bola99.app",
+       "depo168.app",
+       "depoxito.app",
+       "hokbet.bet",
+       "iconwin.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "maha168.asia",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "dd2097353823-debug.github.io"
+      ],
+      "shared_with": [
+       "bola99.asia",
+       "hobi188.asia"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "maha168.bet",
+    "signals": {
+     "ns": {
+      "value": [
+       "lovisa.ns.cloudflare.com",
+       "rudy.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "aoncash.bet",
+       "aoncash.win",
+       "bandar55.app",
+       "bola99.win",
+       "depo168.bet",
+       "hokbet.win"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "maha168.biz",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "znxmhbte2.cloudcdnetw.com"
+      ],
+      "shared_with": [
+       "maha168.one",
+       "maha168.store"
+      ]
+     },
+     "ns": {
+      "value": [
+       "sydney.ns.cloudflare.com",
+       "trey.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "betberry.co",
+       "betberry.com",
+       "betberry.net",
+       "depo168.com",
+       "mabosbet.org",
+       "mabosbet.xyz"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "maha168.cc",
+    "signals": {
+     "tracker": {
+      "value": [
+       "GTM-W5P9CP"
+      ],
+      "shared_with": [
+       "depo168.net",
+       "depoxito.co",
+       "depoxito.com",
+       "maha168.live",
+       "maha168.net"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "t.co",
+       "bat.bing.com"
+      ],
+      "shared_with": [
+       "agent855.org",
+       "depo168.net",
+       "depoxito.co",
+       "depoxito.com",
+       "ezebet.co",
+       "maha168.live"
+      ]
+     },
+     "ip": {
+      "value": [
+       "104.21.47.156",
+       "172.67.148.222"
+      ],
+      "shared_with": [
+       "ezebet.top"
+      ]
+     },
+     "ns": {
+      "value": [
+       "celine.ns.cloudflare.com",
+       "yahir.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "depoxito.co",
+       "mabosway.cc"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "maha168.club",
+    "signals": {
+     "ns": {
+      "value": [
+       "greg.ns.cloudflare.com",
+       "lisa.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "oribet.today"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "maha168.co",
+    "signals": {
+     "ns": {
+      "value": [
+       "destiny.ns.cloudflare.com",
+       "theo.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "depo168.net",
+       "mabosbet.net",
+       "maha168.live",
+       "maha168.online"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "maha168.com",
+    "signals": {
+     "favicon": {
+      "value": -44886508,
+      "shared_with": [
+       "maha168.win"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "files.sitestatic.net"
+      ],
+      "shared_with": [
+       "interwin.net",
+       "interwin.org",
+       "liga855.net",
+       "nusabet.top",
+       "slotking69.com"
+      ]
+     },
+     "ns": {
+      "value": [
+       "ace.ns.cloudflare.com",
+       "jade.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "maha168.win",
+       "userslot.site"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "maha168.fun",
+    "signals": {
+     "ns": {
+      "value": [
+       "garret.ns.cloudflare.com",
+       "teresa.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "aoncash.fun",
+       "betberry.club",
+       "interwin.im",
+       "oribet.site"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "maha168.live",
+    "signals": {
+     "favicon": {
+      "value": 1022733282,
+      "shared_with": [
+       "maha168.net"
+      ]
+     },
+     "tracker": {
+      "value": [
+       "GTM-W5P9CP"
+      ],
+      "shared_with": [
+       "depo168.net",
+       "depoxito.co",
+       "depoxito.com",
+       "maha168.cc",
+       "maha168.net"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "bandarexclusive.com",
+       "slot.bandarexclusive-maha168.com",
+       "t.co",
+       "bat.bing.com",
+       "www.yesstyle.comhttps"
+      ],
+      "shared_with": [
+       "agent855.org",
+       "depo168.net",
+       "depoxito.co",
+       "depoxito.com",
+       "ezebet.co",
+       "maha168.cc"
+      ]
+     },
+     "ns": {
+      "value": [
+       "destiny.ns.cloudflare.com",
+       "theo.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "depo168.net",
+       "mabosbet.net",
+       "maha168.co",
+       "maha168.online"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "maha168.net",
+    "signals": {
+     "favicon": {
+      "value": 1022733282,
+      "shared_with": [
+       "maha168.live"
+      ]
+     },
+     "tracker": {
+      "value": [
+       "GTM-W5P9CP"
+      ],
+      "shared_with": [
+       "depo168.net",
+       "depoxito.co",
+       "depoxito.com",
+       "maha168.cc",
+       "maha168.live"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "bandarexclusive.com",
+       "slot.bandarexclusive-maha168.com",
+       "t.co",
+       "bat.bing.com",
+       "www.yesstyle.comhttps"
+      ],
+      "shared_with": [
+       "agent855.org",
+       "depo168.net",
+       "depoxito.co",
+       "depoxito.com",
+       "ezebet.co",
+       "maha168.cc"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "maha168.one",
+    "signals": {
+     "favicon": {
+      "value": 501815964,
+      "shared_with": [
+       "maha168.store"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "znxmhbte2.cloudcdnetw.com",
+       "www.maha168.download",
+       "tawk.to",
+       "www.emailmeform.com",
+       "direct.lc.chat",
+       "t.me"
+      ],
+      "shared_with": [
+       "depo168.live",
+       "depo168.store",
+       "interwin.net",
+       "interwin.org",
+       "maha168.biz",
+       "maha168.store"
+      ]
+     },
+     "ns": {
+      "value": [
+       "bayan.ns.cloudflare.com",
+       "pat.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "depo168.live"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "maha168.online",
+    "signals": {
+     "ns": {
+      "value": [
+       "destiny.ns.cloudflare.com",
+       "theo.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "depo168.net",
+       "mabosbet.net",
+       "maha168.co",
+       "maha168.live"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "maha168.org",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "www.mothercare.co.id",
+       "platform-api.sharethis.com",
+       "js.klevu.com"
+      ],
+      "shared_with": [
+       "maha168.top",
+       "nusabet.one",
+       "nusabet.vip",
+       "userslot.net"
+      ]
+     },
+     "ns": {
+      "value": [
+       "mario.ns.cloudflare.com",
+       "rose.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "maha168.store"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "maha168.pro",
+    "signals": {
+     "ns": {
+      "value": [
+       "lovisa.ns.cloudflare.com",
+       "rudy.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "aoncash.bet",
+       "aoncash.win",
+       "bandar55.app",
+       "bola99.win",
+       "depo168.bet",
+       "hokbet.win"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "maha168.store",
+    "signals": {
+     "favicon": {
+      "value": 501815964,
+      "shared_with": [
+       "maha168.one"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "znxmhbte2.cloudcdnetw.com",
+       "www.maha168.download",
+       "tawk.to"
+      ],
+      "shared_with": [
+       "maha168.biz",
+       "maha168.one"
+      ]
+     },
+     "ns": {
+      "value": [
+       "mario.ns.cloudflare.com",
+       "rose.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "maha168.org"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "maha168.top",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "www.mothercare.co.id",
+       "platform-api.sharethis.com",
+       "app.link"
+      ],
+      "shared_with": [
+       "maha168.org",
+       "nusabet.one",
+       "nusabet.vip",
+       "userslot.net"
+      ]
+     },
+     "ns": {
+      "value": [
+       "henrik.ns.cloudflare.com",
+       "sonia.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "depoxito.cc",
+       "depoxito.org",
+       "mabosway.co",
+       "userslot.cc",
+       "userslot.org"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "maha168.vip",
+    "signals": {
+     "ns": {
+      "value": [
+       "irma.ns.cloudflare.com",
+       "jasper.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "depo168.vip",
+       "hobi188.vip",
+       "ibet44.vip",
+       "liga855.pro",
+       "mabosbet.vip",
+       "oribet.fun"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "maha168.win",
+    "signals": {
+     "favicon": {
+      "value": -44886508,
+      "shared_with": [
+       "maha168.com"
+      ]
+     },
+     "ns": {
+      "value": [
+       "ace.ns.cloudflare.com",
+       "jade.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "maha168.com",
+       "userslot.site"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 19,
+  "all_live": [
+   "maha168.app",
+   "maha168.asia",
+   "maha168.bet",
+   "maha168.biz",
+   "maha168.cc",
+   "maha168.club",
+   "maha168.co",
+   "maha168.com",
+   "maha168.fun",
+   "maha168.live",
+   "maha168.net",
+   "maha168.one",
+   "maha168.online",
+   "maha168.org",
+   "maha168.pro",
+   "maha168.store",
+   "maha168.top",
+   "maha168.vip",
+   "maha168.win"
+  ]
+ },
+ "BETBERRY": {
+  "seed": "betberry.net",
+  "score": 15,
+  "members": [
+   {
+    "domain": "betberry.bet",
+    "signals": {
+     "ns": {
+      "value": [
+       "arturo.ns.cloudflare.com",
+       "diva.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bandar55.vip",
+       "bola99.vip",
+       "hokbet.pro",
+       "iconwin.vip",
+       "nusabet.pro",
+       "oribet.pro"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "betberry.club",
+    "signals": {
+     "ns": {
+      "value": [
+       "garret.ns.cloudflare.com",
+       "teresa.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "aoncash.fun",
+       "interwin.im",
+       "maha168.fun",
+       "oribet.site"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "betberry.co",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "www.footlocker.id",
+       "fledge.as.criteo.com"
+      ],
+      "shared_with": [
+       "bet2slot.cc",
+       "bet2slot.info",
+       "depoxito.net",
+       "purislot.co"
+      ]
+     },
+     "ns": {
+      "value": [
+       "sydney.ns.cloudflare.com",
+       "trey.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "betberry.com",
+       "betberry.net",
+       "depo168.com",
+       "mabosbet.org",
+       "mabosbet.xyz",
+       "maha168.biz"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "betberry.com",
+    "signals": {
+     "tracker": {
+      "value": [
+       "G-V3RHCPZTVJ",
+       "1048294223511789"
+      ],
+      "shared_with": [
+       "depo168.com",
+       "mabosbet.org",
+       "mabosway.com",
+       "userslot.org"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "via.placeholder.com"
+      ],
+      "shared_with": [
+       "depo168.com",
+       "interwin.one",
+       "mabosbet.org",
+       "mabosway.co",
+       "mabosway.com",
+       "userslot.co"
+      ]
+     },
+     "ns": {
+      "value": [
+       "sydney.ns.cloudflare.com",
+       "trey.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "betberry.co",
+       "betberry.net",
+       "depo168.com",
+       "mabosbet.org",
+       "mabosbet.xyz",
+       "maha168.biz"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "betberry.live",
+    "signals": {
+     "favicon": {
+      "value": 1058517235,
+      "shared_with": [
+       "betberry.one"
+      ]
+     },
+     "tracker": {
+      "value": [
+       "G-T9MGEMJYS7",
+       "G-TPFD2QZ02S"
+      ],
+      "shared_with": [
+       "betberry.one",
+       "userslot.live",
+       "userslot.one"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "dkzd8du6wd13r.cloudfront.net",
+       "api2-bbr.imgnxa.com",
+       "telegram.me",
+       "dk4jo88env94i.cloudfront.net",
+       "naturesadv.com"
+      ],
+      "shared_with": [
+       "betberry.one",
+       "hokbet.top",
+       "interwin.net",
+       "interwin.org",
+       "mabosway.pro",
+       "userslot.live"
+      ]
+     },
+     "ns": {
+      "value": [
+       "becky.ns.cloudflare.com",
+       "moura.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "userslot.live",
+       "userslot.one"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "betberry.net",
+    "signals": {
+     "tracker": {
+      "value": [
+       "G-0LSM1YJSPZ"
+      ],
+      "shared_with": [
+       "bandar55.net",
+       "depoxito.co",
+       "interwin.info",
+       "interwin.today",
+       "royalslot.fun",
+       "virtusplay.net"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "wa.me"
+      ],
+      "shared_with": [
+       "bandar55.net",
+       "ezebet.app",
+       "ezebet.com",
+       "ezebet.xyz",
+       "interwin.info",
+       "interwin.today"
+      ]
+     },
+     "ns": {
+      "value": [
+       "sydney.ns.cloudflare.com",
+       "trey.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "betberry.co",
+       "betberry.com",
+       "depo168.com",
+       "mabosbet.org",
+       "mabosbet.xyz",
+       "maha168.biz"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "betberry.one",
+    "signals": {
+     "favicon": {
+      "value": 1058517235,
+      "shared_with": [
+       "betberry.live"
+      ]
+     },
+     "tracker": {
+      "value": [
+       "G-T9MGEMJYS7",
+       "G-TPFD2QZ02S"
+      ],
+      "shared_with": [
+       "betberry.live",
+       "userslot.live",
+       "userslot.one"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "dkzd8du6wd13r.cloudfront.net",
+       "api2-bbr.imgnxa.com",
+       "telegram.me",
+       "dk4jo88env94i.cloudfront.net",
+       "naturesadv.com"
+      ],
+      "shared_with": [
+       "betberry.live",
+       "hokbet.top",
+       "interwin.net",
+       "interwin.org",
+       "mabosway.pro",
+       "userslot.live"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "betberry.win",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "gmpg.org"
+      ],
+      "shared_with": [
+       "ibet44.net",
+       "nusabet.co",
+       "royalslot.me"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 8,
+  "all_live": [
+   "betberry.bet",
+   "betberry.club",
+   "betberry.co",
+   "betberry.com",
+   "betberry.live",
+   "betberry.net",
+   "betberry.one",
+   "betberry.win",
+   "betberry.xyz"
+  ]
+ },
+ "DEPO168": {
+  "seed": "depo168.net",
+  "score": 15,
+  "members": [
+   {
+    "domain": "depo168.app",
+    "signals": {
+     "ns": {
+      "value": [
+       "ophelia.ns.cloudflare.com",
+       "tom.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.im",
+       "bola99.app",
+       "depoxito.app",
+       "hokbet.bet",
+       "iconwin.bet",
+       "liga855.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "depo168.bet",
+    "signals": {
+     "ns": {
+      "value": [
+       "lovisa.ns.cloudflare.com",
+       "rudy.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "aoncash.bet",
+       "aoncash.win",
+       "bandar55.app",
+       "bola99.win",
+       "hokbet.win",
+       "maha168.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "depo168.cc",
+    "signals": {
+     "favicon": {
+      "value": -49065774,
+      "shared_with": [
+       "depo168.co",
+       "depo168.com",
+       "depo168.net",
+       "depo168.org"
+      ]
+     },
+     "tracker": {
+      "value": [
+       "GTM-KL7BC3L"
+      ],
+      "shared_with": [
+       "depo168.org",
+       "depoxito.cc",
+       "interwin.me",
+       "interwin.site",
+       "nusabet.store"
+      ]
+     },
+     "ns": {
+      "value": [
+       "hazel.ns.cloudflare.com",
+       "vicky.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "depo168.co"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "depo168.club",
+    "signals": {
+     "ns": {
+      "value": [
+       "gerardo.ns.cloudflare.com",
+       "teagan.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bola99.club",
+       "ibet44.club"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "depo168.co",
+    "signals": {
+     "favicon": {
+      "value": -49065774,
+      "shared_with": [
+       "depo168.cc",
+       "depo168.com",
+       "depo168.net",
+       "depo168.org"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "www.envato.com",
+       "labs.envato.com",
+       "help.elements.envato.com"
+      ],
+      "shared_with": [
+       "userslot.site"
+      ]
+     },
+     "ns": {
+      "value": [
+       "hazel.ns.cloudflare.com",
+       "vicky.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "depo168.cc"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "depo168.com",
+    "signals": {
+     "favicon": {
+      "value": -49065774,
+      "shared_with": [
+       "depo168.cc",
+       "depo168.co",
+       "depo168.net",
+       "depo168.org"
+      ]
+     },
+     "tracker": {
+      "value": [
+       "G-V3RHCPZTVJ",
+       "1048294223511789"
+      ],
+      "shared_with": [
+       "betberry.com",
+       "mabosbet.org",
+       "mabosway.com",
+       "userslot.org"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "via.placeholder.com",
+       "linkku.vip"
+      ],
+      "shared_with": [
+       "betberry.com",
+       "interwin.one",
+       "mabosbet.com",
+       "mabosbet.org",
+       "mabosway.cc",
+       "mabosway.co"
+      ]
+     },
+     "ns": {
+      "value": [
+       "sydney.ns.cloudflare.com",
+       "trey.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "betberry.co",
+       "betberry.com",
+       "betberry.net",
+       "mabosbet.org",
+       "mabosbet.xyz",
+       "maha168.biz"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "depo168.live",
+    "signals": {
+     "favicon": {
+      "value": 433842173,
+      "shared_with": [
+       "depo168.store"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "jsodep168p.cloudcdnetw.com",
+       "direct.lc.chat",
+       "www.emailmeform.com",
+       "t.me",
+       "twitter.com",
+       "www.depo168ku.com"
+      ],
+      "shared_with": [
+       "depo168.store",
+       "depoxito.net",
+       "interwin.net",
+       "interwin.org",
+       "maha168.one",
+       "nusabet.top"
+      ]
+     },
+     "ns": {
+      "value": [
+       "bayan.ns.cloudflare.com",
+       "pat.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "maha168.one"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "depo168.net",
+    "signals": {
+     "favicon": {
+      "value": -49065774,
+      "shared_with": [
+       "depo168.cc",
+       "depo168.co",
+       "depo168.com",
+       "depo168.org"
+      ]
+     },
+     "tracker": {
+      "value": [
+       "GTM-W5P9CP"
+      ],
+      "shared_with": [
+       "depoxito.co",
+       "depoxito.com",
+       "maha168.cc",
+       "maha168.live",
+       "maha168.net"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "t.co",
+       "imgstore.io",
+       "bat.bing.com",
+       "www.yesstyle.comhttps"
+      ],
+      "shared_with": [
+       "agent855.org",
+       "depoxito.co",
+       "depoxito.com",
+       "ezebet.co",
+       "mabosway.cc",
+       "maha168.cc"
+      ]
+     },
+     "ns": {
+      "value": [
+       "destiny.ns.cloudflare.com",
+       "theo.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "mabosbet.net",
+       "maha168.co",
+       "maha168.live",
+       "maha168.online"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "depo168.org",
+    "signals": {
+     "favicon": {
+      "value": -49065774,
+      "shared_with": [
+       "depo168.cc",
+       "depo168.co",
+       "depo168.com",
+       "depo168.net"
+      ]
+     },
+     "tracker": {
+      "value": [
+       "GTM-KL7BC3L"
+      ],
+      "shared_with": [
+       "depo168.cc",
+       "depoxito.cc",
+       "interwin.me",
+       "interwin.site",
+       "nusabet.store"
+      ]
+     },
+     "ns": {
+      "value": [
+       "aurora.ns.cloudflare.com",
+       "hunts.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "mabosway.pro"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "depo168.store",
+    "signals": {
+     "favicon": {
+      "value": 433842173,
+      "shared_with": [
+       "depo168.live"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "jsodep168p.cloudcdnetw.com",
+       "direct.lc.chat",
+       "www.emailmeform.com",
+       "t.me",
+       "twitter.com",
+       "www.depo168ku.com"
+      ],
+      "shared_with": [
+       "depo168.live",
+       "depoxito.net",
+       "interwin.net",
+       "interwin.org",
+       "maha168.one",
+       "nusabet.top"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "depo168.vip",
+    "signals": {
+     "ns": {
+      "value": [
+       "irma.ns.cloudflare.com",
+       "jasper.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "hobi188.vip",
+       "ibet44.vip",
+       "liga855.pro",
+       "mabosbet.vip",
+       "maha168.vip",
+       "oribet.fun"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 11,
+  "all_live": [
+   "depo168.app",
+   "depo168.bet",
+   "depo168.biz",
+   "depo168.cc",
+   "depo168.club",
+   "depo168.co",
+   "depo168.com",
+   "depo168.live",
+   "depo168.net",
+   "depo168.org",
+   "depo168.store",
+   "depo168.vip"
+  ]
+ },
+ "DEPOXITO": {
+  "seed": "depoxito.co",
+  "score": 16,
+  "members": [
+   {
+    "domain": "depoxito.app",
+    "signals": {
+     "ns": {
+      "value": [
+       "ophelia.ns.cloudflare.com",
+       "tom.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.im",
+       "bola99.app",
+       "depo168.app",
+       "hokbet.bet",
+       "iconwin.bet",
+       "liga855.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "depoxito.bet",
+    "signals": {
+     "ns": {
+      "value": [
+       "julio.ns.cloudflare.com",
+       "magdalena.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bandar55.club",
+       "bola99.pro",
+       "hobi188.club",
+       "ibet44.bet",
+       "mabosbet.bet",
+       "mabosway.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "depoxito.cc",
+    "signals": {
+     "tracker": {
+      "value": [
+       "GTM-KL7BC3L"
+      ],
+      "shared_with": [
+       "depo168.cc",
+       "depo168.org",
+       "interwin.me",
+       "interwin.site",
+       "nusabet.store"
+      ]
+     },
+     "ns": {
+      "value": [
+       "henrik.ns.cloudflare.com",
+       "sonia.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "depoxito.org",
+       "mabosway.co",
+       "maha168.top",
+       "userslot.cc",
+       "userslot.org"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "depoxito.co",
+    "signals": {
+     "tracker": {
+      "value": [
+       "G-0LSM1YJSPZ",
+       "GTM-W5P9CP"
+      ],
+      "shared_with": [
+       "bandar55.net",
+       "betberry.net",
+       "depo168.net",
+       "depoxito.com",
+       "interwin.info",
+       "interwin.today"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "t.co",
+       "imgstore.io",
+       "bat.bing.com",
+       "www.yesstyle.comhttps"
+      ],
+      "shared_with": [
+       "agent855.org",
+       "depo168.net",
+       "depoxito.com",
+       "ezebet.co",
+       "mabosway.cc",
+       "maha168.cc"
+      ]
+     },
+     "ns": {
+      "value": [
+       "celine.ns.cloudflare.com",
+       "yahir.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "mabosway.cc",
+       "maha168.cc"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "depoxito.com",
+    "signals": {
+     "favicon": {
+      "value": 432236596,
+      "shared_with": [
+       "depoxito.net",
+       "depoxito.org"
+      ]
+     },
+     "tracker": {
+      "value": [
+       "GTM-W5P9CP"
+      ],
+      "shared_with": [
+       "depo168.net",
+       "depoxito.co",
+       "maha168.cc",
+       "maha168.live",
+       "maha168.net"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "t.co",
+       "bat.bing.com",
+       "www.yesstyle.comhttps"
+      ],
+      "shared_with": [
+       "agent855.org",
+       "depo168.net",
+       "depoxito.co",
+       "ezebet.co",
+       "maha168.cc",
+       "maha168.live"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "depoxito.net",
+    "signals": {
+     "favicon": {
+      "value": 432236596,
+      "shared_with": [
+       "depoxito.com",
+       "depoxito.org"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "www.footlocker.id",
+       "fledge.as.criteo.com",
+       "twitter.com",
+       "www.instagram.com"
+      ],
+      "shared_with": [
+       "bet2slot.cc",
+       "bet2slot.info",
+       "betberry.co",
+       "depo168.live",
+       "depo168.store",
+       "nusabet.vip"
+      ]
+     },
+     "ns": {
+      "value": [
+       "adaline.ns.cloudflare.com",
+       "tanner.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "mabosway.id",
+       "mabosway.net",
+       "mabosway.vip",
+       "userslot.co"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "depoxito.org",
+    "signals": {
+     "favicon": {
+      "value": 432236596,
+      "shared_with": [
+       "depoxito.com",
+       "depoxito.net"
+      ]
+     },
+     "ns": {
+      "value": [
+       "henrik.ns.cloudflare.com",
+       "sonia.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "depoxito.cc",
+       "mabosway.co",
+       "maha168.top",
+       "userslot.cc",
+       "userslot.org"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 7,
+  "all_live": [
+   "depoxito.app",
+   "depoxito.bet",
+   "depoxito.cc",
+   "depoxito.co",
+   "depoxito.com",
+   "depoxito.net",
+   "depoxito.org"
+  ]
+ },
+ "MABOSWAY": {
+  "seed": "mabosway.co",
+  "score": 13,
+  "members": [
+   {
+    "domain": "mabosway.app",
+    "signals": {
+     "ns": {
+      "value": [
+       "ophelia.ns.cloudflare.com",
+       "tom.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.im",
+       "bola99.app",
+       "depo168.app",
+       "depoxito.app",
+       "hokbet.bet",
+       "iconwin.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "mabosway.bet",
+    "signals": {
+     "ns": {
+      "value": [
+       "julio.ns.cloudflare.com",
+       "magdalena.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bandar55.club",
+       "bola99.pro",
+       "depoxito.bet",
+       "hobi188.club",
+       "ibet44.bet",
+       "mabosbet.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "mabosway.cc",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "s3.envato.com",
+       "public-assets.envato-static.com",
+       "linkku.vip",
+       "imgstore.io"
+      ],
+      "shared_with": [
+       "agent855.org",
+       "depo168.com",
+       "depo168.net",
+       "depoxito.co",
+       "ezebet.co",
+       "ibet44.info"
+      ]
+     },
+     "ns": {
+      "value": [
+       "celine.ns.cloudflare.com",
+       "yahir.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "depoxito.co",
+       "maha168.cc"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "mabosway.co",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "via.placeholder.com"
+      ],
+      "shared_with": [
+       "betberry.com",
+       "depo168.com",
+       "interwin.one",
+       "mabosbet.org",
+       "mabosway.com",
+       "userslot.co"
+      ]
+     },
+     "ns": {
+      "value": [
+       "henrik.ns.cloudflare.com",
+       "sonia.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "depoxito.cc",
+       "depoxito.org",
+       "maha168.top",
+       "userslot.cc",
+       "userslot.org"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "mabosway.com",
+    "signals": {
+     "tracker": {
+      "value": [
+       "G-V3RHCPZTVJ",
+       "1048294223511789"
+      ],
+      "shared_with": [
+       "betberry.com",
+       "depo168.com",
+       "mabosbet.org",
+       "userslot.org"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "via.placeholder.com"
+      ],
+      "shared_with": [
+       "betberry.com",
+       "depo168.com",
+       "interwin.one",
+       "mabosbet.org",
+       "mabosway.co",
+       "userslot.co"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "mabosway.id",
+    "signals": {
+     "favicon": {
+      "value": -1875136273,
+      "shared_with": [
+       "mabosway.vip"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "www.mabosway8.shop",
+       "mabosway8-resmi.pages.dev",
+       "www.a.ubuy.com.kw",
+       "www.ubuy.hk",
+       "www.ubuy.co.in",
+       "www.ubuy.co.id"
+      ],
+      "shared_with": [
+       "mabosway.vip"
+      ]
+     },
+     "ns": {
+      "value": [
+       "adaline.ns.cloudflare.com",
+       "tanner.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "depoxito.net",
+       "mabosway.net",
+       "mabosway.vip",
+       "userslot.co"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "mabosway.net",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "linkku.vip",
+       "wa.me",
+       "api.qrserver.com"
+      ],
+      "shared_with": [
+       "bandar55.net",
+       "betberry.net",
+       "depo168.com",
+       "ezebet.app",
+       "ezebet.com",
+       "ezebet.xyz"
+      ]
+     },
+     "ns": {
+      "value": [
+       "adaline.ns.cloudflare.com",
+       "tanner.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "depoxito.net",
+       "mabosway.id",
+       "mabosway.vip",
+       "userslot.co"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "mabosway.pro",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "dkzd8du6wd13r.cloudfront.net",
+       "d24m60q82dzu8y.cloudfront.net",
+       "linkku.vip",
+       "ambengine.com"
+      ],
+      "shared_with": [
+       "betberry.live",
+       "betberry.one",
+       "bola99.com",
+       "depo168.com",
+       "mabosbet.com",
+       "mabosbet.net"
+      ]
+     },
+     "ns": {
+      "value": [
+       "aurora.ns.cloudflare.com",
+       "hunts.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "depo168.org"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "mabosway.vip",
+    "signals": {
+     "favicon": {
+      "value": -1875136273,
+      "shared_with": [
+       "mabosway.id"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "www.mabosway8.shop",
+       "mabosway8-resmi.pages.dev",
+       "www.a.ubuy.com.kw",
+       "www.ubuy.hk",
+       "www.ubuy.co.in",
+       "www.ubuy.co.id"
+      ],
+      "shared_with": [
+       "mabosway.id"
+      ]
+     },
+     "ip": {
+      "value": [
+       "104.21.26.243",
+       "172.67.139.167"
+      ],
+      "shared_with": [
+       "interwin.app"
+      ]
+     },
+     "ns": {
+      "value": [
+       "adaline.ns.cloudflare.com",
+       "tanner.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "depoxito.net",
+       "mabosway.id",
+       "mabosway.net",
+       "userslot.co"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "mabosway.xyz",
+    "signals": {
+     "ns": {
+      "value": [
+       "karina.ns.cloudflare.com",
+       "nicolas.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "aoncash.pro"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 10,
+  "all_live": [
+   "mabosway.app",
+   "mabosway.bet",
+   "mabosway.cc",
+   "mabosway.co",
+   "mabosway.com",
+   "mabosway.id",
+   "mabosway.net",
+   "mabosway.pro",
+   "mabosway.vip",
+   "mabosway.xyz"
+  ]
+ },
+ "USERSLOT": {
+  "seed": "userslot.co",
+  "score": 12,
+  "members": [
+   {
+    "domain": "userslot.app",
+    "signals": {
+     "ns": {
+      "value": [
+       "ophelia.ns.cloudflare.com",
+       "tom.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.im",
+       "bola99.app",
+       "depo168.app",
+       "depoxito.app",
+       "hokbet.bet",
+       "iconwin.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "userslot.bet",
+    "signals": {
+     "ns": {
+      "value": [
+       "ophelia.ns.cloudflare.com",
+       "tom.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.im",
+       "bola99.app",
+       "depo168.app",
+       "depoxito.app",
+       "hokbet.bet",
+       "iconwin.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "userslot.cc",
+    "signals": {
+     "favicon": {
+      "value": -1964552783,
+      "shared_with": [
+       "userslot.co",
+       "userslot.com",
+       "userslot.org",
+       "userslot.site"
+      ]
+     },
+     "ns": {
+      "value": [
+       "henrik.ns.cloudflare.com",
+       "sonia.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "depoxito.cc",
+       "depoxito.org",
+       "mabosway.co",
+       "maha168.top",
+       "userslot.org"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "userslot.co",
+    "signals": {
+     "favicon": {
+      "value": -1964552783,
+      "shared_with": [
+       "userslot.cc",
+       "userslot.com",
+       "userslot.org",
+       "userslot.site"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "via.placeholder.com"
+      ],
+      "shared_with": [
+       "betberry.com",
+       "depo168.com",
+       "interwin.one",
+       "mabosbet.org",
+       "mabosway.co",
+       "mabosway.com"
+      ]
+     },
+     "ns": {
+      "value": [
+       "adaline.ns.cloudflare.com",
+       "tanner.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "depoxito.net",
+       "mabosway.id",
+       "mabosway.net",
+       "mabosway.vip"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "userslot.com",
+    "signals": {
+     "favicon": {
+      "value": -1964552783,
+      "shared_with": [
+       "userslot.cc",
+       "userslot.co",
+       "userslot.org",
+       "userslot.site"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "userslot.live",
+    "signals": {
+     "favicon": {
+      "value": -1926512165,
+      "shared_with": [
+       "userslot.one"
+      ]
+     },
+     "tracker": {
+      "value": [
+       "G-747949SPDS",
+       "G-T9MGEMJYS7"
+      ],
+      "shared_with": [
+       "betberry.live",
+       "betberry.one",
+       "userslot.one"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "dkzd8du6wd13r.cloudfront.net",
+       "api2-usb.imgnxa.com",
+       "d24m60q82dzu8y.cloudfront.net",
+       "userslot3.com",
+       "dk4jo88env94i.cloudfront.net",
+       "telegram.me"
+      ],
+      "shared_with": [
+       "betberry.live",
+       "betberry.one",
+       "bola99.com",
+       "hokbet.top",
+       "interwin.net",
+       "interwin.org"
+      ]
+     },
+     "ns": {
+      "value": [
+       "becky.ns.cloudflare.com",
+       "moura.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "betberry.live",
+       "userslot.one"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "userslot.net",
+    "signals": {
+     "tracker": {
+      "value": [
+       "G-404GXE7LR3"
+      ],
+      "shared_with": [
+       "interwin.site",
+       "nusabet.one"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "www.mothercare.co.id",
+       "platform-api.sharethis.com",
+       "app.link"
+      ],
+      "shared_with": [
+       "maha168.org",
+       "maha168.top",
+       "nusabet.one",
+       "nusabet.vip"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "userslot.one",
+    "signals": {
+     "favicon": {
+      "value": -1926512165,
+      "shared_with": [
+       "userslot.live"
+      ]
+     },
+     "tracker": {
+      "value": [
+       "G-747949SPDS",
+       "G-T9MGEMJYS7"
+      ],
+      "shared_with": [
+       "betberry.live",
+       "betberry.one",
+       "userslot.live"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "dkzd8du6wd13r.cloudfront.net",
+       "api2-usb.imgnxa.com",
+       "d24m60q82dzu8y.cloudfront.net",
+       "userslot3.com",
+       "dk4jo88env94i.cloudfront.net",
+       "telegram.me"
+      ],
+      "shared_with": [
+       "betberry.live",
+       "betberry.one",
+       "bola99.com",
+       "hokbet.top",
+       "interwin.net",
+       "interwin.org"
+      ]
+     },
+     "ns": {
+      "value": [
+       "becky.ns.cloudflare.com",
+       "moura.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "betberry.live",
+       "userslot.live"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "userslot.org",
+    "signals": {
+     "favicon": {
+      "value": -1964552783,
+      "shared_with": [
+       "userslot.cc",
+       "userslot.co",
+       "userslot.com",
+       "userslot.site"
+      ]
+     },
+     "tracker": {
+      "value": [
+       "G-V3RHCPZTVJ",
+       "1048294223511789"
+      ],
+      "shared_with": [
+       "betberry.com",
+       "depo168.com",
+       "mabosbet.org",
+       "mabosway.com"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "via.placeholder.com"
+      ],
+      "shared_with": [
+       "betberry.com",
+       "depo168.com",
+       "interwin.one",
+       "mabosbet.org",
+       "mabosway.co",
+       "mabosway.com"
+      ]
+     },
+     "ns": {
+      "value": [
+       "henrik.ns.cloudflare.com",
+       "sonia.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "depoxito.cc",
+       "depoxito.org",
+       "mabosway.co",
+       "maha168.top",
+       "userslot.cc"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "userslot.site",
+    "signals": {
+     "favicon": {
+      "value": -1964552783,
+      "shared_with": [
+       "userslot.cc",
+       "userslot.co",
+       "userslot.com",
+       "userslot.org"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "www.envato.com",
+       "labs.envato.com",
+       "help.elements.envato.com"
+      ],
+      "shared_with": [
+       "depo168.co"
+      ]
+     },
+     "ns": {
+      "value": [
+       "ace.ns.cloudflare.com",
+       "jade.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "maha168.com",
+       "maha168.win"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "userslot.vip",
+    "signals": {
+     "ns": {
+      "value": [
+       "howard.ns.cloudflare.com",
+       "mira.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bet2slot.pro"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "userslot.win",
+    "signals": {
+     "ns": {
+      "value": [
+       "lovisa.ns.cloudflare.com",
+       "rudy.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "aoncash.bet",
+       "aoncash.win",
+       "bandar55.app",
+       "bola99.win",
+       "depo168.bet",
+       "hokbet.win"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 12,
+  "all_live": [
+   "userslot.app",
+   "userslot.bet",
+   "userslot.cc",
+   "userslot.club",
+   "userslot.co",
+   "userslot.com",
+   "userslot.live",
+   "userslot.net",
+   "userslot.one",
+   "userslot.org",
+   "userslot.site",
+   "userslot.vip",
+   "userslot.win"
+  ]
+ },
+ "VIRTUSPLAY": {
+  "seed": "virtusplay.com",
+  "score": 12,
+  "members": [
+   {
+    "domain": "virtusplay.app",
+    "signals": {
+     "ns": {
+      "value": [
+       "ophelia.ns.cloudflare.com",
+       "tom.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.im",
+       "bola99.app",
+       "depo168.app",
+       "depoxito.app",
+       "hokbet.bet",
+       "iconwin.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "virtusplay.bet",
+    "signals": {
+     "ns": {
+      "value": [
+       "arturo.ns.cloudflare.com",
+       "diva.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bandar55.vip",
+       "betberry.bet",
+       "bola99.vip",
+       "hokbet.pro",
+       "iconwin.vip",
+       "nusabet.pro"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "virtusplay.com",
+    "signals": {
+     "tracker": {
+      "value": [
+       "G-G46KDSM8QZ",
+       "GTM-K7ZTHJG"
+      ],
+      "shared_with": [
+       "royalslot.online"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "assets.bonanza.com"
+      ],
+      "shared_with": [
+       "royalslot.online"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "virtusplay.net",
+    "signals": {
+     "tracker": {
+      "value": [
+       "G-0LSM1YJSPZ"
+      ],
+      "shared_with": [
+       "bandar55.net",
+       "betberry.net",
+       "depoxito.co",
+       "interwin.info",
+       "interwin.today",
+       "royalslot.fun"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "plazaitdotid.pages.dev",
+       "wa.me"
+      ],
+      "shared_with": [
+       "bandar55.net",
+       "betberry.net",
+       "ezebet.app",
+       "ezebet.com",
+       "ezebet.xyz",
+       "interwin.info"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "virtusplay.win",
+    "signals": {
+     "ns": {
+      "value": [
+       "julio.ns.cloudflare.com",
+       "magdalena.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bandar55.club",
+       "bola99.pro",
+       "depoxito.bet",
+       "hobi188.club",
+       "ibet44.bet",
+       "mabosbet.bet"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 5,
+  "all_live": [
+   "virtusplay.app",
+   "virtusplay.bet",
+   "virtusplay.com",
+   "virtusplay.net",
+   "virtusplay.win"
+  ]
+ },
+ "HOBI188": {
+  "seed": "hobi188.co",
+  "score": 7,
+  "members": [
+   {
+    "domain": "hobi188.app",
+    "signals": {
+     "ns": {
+      "value": [
+       "carl.ns.cloudflare.com",
+       "pam.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.one",
+       "supraslot.site",
+       "toyoslot.app"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "hobi188.asia",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "dd2097353823-debug.github.io"
+      ],
+      "shared_with": [
+       "bola99.asia",
+       "maha168.asia"
+      ]
+     },
+     "ns": {
+      "value": [
+       "damian.ns.cloudflare.com",
+       "kami.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bola99.asia"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "hobi188.bet",
+    "signals": {
+     "ns": {
+      "value": [
+       "cora.ns.cloudflare.com",
+       "harvey.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "ezebet.today",
+       "oribet.online"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "hobi188.club",
+    "signals": {
+     "ns": {
+      "value": [
+       "julio.ns.cloudflare.com",
+       "magdalena.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bandar55.club",
+       "bola99.pro",
+       "depoxito.bet",
+       "ibet44.bet",
+       "mabosbet.bet",
+       "mabosway.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "hobi188.co",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "res.cloudinary.com"
+      ],
+      "shared_with": [
+       "bet2slot.cc",
+       "bet2slot.info",
+       "interwin.site",
+       "nusabet.top"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "hobi188.vip",
+    "signals": {
+     "ns": {
+      "value": [
+       "irma.ns.cloudflare.com",
+       "jasper.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "depo168.vip",
+       "ibet44.vip",
+       "liga855.pro",
+       "mabosbet.vip",
+       "maha168.vip",
+       "oribet.fun"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 6,
+  "all_live": [
+   "hobi188.app",
+   "hobi188.asia",
+   "hobi188.bet",
+   "hobi188.club",
+   "hobi188.co",
+   "hobi188.vip"
+  ]
+ },
+ "ICONWIN": {
+  "seed": "iconwin.one",
+  "score": 7,
+  "members": [
+   {
+    "domain": "iconwin.app",
+    "signals": {
+     "ns": {
+      "value": [
+       "dion.ns.cloudflare.com",
+       "laura.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "interwin.app",
+       "oribet.app",
+       "royalslot.app",
+       "slotking69.app"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "iconwin.bet",
+    "signals": {
+     "ns": {
+      "value": [
+       "ophelia.ns.cloudflare.com",
+       "tom.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.im",
+       "bola99.app",
+       "depo168.app",
+       "depoxito.app",
+       "hokbet.bet",
+       "liga855.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "iconwin.club",
+    "signals": {
+     "ns": {
+      "value": [
+       "denver.ns.cloudflare.com",
+       "jill.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "mabosbet.club"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "iconwin.vip",
+    "signals": {
+     "ns": {
+      "value": [
+       "arturo.ns.cloudflare.com",
+       "diva.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bandar55.vip",
+       "betberry.bet",
+       "bola99.vip",
+       "hokbet.pro",
+       "nusabet.pro",
+       "oribet.pro"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "iconwin.win",
+    "signals": {
+     "ns": {
+      "value": [
+       "cris.ns.cloudflare.com",
+       "evangeline.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "idola188.id"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 5,
+  "all_live": [
+   "iconwin.app",
+   "iconwin.bet",
+   "iconwin.club",
+   "iconwin.one",
+   "iconwin.vip",
+   "iconwin.win"
+  ]
+ },
+ "BOLA99": {
+  "seed": "bola99.com",
+  "score": 11,
+  "members": [
+   {
+    "domain": "bola99.app",
+    "signals": {
+     "ns": {
+      "value": [
+       "ophelia.ns.cloudflare.com",
+       "tom.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.im",
+       "depo168.app",
+       "depoxito.app",
+       "hokbet.bet",
+       "iconwin.bet",
+       "liga855.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "bola99.asia",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "dd2097353823-debug.github.io"
+      ],
+      "shared_with": [
+       "hobi188.asia",
+       "maha168.asia"
+      ]
+     },
+     "ns": {
+      "value": [
+       "damian.ns.cloudflare.com",
+       "kami.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "hobi188.asia"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "bola99.club",
+    "signals": {
+     "ns": {
+      "value": [
+       "gerardo.ns.cloudflare.com",
+       "teagan.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "depo168.club",
+       "ibet44.club"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "bola99.com",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "d24m60q82dzu8y.cloudfront.net"
+      ],
+      "shared_with": [
+       "mabosway.pro",
+       "supraslot.fun",
+       "userslot.live",
+       "userslot.one"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "bola99.fun",
+    "signals": {
+     "ns": {
+      "value": [
+       "bob.ns.cloudflare.com",
+       "violet.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "ibet44.pro",
+       "interwin.pro",
+       "oribet.live"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "bola99.pro",
+    "signals": {
+     "ns": {
+      "value": [
+       "julio.ns.cloudflare.com",
+       "magdalena.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bandar55.club",
+       "depoxito.bet",
+       "hobi188.club",
+       "ibet44.bet",
+       "mabosbet.bet",
+       "mabosway.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "bola99.vip",
+    "signals": {
+     "ip": {
+      "value": [
+       "104.21.36.242",
+       "172.67.201.96"
+      ],
+      "shared_with": [
+       "supraslot.fun"
+      ]
+     },
+     "ns": {
+      "value": [
+       "arturo.ns.cloudflare.com",
+       "diva.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bandar55.vip",
+       "betberry.bet",
+       "hokbet.pro",
+       "iconwin.vip",
+       "nusabet.pro",
+       "oribet.pro"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "bola99.win",
+    "signals": {
+     "ns": {
+      "value": [
+       "lovisa.ns.cloudflare.com",
+       "rudy.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "aoncash.bet",
+       "aoncash.win",
+       "bandar55.app",
+       "depo168.bet",
+       "hokbet.win",
+       "maha168.bet"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 8,
+  "all_live": [
+   "bola99.app",
+   "bola99.asia",
+   "bola99.biz",
+   "bola99.club",
+   "bola99.com",
+   "bola99.fun",
+   "bola99.pro",
+   "bola99.vip",
+   "bola99.win"
+  ]
+ },
+ "ROYALSLOT": {
+  "seed": "royalslot.online",
+  "score": 9,
+  "members": [
+   {
+    "domain": "royalslot.app",
+    "signals": {
+     "ns": {
+      "value": [
+       "dion.ns.cloudflare.com",
+       "laura.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "iconwin.app",
+       "interwin.app",
+       "oribet.app",
+       "slotking69.app"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "royalslot.bet",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "cdn.brigcloud.shop"
+      ],
+      "shared_with": [
+       "bandar55.org",
+       "ezebet.top",
+       "ibet44.app"
+      ]
+     },
+     "ns": {
+      "value": [
+       "ignat.ns.cloudflare.com",
+       "rihana.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "ibet44.app",
+       "slotking69.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "royalslot.club",
+    "signals": {
+     "ns": {
+      "value": [
+       "grace.ns.cloudflare.com",
+       "ryan.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bet2slot.club",
+       "purislot.site"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "royalslot.fun",
+    "signals": {
+     "tracker": {
+      "value": [
+       "G-0LSM1YJSPZ"
+      ],
+      "shared_with": [
+       "bandar55.net",
+       "betberry.net",
+       "depoxito.co",
+       "interwin.info",
+       "interwin.today",
+       "virtusplay.net"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "seginiaja.com",
+       "plazaitdotid.pages.dev",
+       "wa.me"
+      ],
+      "shared_with": [
+       "bandar55.net",
+       "betberry.net",
+       "ezebet.app",
+       "ezebet.com",
+       "ezebet.xyz",
+       "interwin.biz"
+      ]
+     },
+     "ns": {
+      "value": [
+       "bailey.ns.cloudflare.com",
+       "terin.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "ibet44.online",
+       "interwin.biz",
+       "interwin.me"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "royalslot.im",
+    "signals": {
+     "ns": {
+      "value": [
+       "mary.ns.cloudflare.com",
+       "ram.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.bet",
+       "bandar55.asia",
+       "royalslot.top",
+       "supraslot.im"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "royalslot.me",
+    "signals": {
+     "asset_host": {
+      "value": [
+       "gmpg.org"
+      ],
+      "shared_with": [
+       "betberry.win",
+       "ibet44.net",
+       "nusabet.co"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "royalslot.online",
+    "signals": {
+     "tracker": {
+      "value": [
+       "G-G46KDSM8QZ",
+       "GTM-K7ZTHJG"
+      ],
+      "shared_with": [
+       "virtusplay.com"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "ik.imagekit.io",
+       "assets.bonanza.com"
+      ],
+      "shared_with": [
+       "interwin.info",
+       "interwin.one",
+       "interwin.today",
+       "virtusplay.com"
+      ]
+     },
+     "ns": {
+      "value": [
+       "karl.ns.cloudflare.com",
+       "paislee.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "ibet44.info",
+       "interwin.id",
+       "interwin.one"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "royalslot.top",
+    "signals": {
+     "ns": {
+      "value": [
+       "mary.ns.cloudflare.com",
+       "ram.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "astonbet.bet",
+       "bandar55.asia",
+       "royalslot.im",
+       "supraslot.im"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 8,
+  "all_live": [
+   "royalslot.app",
+   "royalslot.bet",
+   "royalslot.club",
+   "royalslot.fun",
+   "royalslot.im",
+   "royalslot.me",
+   "royalslot.one",
+   "royalslot.online",
+   "royalslot.top"
+  ]
+ },
+ "TOGEL86": {
+  "seed": "togel86.com",
+  "score": 16,
+  "members": [
+   {
+    "domain": "togel86.app",
+    "signals": {
+     "ns": {
+      "value": [
+       "selah.ns.cloudflare.com",
+       "zahir.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "togel86.bet"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "togel86.bet",
+    "signals": {
+     "ns": {
+      "value": [
+       "selah.ns.cloudflare.com",
+       "zahir.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "togel86.app"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "togel86.com",
+    "signals": {
+     "favicon": {
+      "value": -1139155510,
+      "shared_with": [
+       "togel86.info",
+       "togel86.net"
+      ]
+     },
+     "tracker": {
+      "value": [
+       "G-DCJ7JYPQSV",
+       "1645411116207993",
+       "408306785052080",
+       "957334759242991"
+      ],
+      "shared_with": [
+       "togel86.info",
+       "togel86.net"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "togel86x63.com",
+       "togel86indo.s3.ap-northeast-1.amazonaws.com",
+       "cdn.datatables.net",
+       "asia.adform.net"
+      ],
+      "shared_with": [
+       "togel86.info",
+       "togel86.net"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "togel86.info",
+    "signals": {
+     "favicon": {
+      "value": -1139155510,
+      "shared_with": [
+       "togel86.com",
+       "togel86.net"
+      ]
+     },
+     "tracker": {
+      "value": [
+       "G-DCJ7JYPQSV",
+       "1645411116207993",
+       "408306785052080",
+       "957334759242991"
+      ],
+      "shared_with": [
+       "togel86.com",
+       "togel86.net"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "togel86x63.com",
+       "togel86indo.s3.ap-northeast-1.amazonaws.com",
+       "cdn.datatables.net",
+       "asia.adform.net"
+      ],
+      "shared_with": [
+       "togel86.com",
+       "togel86.net"
+      ]
+     },
+     "ns": {
+      "value": [
+       "carter.ns.cloudflare.com",
+       "savanna.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "togel86.net"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "togel86.net",
+    "signals": {
+     "favicon": {
+      "value": -1139155510,
+      "shared_with": [
+       "togel86.com",
+       "togel86.info"
+      ]
+     },
+     "tracker": {
+      "value": [
+       "G-DCJ7JYPQSV",
+       "1645411116207993",
+       "408306785052080",
+       "957334759242991"
+      ],
+      "shared_with": [
+       "togel86.com",
+       "togel86.info"
+      ]
+     },
+     "asset_host": {
+      "value": [
+       "togel86x63.com",
+       "togel86indo.s3.ap-northeast-1.amazonaws.com",
+       "cdn.datatables.net",
+       "asia.adform.net"
+      ],
+      "shared_with": [
+       "togel86.com",
+       "togel86.info"
+      ]
+     },
+     "ns": {
+      "value": [
+       "carter.ns.cloudflare.com",
+       "savanna.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "togel86.info"
+      ]
+     }
+    }
+   },
+   {
+    "domain": "togel86.win",
+    "signals": {
+     "ns": {
+      "value": [
+       "julio.ns.cloudflare.com",
+       "magdalena.ns.cloudflare.com"
+      ],
+      "shared_with": [
+       "bandar55.club",
+       "bola99.pro",
+       "depoxito.bet",
+       "hobi188.club",
+       "ibet44.bet",
+       "mabosbet.bet"
+      ]
+     }
+    }
+   }
+  ],
+  "n_members": 6,
+  "all_live": [
+   "togel86.app",
+   "togel86.bet",
+   "togel86.com",
+   "togel86.info",
+   "togel86.net",
+   "togel86.win"
+  ]
+ }
+}

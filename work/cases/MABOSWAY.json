@@ -1,0 +1,430 @@
+{
+ "brand": "MABOSWAY",
+ "seed": "mabosway.co",
+ "members": [
+  {
+   "domain": "mabosway.app",
+   "signals": {
+    "ns": {
+     "value": [
+      "ophelia.ns.cloudflare.com",
+      "tom.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.im",
+      "bola99.app",
+      "depo168.app",
+      "depoxito.app",
+      "hokbet.bet",
+      "iconwin.bet"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "mabosway.bet",
+   "signals": {
+    "ns": {
+     "value": [
+      "julio.ns.cloudflare.com",
+      "magdalena.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "bandar55.club",
+      "bola99.pro",
+      "depoxito.bet",
+      "hobi188.club",
+      "ibet44.bet",
+      "mabosbet.bet"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "mabosway.cc",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "s3.envato.com",
+      "public-assets.envato-static.com",
+      "linkku.vip",
+      "imgstore.io"
+     ],
+     "shared_with": [
+      "agent855.org",
+      "depo168.com",
+      "depo168.net",
+      "depoxito.co",
+      "ezebet.co",
+      "ibet44.info"
+     ]
+    },
+    "ns": {
+     "value": [
+      "celine.ns.cloudflare.com",
+      "yahir.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "depoxito.co",
+      "maha168.cc"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "mabosway.co",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "via.placeholder.com"
+     ],
+     "shared_with": [
+      "betberry.com",
+      "depo168.com",
+      "interwin.one",
+      "mabosbet.org",
+      "mabosway.com",
+      "userslot.co"
+     ]
+    },
+    "ns": {
+     "value": [
+      "henrik.ns.cloudflare.com",
+      "sonia.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "depoxito.cc",
+      "depoxito.org",
+      "maha168.top",
+      "userslot.cc",
+      "userslot.org"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "mabosway.com",
+   "signals": {
+    "tracker": {
+     "value": [
+      "G-V3RHCPZTVJ",
+      "1048294223511789"
+     ],
+     "shared_with": [
+      "betberry.com",
+      "depo168.com",
+      "mabosbet.org",
+      "userslot.org"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "via.placeholder.com"
+     ],
+     "shared_with": [
+      "betberry.com",
+      "depo168.com",
+      "interwin.one",
+      "mabosbet.org",
+      "mabosway.co",
+      "userslot.co"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "mabosway.id",
+   "signals": {
+    "favicon": {
+     "value": -1875136273,
+     "shared_with": [
+      "mabosway.vip"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "www.mabosway8.shop",
+      "mabosway8-resmi.pages.dev",
+      "www.a.ubuy.com.kw",
+      "www.ubuy.hk",
+      "www.ubuy.co.in",
+      "www.ubuy.co.id"
+     ],
+     "shared_with": [
+      "mabosway.vip"
+     ]
+    },
+    "ns": {
+     "value": [
+      "adaline.ns.cloudflare.com",
+      "tanner.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "depoxito.net",
+      "mabosway.net",
+      "mabosway.vip",
+      "userslot.co"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "mabosway.net",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "linkku.vip",
+      "wa.me",
+      "api.qrserver.com"
+     ],
+     "shared_with": [
+      "bandar55.net",
+      "betberry.net",
+      "depo168.com",
+      "ezebet.app",
+      "ezebet.com",
+      "ezebet.xyz"
+     ]
+    },
+    "ns": {
+     "value": [
+      "adaline.ns.cloudflare.com",
+      "tanner.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "depoxito.net",
+      "mabosway.id",
+      "mabosway.vip",
+      "userslot.co"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "mabosway.pro",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "dkzd8du6wd13r.cloudfront.net",
+      "d24m60q82dzu8y.cloudfront.net",
+      "linkku.vip",
+      "ambengine.com"
+     ],
+     "shared_with": [
+      "betberry.live",
+      "betberry.one",
+      "bola99.com",
+      "depo168.com",
+      "mabosbet.com",
+      "mabosbet.net"
+     ]
+    },
+    "ns": {
+     "value": [
+      "aurora.ns.cloudflare.com",
+      "hunts.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "depo168.org"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "mabosway.vip",
+   "signals": {
+    "favicon": {
+     "value": -1875136273,
+     "shared_with": [
+      "mabosway.id"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "www.mabosway8.shop",
+      "mabosway8-resmi.pages.dev",
+      "www.a.ubuy.com.kw",
+      "www.ubuy.hk",
+      "www.ubuy.co.in",
+      "www.ubuy.co.id"
+     ],
+     "shared_with": [
+      "mabosway.id"
+     ]
+    },
+    "ip": {
+     "value": [
+      "104.21.26.243",
+      "172.67.139.167"
+     ],
+     "shared_with": [
+      "interwin.app"
+     ]
+    },
+    "ns": {
+     "value": [
+      "adaline.ns.cloudflare.com",
+      "tanner.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "depoxito.net",
+      "mabosway.id",
+      "mabosway.net",
+      "userslot.co"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "mabosway.xyz",
+   "signals": {
+    "ns": {
+     "value": [
+      "karina.ns.cloudflare.com",
+      "nicolas.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "aoncash.pro"
+     ]
+    }
+   }
+  }
+ ],
+ "home": {
+  "url": "https://mabosway.co/",
+  "status": 200,
+  "path": "work/shots/mabosway.co_home.png",
+  "text": "Skip to content\nMABOSWAY\nShop\nSLOT GACOR\nMobile\nSITUS SLOT\nSITUS SLOT\nSLOT THAILAND\nSLOT THAILAND\nSLOT MAXWIN\nSLOT MAXWIN\nSITUS SLOT GACOR\nSITUS SLOT GACOR\nSITUS SLOT THAILAND\nSITUS SLOT THAILAND\nSLOT GACOR\nSITUS SLOT\nCari\nCari\nTroli\nLogin/Sign-Up\nHADIAH PANJAT TURNOVER 150 JT\nDEPO WEDE SECEPAT KILAT\nBONUS NEW MEMBER 10%\nKOLEKSI PERMAINAN LENGKAP\nCS AKTIF 24 / 7\nHADIAH PANJAT TURNOVER 150 JT\nDEPO WEDE SECEPAT KILAT\nBONUS NEW MEMBER 10%\nKOLEKSI PERMAINAN LENGKAP\nCS AKTIF 24 / 7\nBuka Info Lebih Lanjut\n+4 lebih banyak\nMabosway: Situs Alternatif & Login Games Online Viral Terbaru\n\nInformasi Utama MABOSWAY\n\nParameter Platform Rincian Spesifikasi Resmi\n\nNama Platform\tMABOSWAY (Catatan: Sesuaikan dengan nama situs MABOSWAY)\nKategori Lisensi\t✓ SLOT88 & PG SOFT BERLISENSI\nTeknologi Koneksi\tSmart Routing Anti-Blokir & Enkripsi SSL\nAlunan Live RTP\t98.8% Real-Time (Mahjong Ways Scatter Hitam)\nMinimal Deposit\tRp 10.000,- (Taruhan Mulai Bet 200)\nMetode & Withdraw Bank Lokal\tE-Wallet, QRIS • Withdraw 24 Jam\nKUNJUNGI AKSES LOGIN & DAFTAR RESMI\nSITUS SLOT GACOR HARI INI\nGates of Olympus\n95%\nStarligh Princess\n98%\nSweet Bonanza\n97%\nMahjong Ways\n99%\nLucky Neko\n93%\nLOGIN\nDAFTAR\nLayer Popup Close\nMABOSWAY Link Situs Slot Gacor Server Thailand Terpercaya Gampang Maxwin Hari Ini\nPENILAIAN PENGGUNA\n99.168.427\nSISTEM PEMBAYARAN\n4 Metode\nLAYANAN SUPPORT\n24/7\nPLATFORM\nMulti-Device\n\nKestabilan jalur koneksi menjadi faktor penentu utama bagi kenyamanan pengguna saat mengakses hiburan digital di tengah ketatnya pemblokiran jaringan internet. Mabosway merilis jalur link alternatif resmi berbasis teknologi perutean cerdas (smart routing) yang dirancang khusus untuk memastikan setiap proses akses tetap ringan, responsif, dan bebas dari gangguan halaman terblokir.\n\nSeluruh alur daftar dan login telah disederhanakan ke dalam satu antarmuka terpadu dengan perlindungan enkripsi SSL berlapis demi menjaga kerahasiaan data pribadi anggota. Begitu masuk ke lobi utama situs slot online viral ini, pengguna dapat langsung menjelajahi ribuan koleksi permainan berlisensi dari pengembang papan atas, mulai dari jaringan legendaris Slot88 hingga rilisan paling banyak dibicarakan seperti Mahjong Ways besutan PG Soft dengan fitur scatter hitam yang dinamis.\n\nUntuk menjaga pengalaman bermain tetap optimal sepanjang hari, platform ini juga dilengkapi pembaruan data persentase RTP real-time yang transparan serta opsi taruhan terjangkau mulai dari bet 200. Didukung oleh sistem pemrosesan deposit maupun penarikan saldo otomatis yang beroperasi 24 jam penuh, setiap sesi eksplorasi slot gacor hari ini berlangsung secara aman, presisi, dan terpercaya.\n\nFAQ — Pertanyaan Umum\n1. Bagaimana cara kerja teknologi smart routing pada link alternatif resmi Mabosway?\n+\n\nLink alternatif resmi Mabosway menerapkan sistem perutean cerdas (smart routing) yang secara otomatis mengalihkan jalur trafik jaringan ke peladen tercepat tanpa terhambat pemblokiran internet. Teknologi koneksi ini memastikan alur daftar maupun login situs slot online viral 2026 berjalan ringan, stabil, serta responsif tanpa membutuhkan aplikasi VPN tambahan.\n\n2. Standar keamanan apa yang melindungi proses daftar dan login di portal Mabosway?\n+\n\nSeluruh alur pendaftaran dan akses masuk di Mabosplay/Mabosway disatukan dalam antarmuka terpadu yang dilindungi protokol enkripsi SSL berlapis. Sistem keamanan siber ini mengisolasi kredensial login, identitas digital, dan catatan saldo anggota dalam pangkalan data terpusat agar kerahasiaan data pribadi tetap terlindungi penuh setiap saat.\n\n3. Apa saja keunggulan katalog Slot88 dan Mahjong Ways PG Soft di situs slot online viral ini?\n+\n\nLobi utama Mabosway terhubung langsung dengan server resmi pengembang terkemuka seperti jaringan legendaris Slot88 dan provider PG Soft. Pengguna dapat langsung menjelajahi ribuan koleksi game berlisensi resmi, termasuk seri populer Mahjong Ways yang dilengkapi mekanisme runtuhan simbol beruntun serta fitur scatter hitam dinamis.\n\n4. Bagaimana transparansi data RTP real-time dan nominal bet 200 membantu kenyamanan bermain?\n+\n\nMabosway menyediakan pembaruan persentase RTP (Return to Player) secara real-time yang objektif untuk membantu pemain memantau tingkat respons slot gacor hari ini. Dengan opsi taruhan terjangkau mulai dari bet 200, pemain dapat mengatur manajemen modal secara disiplin dan terukur sepanjang sesi permainan.\n\n5. Bagaimana kecepatan sistem deposit dan withdraw otomatis 24 jam di Mabosway?\n+\n\nMabosway mengoperasikan infrastruktur pemrosesan pembayaran otomatis yang aktif selama 24 jam penuh setiap hari. Baik transaksi deposit maupun penarikan saldo (withdraw) melalui bank lokal, dompet digital (e-wallet), dan QRIS instan diproses secara presisi dalam hitungan menit dengan jaminan pencairan dana penuh.\n\nSmart Routing Anti-Blokir & SSL\nJalur link alternatif resmi Mabosway berbasis perutean cerdas (smart routing) menjamin proses daftar dan login tetap ringan, responsif, serta dilindungi enkripsi SSL berlapis tanpa gangguan pemblokiran jaringan.\nWithdraw & Deposit 24 Jam\nInfrastruktur pemrosesan deposit dan penarikan saldo (withdraw) otomatis aktif 24 jam penuh, memastikan seluruh transaksi harian berjalan presisi, cepat, dan aman tanpa antrean.\nSlot88 & Mahjong Ways PG Soft\nAkses lobi utama situs slot online viral 2026 dengan ribuan koleksi berlisensi dari pengembang papan atas, mulai dari jaringan klasik Slot88 hingga Mahjong Ways PG Soft berfitur scatter hitam dinamis.\nTransparansi RTP & Bet 200\nDilengkapi pembaruan persentase RTP real-time objektif untuk menyaring slot gacor hari ini dengan opsi taruhan terjangkau mulai dari bet 200 demi pengelolaan modal yang terukur.\n© 2026 MABOSWAY. All rights reserved\nMABOSWAY >\n \nSITUS SLOT >\n \nSLOT GACOR\n \nSLOT MAXWIN\n \nSLOT THAILAND\n\nFooter Navigation\n\nProducts\n\nMABOSWAY\nSITUS SLOT\nSLOT GACOR\nLINK SLOT\nSLOT MAXWIN\nSLOT THAILAND\nSITUS SLOT GACOR\nSLOT MAXWIN GACOR\nLINK SLOT GACOR\nSITUS SLOT THAILAND\nSLOT GACOR HARI INI\n\nServices\n\nPromo & Bonus Harian\nTurnamen & Event\nProgram VIP & Cashback\nMetode Pembayaran\nPanduan Deposit\nPanduan Withdraw\nProgram Referral\n\nSupport\n\nPusat Bantuan\nLive Chat 24/7\nWhatsApp Support\nFAQ\nKebijakan Privasi\nSyarat & Ketentuan\nResponsible Gaming\n\nAccount\n\nLogin Member\nDaftar Akun Baru\nLupa Password\nRiwayat Transaksi\nPanduan Verifikasi\nProgram VIP\n\nInformation\n\nPanduan Akses\nPanduan Pemula\nAturan & Kebijakan\nKontak Resmi\n\nAbout MABOSWAY\n\nTentang MABOSWAY\nKenapa Pilih MABOSWAY\nPartner & Affiliate\nBrand & Identitas\n\n© Copyright 2026 | MABOSWAY\n\nIndonesia / Bahasa Indonesia\nPrivasi\n \nLegal\n \nPeta Situs\nIngin Tetap Terhubung?\t\n \n \n \nHackathon 303 | https://www.maboswayyuk.shop/promotion | 6/12/2026, 03.30.06 WIB | 2026-12-05T20:30:06.996Z\nHackathon 303 | https://www.maboswayyuk.shop/promotion | 6/12/2026, 03.30.07 WIB | 2026-12-05T20:30:07.042Z"
+ },
+ "pay": null,
+ "alt": {
+  "url": "https://mabosway.co/alternatif",
+  "status": 200,
+  "path": "work/shots/mabosway.co_alt.png",
+  "text": "Skip to content\nMABOSWAY\nShop\nSLOT GACOR\nMobile\nSITUS SLOT\nSITUS SLOT\nSLOT THAILAND\nSLOT THAILAND\nSLOT MAXWIN\nSLOT MAXWIN\nSITUS SLOT GACOR\nSITUS SLOT GACOR\nSITUS SLOT THAILAND\nSITUS SLOT THAILAND\nSLOT GACOR\nSITUS SLOT\nCari\nCari\nTroli\nLogin/Sign-Up\nHADIAH PANJAT TURNOVER 150 JT\nDEPO WEDE SECEPAT KILAT\nBONUS NEW MEMBER 10%\nKOLEKSI PERMAINAN LENGKAP\nCS AKTIF 24 / 7\nHADIAH PANJAT TURNOVER 150 JT\nDEPO WEDE SECEPAT KILAT\nBONUS NEW MEMBER 10%\nKOLEKSI PERMAINAN LENGKAP\nCS AKTIF 24 / 7\nBuka Info Lebih Lanjut\n+4 lebih banyak\nMabosway: Situs Alternatif & Login Games Online Viral Terbaru\n\nInformasi Utama MABOSWAY\n\nParameter Platform Rincian Spesifikasi Resmi\n\nNama Platform\tMABOSWAY (Catatan: Sesuaikan dengan nama situs MABOSWAY)\nKategori Lisensi\t✓ SLOT88 & PG SOFT BERLISENSI\nTeknologi Koneksi\tSmart Routing Anti-Blokir & Enkripsi SSL\nAlunan Live RTP\t98.8% Real-Time (Mahjong Ways Scatter Hitam)\nMinimal Deposit\tRp 10.000,- (Taruhan Mulai Bet 200)\nMetode & Withdraw Bank Lokal\tE-Wallet, QRIS • Withdraw 24 Jam\nKUNJUNGI AKSES LOGIN & DAFTAR RESMI\nSITUS SLOT GACOR HARI INI\nGates of Olympus\n95%\nStarligh Princess\n98%\nSweet Bonanza\n97%\nMahjong Ways\n99%\nLucky Neko\n93%\nLOGIN\nDAFTAR\nLayer Popup Close\nMABOSWAY Link Situs Slot Gacor Server Thailand Terpercaya Gampang Maxwin Hari Ini\nPENILAIAN PENGGUNA\n99.168.427\nSISTEM PEMBAYARAN\n4 Metode\nLAYANAN SUPPORT\n24/7\nPLATFORM\nMulti-Device\n\nKestabilan jalur koneksi menjadi faktor penentu utama bagi kenyamanan pengguna saat mengakses hiburan digital di tengah ketatnya pemblokiran jaringan internet. Mabosway merilis jalur link alternatif resmi berbasis teknologi perutean cerdas (smart routing) yang dirancang khusus untuk memastikan setiap proses akses tetap ringan, responsif, dan bebas dari gangguan halaman terblokir.\n\nSeluruh alur daftar dan login telah disederhanakan ke dalam satu antarmuka terpadu dengan perlindungan enkripsi SSL berlapis demi menjaga kerahasiaan data pribadi anggota. Begitu masuk ke lobi utama situs slot online viral ini, pengguna dapat langsung menjelajahi ribuan koleksi permainan berlisensi dari pengembang papan atas, mulai dari jaringan legendaris Slot88 hingga rilisan paling banyak dibicarakan seperti Mahjong Ways besutan PG Soft dengan fitur scatter hitam yang dinamis.\n\nUntuk menjaga pengalaman bermain tetap optimal sepanjang hari, platform ini juga dilengkapi pembaruan data persentase RTP real-time yang transparan serta opsi taruhan terjangkau mulai dari bet 200. Didukung oleh sistem pemrosesan deposit maupun penarikan saldo otomatis yang beroperasi 24 jam penuh, setiap sesi eksplorasi slot gacor hari ini berlangsung secara aman, presisi, dan terpercaya.\n\nFAQ — Pertanyaan Umum\n1. Bagaimana cara kerja teknologi smart routing pada link alternatif resmi Mabosway?\n+\n\nLink alternatif resmi Mabosway menerapkan sistem perutean cerdas (smart routing) yang secara otomatis mengalihkan jalur trafik jaringan ke peladen tercepat tanpa terhambat pemblokiran internet. Teknologi koneksi ini memastikan alur daftar maupun login situs slot online viral 2026 berjalan ringan, stabil, serta responsif tanpa membutuhkan aplikasi VPN tambahan.\n\n2. Standar keamanan apa yang melindungi proses daftar dan login di portal Mabosway?\n+\n\nSeluruh alur pendaftaran dan akses masuk di Mabosplay/Mabosway disatukan dalam antarmuka terpadu yang dilindungi protokol enkripsi SSL berlapis. Sistem keamanan siber ini mengisolasi kredensial login, identitas digital, dan catatan saldo anggota dalam pangkalan data terpusat agar kerahasiaan data pribadi tetap terlindungi penuh setiap saat.\n\n3. Apa saja keunggulan katalog Slot88 dan Mahjong Ways PG Soft di situs slot online viral ini?\n+\n\nLobi utama Mabosway terhubung langsung dengan server resmi pengembang terkemuka seperti jaringan legendaris Slot88 dan provider PG Soft. Pengguna dapat langsung menjelajahi ribuan koleksi game berlisensi resmi, termasuk seri populer Mahjong Ways yang dilengkapi mekanisme runtuhan simbol beruntun serta fitur scatter hitam dinamis.\n\n4. Bagaimana transparansi data RTP real-time dan nominal bet 200 membantu kenyamanan bermain?\n+\n\nMabosway menyediakan pembaruan persentase RTP (Return to Player) secara real-time yang objektif untuk membantu pemain memantau tingkat respons slot gacor hari ini. Dengan opsi taruhan terjangkau mulai dari bet 200, pemain dapat mengatur manajemen modal secara disiplin dan terukur sepanjang sesi permainan.\n\n5. Bagaimana kecepatan sistem deposit dan withdraw otomatis 24 jam di Mabosway?\n+\n\nMabosway mengoperasikan infrastruktur pemrosesan pembayaran otomatis yang aktif selama 24 jam penuh setiap hari. Baik transaksi deposit maupun penarikan saldo (withdraw) melalui bank lokal, dompet digital (e-wallet), dan QRIS instan diproses secara presisi dalam hitungan menit dengan jaminan pencairan dana penuh.\n\nSmart Routing Anti-Blokir & SSL\nJalur link alternatif resmi Mabosway berbasis perutean cerdas (smart routing) menjamin proses daftar dan login tetap ringan, responsif, serta dilindungi enkripsi SSL berlapis tanpa gangguan pemblokiran jaringan.\nWithdraw & Deposit 24 Jam\nInfrastruktur pemrosesan deposit dan penarikan saldo (withdraw) otomatis aktif 24 jam penuh, memastikan seluruh transaksi harian berjalan presisi, cepat, dan aman tanpa antrean.\nSlot88 & Mahjong Ways PG Soft\nAkses lobi utama situs slot online viral 2026 dengan ribuan koleksi berlisensi dari pengembang papan atas, mulai dari jaringan klasik Slot88 hingga Mahjong Ways PG Soft berfitur scatter hitam dinamis.\nTransparansi RTP & Bet 200\nDilengkapi pembaruan persentase RTP real-time objektif untuk menyaring slot gacor hari ini dengan opsi taruhan terjangkau mulai dari bet 200 demi pengelolaan modal yang terukur.\n© 2026 MABOSWAY. All rights reserved\nMABOSWAY >\n \nSITUS SLOT >\n \nSLOT GACOR\n \nSLOT MAXWIN\n \nSLOT THAILAND\n\nFooter Navigation\n\nProducts\n\nMABOSWAY\nSITUS SLOT\nSLOT GACOR\nLINK SLOT\nSLOT MAXWIN\nSLOT THAILAND\nSITUS SLOT GACOR\nSLOT MAXWIN GACOR\nLINK SLOT GACOR\nSITUS SLOT THAILAND\nSLOT GACOR HARI INI\n\nServices\n\nPromo & Bonus Harian\nTurnamen & Event\nProgram VIP & Cashback\nMetode Pembayaran\nPanduan Deposit\nPanduan Withdraw\nProgram Referral\n\nSupport\n\nPusat Bantuan\nLive Chat 24/7\nWhatsApp Support\nFAQ\nKebijakan Privasi\nSyarat & Ketentuan\nResponsible Gaming\n\nAccount\n\nLogin Member\nDaftar Akun Baru\nLupa Password\nRiwayat Transaksi\nPanduan Verifikasi\nProgram VIP\n\nInformation\n\nPanduan Akses\nPanduan Pemula\nAturan & Kebijakan\nKontak Resmi\n\nAbout MABOSWAY\n\nTentang MABOSWAY\nKenapa Pilih MABOSWAY\nPartner & Affiliate\nBrand & Identitas\n\n© Copyright 2026 | MABOSWAY\n\nIndonesia / Bahasa Indonesia\nPrivasi\n \nLegal\n \nPeta Situs\nIngin Tetap Terhubung?\t\n \n \n \nHackathon 303 | https://www.maboswayyuk.shop/promotion | 6/12/2026, 03.30.12 WIB | 2026-12-05T20:30:12.710Z\nHackathon 303 | https://www.maboswayyuk.shop/promotion | 6/12/2026, 03.30.12 WIB | 2026-12-05T20:30:12.752Z"
+ },
+ "pay_url": null,
+ "alt_url": "https://mabosway.co/alternatif",
+ "alt_doms": [
+  "afterlogin.id",
+  "afterlogout.id",
+  "apple.com",
+  "btn.id",
+  "emailactivationurl.id",
+  "maboswayku.com",
+  "panel.id",
+  "placeholder.com",
+  "pricewrapper.info",
+  "s-gift.app",
+  "samsung.com",
+  "schema.org",
+  "youtube.com"
+ ],
+ "headers": "GET https://mabosway.co/ HTTP/1.1\nHost: mabosway.co\n\nHTTP/1.1 200 OK\nDate: Sat, 05 Dec 2026 20:30:00 GMT\nContent-Type: text/html\nServer: cloudflare\ncf-cache-status: DYNAMIC\nVary: Accept-Encoding\nNel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}\nCF-RAY: a655ce622942a3ec-SIN\nalt-svc: h3=\":443\"; ma=86400",
+ "inf": {
+  "domain": "mabosway.co",
+  "a": [
+   "104.21.29.158",
+   "172.67.149.112"
+  ],
+  "ns": [
+   "henrik.ns.cloudflare.com",
+   "sonia.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "8597b1ff997f02aafaa7d82a10810184ea0ab8e098be7b472737845c43b0cf69",
+   "san": [
+    "*.mabosway.co",
+    "mabosway.co"
+   ],
+   "issuer": {
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE1"
+   },
+   "not_after": "2027-02-18",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://mabosway.co/favicon.ico",
+   "sha256": "2bbe0a1984d0fc3acbabd250f989b26a",
+   "bytes": 524697,
+   "mmh3": 1491362632
+  }
+ },
+ "en": {
+  "domain": "mabosway.co",
+  "status": 200,
+  "server": "cloudflare",
+  "powered": "",
+  "cf_ray": "a65551c94825a3ec-SIN",
+  "title": "Mabosway: Situs Alternatif & Login Games Online Viral Terbaru",
+  "desc": "Link resmi alternatif Mabosway untuk daftar dan login situs games online viral 2026. Akses cepat Slot88, Mahjong Ways PG Soft, dan withdraw 24 jam",
+  "asset_hosts": [
+   "www.maboswayyuk.shop",
+   "www.samsung.com",
+   "via.placeholder.com",
+   "images.samsung.com",
+   "mabosway-rank.pages.dev",
+   "shop.samsung.com"
+  ],
+  "ga": [],
+  "gtm": [],
+  "adsense": [],
+  "pixel": [],
+  "tiktok": [],
+  "judol": [
+   "slot",
+   "gacor",
+   "rtp",
+   "deposit",
+   "withdraw",
+   "bonus",
+   "maxwin",
+   "scatter"
+  ],
+  "legal": [
+   "lisensi",
+   "syarat",
+   "ketentuan",
+   "terms",
+   "privacy",
+   "kebijakan privasi",
+   "copyright",
+   "resmi",
+   "berlisensi"
+  ],
+  "mirrors": [
+   "afterlogin.id",
+   "afterlogout.id",
+   "apple.com",
+   "btn.id",
+   "cloudflare.com",
+   "cloudflareinsights.com",
+   "emailactivationurl.id",
+   "facebook.com",
+   "google.com",
+   "googleapis.com",
+   "instagram.com",
+   "maboswayku.com",
+   "panel.id",
+   "placeholder.com",
+   "pricewrapper.info",
+   "s-gift.app",
+   "samsung.com",
+   "schema.org",
+   "ss.com",
+   "twitter.com",
+   "w3.org",
+   "youtube.com"
+  ],
+  "favicon": {
+   "url": "https://mabosway.co/images/mabosway-favicon.png",
+   "mmh3": 1491362632,
+   "sha": "2bbe0a1984d0fc3acbabd250",
+   "size": 524697
+  },
+  "has_linkalt": true
+ },
+ "status": 200,
+ "fetched_at": "2026-12-06T03:30:13+07:00"
+}

@@ -1,0 +1,342 @@
+{
+ "brand": "NUSABET",
+ "seed": "nusabet.one",
+ "members": [
+  {
+   "domain": "nusabet.bet",
+   "signals": {
+    "ns": {
+     "value": [
+      "clara.ns.cloudflare.com",
+      "howard.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "ezebet.top",
+      "idola188.app",
+      "oribet.bet",
+      "supraslot.top"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "nusabet.club",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "s6w5.zh1-j9.com"
+     ],
+     "shared_with": [
+      "nusabet.lol",
+      "purislot.live",
+      "purislot.lol"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "nusabet.co",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "gmpg.org"
+     ],
+     "shared_with": [
+      "betberry.win",
+      "ibet44.net",
+      "royalslot.me"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "nusabet.lol",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "s6w5.zh1-j9.com"
+     ],
+     "shared_with": [
+      "nusabet.club",
+      "purislot.live",
+      "purislot.lol"
+     ]
+    },
+    "ns": {
+     "value": [
+      "destiny.ns.cloudflare.com",
+      "lochlan.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "purislot.live",
+      "purislot.lol"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "nusabet.one",
+   "signals": {
+    "favicon": {
+     "value": -1200739608,
+     "shared_with": [
+      "nusabet.store"
+     ]
+    },
+    "tracker": {
+     "value": [
+      "G-404GXE7LR3"
+     ],
+     "shared_with": [
+      "interwin.site",
+      "userslot.net"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "www.mothercare.co.id",
+      "platform-api.sharethis.com",
+      "js.klevu.com"
+     ],
+     "shared_with": [
+      "maha168.org",
+      "maha168.top",
+      "nusabet.vip",
+      "userslot.net"
+     ]
+    },
+    "ns": {
+     "value": [
+      "alexa.ns.cloudflare.com",
+      "malcolm.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "nusabet.vip"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "nusabet.pro",
+   "signals": {
+    "ns": {
+     "value": [
+      "arturo.ns.cloudflare.com",
+      "diva.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "bandar55.vip",
+      "betberry.bet",
+      "bola99.vip",
+      "hokbet.pro",
+      "iconwin.vip",
+      "oribet.pro"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "nusabet.store",
+   "signals": {
+    "favicon": {
+     "value": -1200739608,
+     "shared_with": [
+      "nusabet.one"
+     ]
+    },
+    "tracker": {
+     "value": [
+      "GTM-KL7BC3L"
+     ],
+     "shared_with": [
+      "depo168.cc",
+      "depo168.org",
+      "depoxito.cc",
+      "interwin.me",
+      "interwin.site"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "nusabet.top",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "files.sitestatic.net",
+      "res.cloudinary.com",
+      "direct.lc.chat"
+     ],
+     "shared_with": [
+      "bet2slot.cc",
+      "bet2slot.info",
+      "depo168.live",
+      "depo168.store",
+      "hobi188.co",
+      "interwin.net"
+     ]
+    },
+    "ip": {
+     "value": [
+      "103.21.220.130"
+     ],
+     "shared_with": [
+      "bet2slot.xyz",
+      "hokbet.top"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "nusabet.vip",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "www.mothercare.co.id",
+      "platform-api.sharethis.com",
+      "www.instagram.com"
+     ],
+     "shared_with": [
+      "depoxito.net",
+      "maha168.org",
+      "maha168.top",
+      "nusabet.one",
+      "userslot.net"
+     ]
+    },
+    "ns": {
+     "value": [
+      "alexa.ns.cloudflare.com",
+      "malcolm.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "nusabet.one"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "nusabet.win",
+   "signals": {
+    "ns": {
+     "value": [
+      "julio.ns.cloudflare.com",
+      "magdalena.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "bandar55.club",
+      "bola99.pro",
+      "depoxito.bet",
+      "hobi188.club",
+      "ibet44.bet",
+      "mabosbet.bet"
+     ]
+    }
+   }
+  }
+ ],
+ "home": {
+  "url": "https://nusabet.one/",
+  "status": 200,
+  "path": "work/shots/nusabet.one_home.png",
+  "text": "lewati ke Konten\n download apps\n gift registry\nBahasa\nID\n \nLOGIN\nDAFTAR\n Contact Us\nSITUS NUSABET\nNUSABET\nNUSABET LINK\nSITUS NUSABET\nSITUS NUSABET 4D\nNUSABET LOGIN\nSITUS NUSABET\nNUSABET\nAkun Saya\nDaftar Keinginan\nKeranjang Saya\nNUSABET: Akses Login Terbaru, Registrasi Mudah & Jaringan Anti Lemot\nSerendah\nRp 10.000\nhadiah jackpot Rp.5.000.000 - Rp.5.000.000.000\nUse Installment Options from. Laarn more\navailable for :\nhome delivery\nstore pickup\n\nNUSABET menghadirkan akses login terbaru, registrasi mudah, dan jaringan anti lemot. Melalui link alternatif resmi, pengguna dapat masuk dan mendaftar dengan koneksi yang stabil dan responsif di semua perangkat.\n\nINFORMASI LENGKAP\nNAMA\tNUSABET\nKATEGORI\tSitus Slot Online\nPERMAINAN\tSlot, Joker, Sportbooks, Togel\nMETODE\tTransfer Bank, E-Wallet, Pulsa, QRIS\nMULAI DARI\tIDR 10.000\nRATING\t★★★★★ 4.9 / 5\n8.417.888 ulasan pengguna\nchoose qty\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\nlogin\n \ndaftar\nCLAIM BONUS\nshare product:\nTENTANG NUSABET\nNUSABET: Akses Login Terbaru, Registrasi Mudah & Jaringan Anti Lemot\n\nNUSABET menghadirkan akses login terbaru yang dirancang agar pengguna dapat masuk ke halaman utama tanpa hambatan. Alamat akses diperbarui secara berkala sehingga selalu tersedia jalur masuk yang aktif dan dapat digunakan kapan saja, baik melalui ponsel maupun komputer.\n\nSelain akses login, NUSABET menyederhanakan proses registrasi sehingga pengguna baru cukup mengisi satu formulir singkat lalu melanjutkan sesuai petunjuk yang tersedia. Dukungan jaringan anti lemot menjaga kestabilan koneksi, meminimalkan jeda saat halaman dimuat, dan membuat perpindahan menu terasa lebih responsif.\n\nDengan kombinasi akses login terbaru, registrasi yang mudah, dan jaringan anti lemot, NUSABET berfokus pada pengalaman mengakses yang praktis dan konsisten. Disarankan menggunakan LINK ALTERNATIF RESMI NUSABET yang masih aktif agar proses login maupun pendaftaran tetap berjalan lancar.\n\nFAQ NUSABET - Akses Login, Registrasi & Jaringan Anti Lemot\n\nInformasi Akses Login Terbaru dan Registrasi NUSABET\n\nApa itu NUSABET?\n+\n\nNUSABET adalah platform yang menyediakan akses login terbaru, proses registrasi yang mudah, dan dukungan jaringan anti lemot agar pengguna dapat masuk melalui alamat yang aktif kapan saja.\n\nBagaimana cara mengakses login terbaru NUSABET?\n+\n\nGunakan link login terbaru dari halaman resmi atau link alternatif yang masih aktif, lalu masukkan data akun pada formulir login dan lanjutkan sesuai petunjuk.\n\nApakah registrasi di NUSABET mudah dilakukan?\n+\n\nYa. Registrasi NUSABET hanya membutuhkan satu formulir singkat. Cukup isi data yang diminta, konfirmasi, lalu akun siap digunakan untuk login.\n\nApa itu jaringan anti lemot di NUSABET?\n+\n\nJaringan anti lemot adalah dukungan server dan infrastruktur yang dirancang agar halaman lebih cepat dimuat, koneksi tetap stabil, dan perpindahan menu terasa responsif.\n\nMengapa link alternatif NUSABET penting?\n+\n\nLink alternatif membantu pengguna tetap dapat mengakses login dan registrasi ketika alamat utama sedang tidak dapat dibuka atau dalam proses pemeliharaan.\n\nApakah akses NUSABET aman dan nyaman?\n+\n\nNUSABET menjaga keamanan data pengguna melalui koneksi terenkripsi dan pembaruan sistem berkala, sehingga pengalaman mengakses terasa lebih aman dan nyaman di berbagai perangkat.\n\nTESTIMONI TERBARU TENTANG NUSABET\nRP\nRaka Pratama\nMember Aktif\n★★★★\n\nSudah beberapa bulan pakai NUSABET dan akses login terbarunya selalu gampang ditemukan. Koneksinya terasa anti lemot, mau dibuka lewat HP atau laptop halaman tetap cepat terbuka!\n\nDS\nDimas Saputra\nVerified Member\n★★★★★\n\nBaru pertama kali registrasi di NUSABET dan prosesnya benar-benar simpel. Formulirnya singkat, panduannya jelas, jadi akun langsung siap dipakai login!\n\nAK\nAndi Kurniawan\nMember Baru\n★★★★★\n\nSaya paling sering akses lewat smartphone. Jaringan NUSABET terasa stabil dan anti lemot, menu login maupun daftar mudah ditemukan jadi nyaman dipakai!\n\nYM\nYusuf Maulana\nMember Aktif\n★★★★★\n\nWaktu alamat utama sempat tidak bisa dibuka, link alternatif NUSABET tetap jalan lancar. Akses login terbaru tinggal klik, tidak perlu cari-cari alamat lain! Ayo bergabung!\n\nFR\nFajar Ramadhan\nVerified Member\n★★★★★\n\nYang saya rasakan, jaringan NUSABET memang anti lemot. Halaman terbuka cepat dan perpindahan menu mulus sehingga pengalaman akses jadi lebih nyaman. Pasti gak akan nyesel!\n\nRP\nRaka Pratama\nMember Aktif\n★★★★\n\nSudah beberapa bulan pakai NUSABET dan akses login terbarunya selalu gampang ditemukan. Koneksinya terasa anti lemot, mau dibuka lewat HP atau laptop halaman tetap cepat terbuka!\n\nDS\nDimas Saputra\nVerified Member\n★★★★★\n\nBaru pertama kali registrasi di NUSABET dan prosesnya benar-benar simpel. Formulirnya singkat, panduannya jelas, jadi akun langsung siap dipakai login!\n\nNUSABET menghadirkan akses login terbaru, registrasi mudah, dan jaringan anti lemot. Melalui link alternatif resmi, pengguna dapat masuk dan mendaftar dengan koneksi yang stabil dan responsif di semua perangkat.\nBack to top\nNUSABET\n\nSITUS NUSABET\n\nNUSABET LINK\n\nNUSABET RESMI\n\nNUSABET LOGIN\n\nNUSABET DAFTAR\n\nNUSABET RESMI\n\nSITUS NUSABET GACOR\n\nbutuh bantuan? hubungi kami\n\nhubungi kami\n\nbantuan dan faq\n\n021-123456789\n\n24 Hours\n\nikuti kami di media sosial\n\nunduh aplikasi NUSABET\nwe accept\nDirektorat Jenderal Perlindungan Konsumen dan Tertib Niaga\nKementerian Perdagangan RI\n\n© Copyright NUSABET. All Rights Reserved.\n\n\nPROMO\nLOGIN\nDAFTAR\nALTERNATIF\nLIVE CHAT\nLOGIN\nDAFTAR\nNUSABET: Akses Login Terbaru, Registrasi Mudah & Jaringan Anti Lemot\n© Copyright 2014 - 2026 NUSABET | SEO INCES\nHackathon 303 | https://nusabet.one/ | 6/12/2026, 03.11.59 WIB | 2026-12-05T20:11:59.962Z\nHackathon 303 | https://nusabet.one/ | 6/12/2026, 03.11.59 WIB | 2026-12-05T20:11:59.995Z"
+ },
+ "pay": null,
+ "alt": null,
+ "pay_url": null,
+ "alt_url": null,
+ "alt_doms": [],
+ "headers": "GET https://nusabet.one/ HTTP/1.1\nHost: nusabet.one\n\nHTTP/1.1 200 OK\nDate: Sat, 05 Dec 2026 20:11:51 GMT\nContent-Type: text/html\nNel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}\nvary: Accept-Encoding\nServer: cloudflare\ncf-cache-status: DYNAMIC\nCF-RAY: a655b3bec9eea3ec-SIN\nalt-svc: h3=\":443\"; ma=86400",
+ "inf": {
+  "domain": "nusabet.one",
+  "a": [
+   "104.21.52.8",
+   "172.67.192.199"
+  ],
+  "ns": [
+   "alexa.ns.cloudflare.com",
+   "malcolm.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "927142854532017a4e99375ac4acbc963623675f8e3e30f2e8a953d3fcd83524",
+   "san": [
+    "*.nusabet.one",
+    "nusabet.one"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-24",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "en": {
+  "domain": "nusabet.one",
+  "status": 200,
+  "server": "cloudflare",
+  "powered": "",
+  "cf_ray": "a655530c6f98a3ec-SIN",
+  "title": "NUSABET: Akses Login Terbaru, Registrasi Mudah & Jaringan Anti Lemot",
+  "desc": "NUSABET menghadirkan akses login terbaru, registrasi mudah, dan jaringan anti lemot. Masuk lewat link alternatif resmi dengan koneksi stabil di semua perangkat.",
+  "asset_hosts": [
+   "www.mothercare.co.id",
+   "nusa-bet.one",
+   "platform-api.sharethis.com",
+   "js.klevu.com",
+   "maps.google.com",
+   "static.cloudflareinsights.com"
+  ],
+  "ga": [
+   "G-404GXE7LR3"
+  ],
+  "gtm": [],
+  "adsense": [],
+  "pixel": [],
+  "tiktok": [],
+  "judol": [
+   "slot",
+   "gacor",
+   "rtp",
+   "wd",
+   "bonus",
+   "togel",
+   "jackpot"
+  ],
+  "legal": [
+   "terms",
+   "privacy",
+   "copyright",
+   "resmi"
+  ],
+  "mirrors": [
+   "cloudflareinsights.com",
+   "data.id",
+   "facebook.com",
+   "google.com",
+   "googleapis.com",
+   "googletagmanager.com",
+   "gretavanfleetmerch.com",
+   "instagram.com",
+   "klevu.com",
+   "ksearchnet.com",
+   "mothercare.co",
+   "product.info",
+   "query.id",
+   "schema.org",
+   "sharethis.com",
+   "twitter.com",
+   "w3.org"
+  ],
+  "favicon": {
+   "url": "https://www.nusabet.one/image/favicon-ns.png",
+   "mmh3": -1200739608,
+   "sha": "a28ed77e99eb5f7545714de3",
+   "size": 1116456
+  },
+  "has_linkalt": true
+ },
+ "status": 200,
+ "fetched_at": "2026-12-06T03:12:01+07:00"
+}

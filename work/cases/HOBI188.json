@@ -1,0 +1,192 @@
+{
+ "brand": "HOBI188",
+ "seed": "hobi188.co",
+ "members": [
+  {
+   "domain": "hobi188.app",
+   "signals": {
+    "ns": {
+     "value": [
+      "carl.ns.cloudflare.com",
+      "pam.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.one",
+      "supraslot.site",
+      "toyoslot.app"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "hobi188.asia",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "dd2097353823-debug.github.io"
+     ],
+     "shared_with": [
+      "bola99.asia",
+      "maha168.asia"
+     ]
+    },
+    "ns": {
+     "value": [
+      "damian.ns.cloudflare.com",
+      "kami.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "bola99.asia"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "hobi188.bet",
+   "signals": {
+    "ns": {
+     "value": [
+      "cora.ns.cloudflare.com",
+      "harvey.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "ezebet.today",
+      "oribet.online"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "hobi188.club",
+   "signals": {
+    "ns": {
+     "value": [
+      "julio.ns.cloudflare.com",
+      "magdalena.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "bandar55.club",
+      "bola99.pro",
+      "depoxito.bet",
+      "ibet44.bet",
+      "mabosbet.bet",
+      "mabosway.bet"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "hobi188.co",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "res.cloudinary.com"
+     ],
+     "shared_with": [
+      "bet2slot.cc",
+      "bet2slot.info",
+      "interwin.site",
+      "nusabet.top"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "hobi188.vip",
+   "signals": {
+    "ns": {
+     "value": [
+      "irma.ns.cloudflare.com",
+      "jasper.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "depo168.vip",
+      "ibet44.vip",
+      "liga855.pro",
+      "mabosbet.vip",
+      "maha168.vip",
+      "oribet.fun"
+     ]
+    }
+   }
+  }
+ ],
+ "home": {
+  "url": "https://hobi188.co/",
+  "status": 200,
+  "path": "work/shots/hobi188.co_home.png",
+  "text": "MASUK\nDAFTAR\n\nTersedia Semua Metode Pembayaran Online yang Lengkap\n\nHOBI188 - Hidup Lebih Bermakna dengan yang Anda Cintai\nPERTANYAAN UMUM YANG SERING DIAJUKAN\nApa arti HOBI188?\nApa yang ditawarkan HOBI188?\nApakah HOBI188 hanya untuk yang memiliki hobi tertentu?\nBagaimana HOBI188 menginspirasi pengguna?\nApa pesan utama HOBI188?\n\"Cintai Hidupmu, Hidupilah Cintamu.\"\n\nHOBI188 adalah pengingat bahwa hidup terlalu singkat untuk dihabiskan dengan hal-hal yang tidak kita cintai. Setiap orang memiliki gairah, sesuatu yang membuat mata berbinar dan hati berbunga-bunga. Platform ini hadir untuk mendorong Anda mengejar gairah itu, apapun itu. Karena ketika Anda melakukan apa yang Anda cintai, Anda tidak hanya hidup, Anda berkembang. HOBI188 adalah ruang bagi para pencinta kehidupan.\n\nWhatsapp\nTelegram\nLivechat\nHackathon 303 | https://hobi188.co/ | 6/12/2026, 03.32.24 WIB | 2026-12-05T20:32:24.339Z\nHackathon 303 | https://hobi188.co/ | 6/12/2026, 03.32.24 WIB | 2026-12-05T20:32:24.386Z"
+ },
+ "pay": null,
+ "alt": null,
+ "pay_url": null,
+ "alt_url": null,
+ "alt_doms": [],
+ "headers": "GET https://hobi188.co/ HTTP/1.1\nHost: hobi188.co\n\nHTTP/1.1 200 OK\nDate: Sat, 05 Dec 2026 20:32:18 GMT\nContent-Type: text/html\nServer: cloudflare\nvary: Accept-Encoding\nstrict-transport-security: max-age=31536000\nalt-svc: h3=\":443\"; ma=86400\nNel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}\ncf-cache-status: DYNAMIC\nCF-RAY: a655d1c64a23a3ec-SIN",
+ "inf": {
+  "domain": "hobi188.co",
+  "a": [
+   "104.21.63.179",
+   "172.67.171.151"
+  ],
+  "ns": [
+   "buck.ns.cloudflare.com",
+   "lana.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "e62c3a7d301b86f465455eb313c6ab5f2f2829c458ce9c56d6a0da101f209eae",
+   "san": [
+    "*.hobi188.co",
+    "hobi188.co"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-01-14",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "en": {
+  "domain": "hobi188.co",
+  "status": 200,
+  "server": "cloudflare",
+  "powered": "",
+  "cf_ray": "a65553ec8b93a3ec-SIN",
+  "title": "HOBI188 - Hidup Lebih Bermakna dengan yang Anda Cintai",
+  "desc": "",
+  "asset_hosts": [
+   "cdn.ampproject.org",
+   "ligalink.vip",
+   "fonts.gstatic.com",
+   "res.cloudinary.com",
+   "fonts.googleapis.com"
+  ],
+  "ga": [],
+  "gtm": [],
+  "adsense": [],
+  "pixel": [],
+  "tiktok": [],
+  "judol": [
+   "wd"
+  ],
+  "legal": [],
+  "mirrors": [
+   "ampproject.org",
+   "cloudinary.com",
+   "googleapis.com",
+   "gstatic.com",
+   "schema.org"
+  ],
+  "favicon": {
+   "url": "https://res.cloudinary.com/dq9czlr2t/image/upload/v1784072632/faviconlg88_rvtvnm.webp",
+   "mmh3": 574241418,
+   "sha": "5e8be86163d3b46b5382f4d6",
+   "size": 64378
+  },
+  "has_linkalt": false
+ },
+ "status": 200,
+ "fetched_at": "2026-12-06T03:32:25+07:00"
+}

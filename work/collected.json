@@ -1,0 +1,6781 @@
+[
+ {
+  "domain": "betberry.live",
+  "status": 200,
+  "final_url": "https://betberry.live/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://betberry.live/promosi",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "betberry.one",
+  "status": 200,
+  "final_url": "https://betberry.one/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://betberry.one/daftar",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "depo168.live",
+  "status": 200,
+  "final_url": "https://www.depo168.live/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "BSI",
+    "BTN",
+    "CIMB",
+    "JAGO",
+    "JENIUS",
+    "MANDIRI",
+    "MAYBANK",
+    "SYARIAH"
+   ],
+   "ewallets": [
+    "BLU",
+    "DANA",
+    "GOPAY",
+    "JENIUS",
+    "LINK AJA",
+    "OVO",
+    "SAKUKU",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://affiliationdepo168.com/",
+  "bank_pay": {
+   "banks": [
+    "BSI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 1
+ },
+ {
+  "domain": "depo168.store",
+  "status": 200,
+  "final_url": "https://www.depo168.store/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "BSI",
+    "BTN",
+    "CIMB",
+    "JAGO",
+    "JENIUS",
+    "MANDIRI",
+    "MAYBANK",
+    "SYARIAH"
+   ],
+   "ewallets": [
+    "BLU",
+    "DANA",
+    "GOPAY",
+    "JENIUS",
+    "LINK AJA",
+    "OVO",
+    "SAKUKU",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://affiliationdepo168.com/",
+  "bank_pay": {
+   "banks": [
+    "BSI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 1
+ },
+ {
+  "domain": "liga855.net",
+  "status": 200,
+  "final_url": "https://liga855.net/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "BSI",
+    "CIMB",
+    "DANAMON",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "OVO"
+   ],
+   "holders": [],
+   "acct_like": [
+    "855768903543"
+   ],
+   "va": []
+  },
+  "pay_url": "https://liga855.net/daftar",
+  "bank_pay": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "BSI",
+    "CIMB",
+    "DANAMON",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "OVO"
+   ],
+   "holders": [],
+   "acct_like": [
+    "855768903543"
+   ],
+   "va": []
+  },
+  "pay_score": 8
+ },
+ {
+  "domain": "mabosbet.org",
+  "status": 200,
+  "final_url": "https://www.mabosbet.org/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BRI",
+    "BSI"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "maha168.co",
+  "status": 200,
+  "final_url": "https://www.maha168seru.shop/panduan-handicap.html",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://maha168.co/promo",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "nusabet.asia",
+  "texts": {},
+  "status": 0
+ },
+ {
+  "domain": "togel86.com",
+  "status": 200,
+  "final_url": "https://togel86x63.com/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "JAGO",
+    "MANDIRI",
+    "SEABANK"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "holders": [],
+   "acct_like": [
+    "9627744564"
+   ],
+   "va": []
+  },
+  "pay_url": "https://togel86.com/daftar",
+  "bank_pay": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "JAGO",
+    "MANDIRI",
+    "SEABANK"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "holders": [],
+   "acct_like": [
+    "9627744564"
+   ],
+   "va": []
+  },
+  "pay_score": 7
+ },
+ {
+  "domain": "togel86.info",
+  "status": 200,
+  "final_url": "https://togel86x63.com/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "JAGO",
+    "MANDIRI",
+    "SEABANK"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "holders": [],
+   "acct_like": [
+    "9627744564"
+   ],
+   "va": []
+  },
+  "pay_url": "https://togel86x63.com/promo",
+  "bank_pay": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "JAGO",
+    "MANDIRI",
+    "SEABANK"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "holders": [],
+   "acct_like": [
+    "9627744564"
+   ],
+   "va": []
+  },
+  "pay_score": 7
+ },
+ {
+  "domain": "togel86.net",
+  "status": 200,
+  "final_url": "https://togel86x63.com/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "JAGO",
+    "MANDIRI",
+    "SEABANK"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "holders": [],
+   "acct_like": [
+    "9627744564"
+   ],
+   "va": []
+  },
+  "pay_url": "https://togel86x63.com/promo",
+  "bank_pay": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "JAGO",
+    "MANDIRI",
+    "SEABANK"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "holders": [],
+   "acct_like": [
+    "9627744564"
+   ],
+   "va": []
+  },
+  "pay_score": 7
+ },
+ {
+  "domain": "userslot.live",
+  "status": 200,
+  "final_url": "https://userslot.live/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://userslot.live/depo",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "userslot.one",
+  "status": 200,
+  "final_url": "https://userslot.one/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://userslot.one/deposit/",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "ezebet.app",
+  "status": 200,
+  "final_url": "https://ezebet-goal.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://ezebet.app/rekening.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "ezebet.co",
+  "status": 200,
+  "final_url": "https://www.ezebet.co/",
+  "bank_home": {
+   "banks": [
+    "BSI"
+   ],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "ezebet.com",
+  "status": 200,
+  "final_url": "https://ezebet-goal.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://ezebet.com/faq.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "ezebet.xyz",
+  "status": 200,
+  "final_url": "https://ezebet-goal.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://ezebet.xyz/deposit.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "betberry.net",
+  "status": 200,
+  "final_url": "https://www.betberry2.com/desktop/promotion/new-member",
+  "bank_home": {
+   "banks": [
+    "BSI"
+   ],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://betberry.net/promosi",
+  "bank_pay": {
+   "banks": [
+    "BSI"
+   ],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 3
+ },
+ {
+  "domain": "bola99.com",
+  "status": 200,
+  "final_url": "https://bola99.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://bola99.com/#desktop/promotion",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "ezebet.asia",
+  "texts": {},
+  "status": 0
+ },
+ {
+  "domain": "ezebet.biz",
+  "texts": {},
+  "status": 0
+ },
+ {
+  "domain": "ezebet.cc",
+  "texts": {},
+  "status": 0
+ },
+ {
+  "domain": "ezebet.club",
+  "texts": {},
+  "status": 0
+ },
+ {
+  "domain": "ezebet.fun",
+  "texts": {},
+  "status": 0
+ },
+ {
+  "domain": "ezebet.gg",
+  "status": 200,
+  "final_url": "https://ezebet.gg/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://ezebet.gg/#/desktop/slots/pragmatic?PromotionCategory=Jackpot+Play+Games",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "ezebet.in",
+  "texts": {},
+  "status": 0
+ },
+ {
+  "domain": "ezebet.info",
+  "texts": {},
+  "status": 0
+ },
+ {
+  "domain": "ezebet.live",
+  "texts": {},
+  "status": 0
+ },
+ {
+  "domain": "ezebet.online",
+  "texts": {},
+  "status": 0
+ },
+ {
+  "domain": "ezebet.org",
+  "texts": {},
+  "status": 0
+ },
+ {
+  "domain": "astonbet.app",
+  "status": 200,
+  "final_url": "https://astonbet-halo.com/",
+  "bank_home": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_url": "https://astonbet.app/desktop/promo",
+  "bank_pay": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "astonbet.asia",
+  "status": 200,
+  "final_url": "https://astonbet-halo.com/",
+  "bank_home": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_url": "https://astonbet.asia/faq.html",
+  "bank_pay": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "astonbet.biz",
+  "status": 200,
+  "final_url": "https://astonbet-halo.com/",
+  "bank_home": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_url": "https://astonbet.biz/promo",
+  "bank_pay": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "astonbet.cc",
+  "status": 200,
+  "final_url": "https://astonbet-halo.com/",
+  "bank_home": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_url": "https://astonbet.cc/rekening.html",
+  "bank_pay": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "astonbet.club",
+  "status": 200,
+  "final_url": "https://astonbet-halo.com/",
+  "bank_home": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_url": "https://astonbet.club/konfirmasi.html",
+  "bank_pay": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "astonbet.co",
+  "status": 200,
+  "final_url": "https://astonbet-halo.com/",
+  "bank_home": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_url": "https://astonbet.co/deposit",
+  "bank_pay": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "astonbet.com",
+  "status": 200,
+  "final_url": "https://astonbet-halo.com/",
+  "bank_home": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_url": "https://astonbet.com/assets/css/icon/bank/solid.css?v=12",
+  "bank_pay": {
+   "banks": [
+    "BCA",
+    "BJB",
+    "BNI",
+    "BRI",
+    "BSI",
+    "BTN",
+    "BTPN",
+    "CIMB",
+    "DANAMON",
+    "JAGO",
+    "JENIUS",
+    "MANDIRI",
+    "MUAMALAT",
+    "OCBC",
+    "PANIN",
+    "PERMATA",
+    "SYARIAH",
+    "UOB"
+   ],
+   "ewallets": [
+    "BLU",
+    "DANA",
+    "GOPAY",
+    "JENIUS",
+    "LINKAJA",
+    "OVO",
+    "SAKUKU"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 20
+ },
+ {
+  "domain": "astonbet.gg",
+  "status": 200,
+  "final_url": "https://astonbet-halo.com/",
+  "bank_home": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_url": "https://astonbet.gg/deposit.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_score": 1
+ },
+ {
+  "domain": "astonbet.in",
+  "status": 200,
+  "final_url": "https://astonbet-halo.com/",
+  "bank_home": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_url": "https://astonbet.in/deposit",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_score": 1
+ },
+ {
+  "domain": "astonbet.info",
+  "status": 200,
+  "final_url": "https://astonbet-halo.com/",
+  "bank_home": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_url": "https://astonbet.info/bank.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_score": 1
+ },
+ {
+  "domain": "astonbet.io",
+  "status": 200,
+  "final_url": "https://astonbet-halo.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_url": "https://astonbet.io/panduan.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_score": 1
+ },
+ {
+  "domain": "astonbet.link",
+  "status": 200,
+  "final_url": "https://astonbet-halo.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_url": "https://astonbet.link/assets/css/icon/bank/solid.css?v=12",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_score": 1
+ },
+ {
+  "domain": "astonbet.live",
+  "status": 200,
+  "final_url": "https://astonbet-halo.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_url": "https://astonbet.live/deposit.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_score": 1
+ },
+ {
+  "domain": "astonbet.me",
+  "status": 200,
+  "final_url": "https://astonbet-halo.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_url": "https://astonbet.me/info-rekening.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_score": 1
+ },
+ {
+  "domain": "astonbet.net",
+  "status": 200,
+  "final_url": "https://astonbet-halo.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_url": "https://astonbet.net/deposit/",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_score": 1
+ },
+ {
+  "domain": "astonbet.online",
+  "status": 200,
+  "final_url": "https://astonbet-halo.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_url": "https://astonbet.online/deposit",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_score": 1
+ },
+ {
+  "domain": "astonbet.org",
+  "status": 200,
+  "final_url": "https://astonbet-halo.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_url": "https://astonbet.org/promosi",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_score": 1
+ },
+ {
+  "domain": "astonbet.pro",
+  "status": 200,
+  "final_url": "https://astonbet-halo.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_url": "https://astonbet.pro/promo",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_score": 1
+ },
+ {
+  "domain": "astonbet.vip",
+  "status": 200,
+  "final_url": "https://astonbet-halo.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_url": "https://astonbet.vip/faq.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_score": 1
+ },
+ {
+  "domain": "astonbet.win",
+  "status": 200,
+  "final_url": "https://astonbet-halo.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_url": "https://astonbet.win/faq.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_score": 1
+ },
+ {
+  "domain": "astonbet.xyz",
+  "status": 200,
+  "final_url": "https://astonbet-halo.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_url": "https://astonbet.xyz/promo",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "81994332174"
+   ],
+   "va": []
+  },
+  "pay_score": 1
+ },
+ {
+  "domain": "mabosway.co",
+  "status": 200,
+  "final_url": "https://www.maboswayyuk.shop/promotion",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BRI"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://mabosway.co/info-rekening.html",
+  "bank_pay": {
+   "banks": [
+    "BCA",
+    "BRI"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 4
+ },
+ {
+  "domain": "slotking69.com",
+  "status": 200,
+  "final_url": "https://slotking69.com/",
+  "bank_home": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [
+    "OVO"
+   ],
+   "holders": [],
+   "acct_like": [
+    "87733086713"
+   ],
+   "va": []
+  },
+  "pay_url": "https://slotking69.com/promotion",
+  "bank_pay": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "OVO"
+   ],
+   "holders": [
+    "bersangkutan."
+   ],
+   "acct_like": [
+    "87733086713"
+   ],
+   "va": []
+  },
+  "pay_score": 5
+ },
+ {
+  "domain": "slotking69.org",
+  "status": 200,
+  "final_url": "https://slotking69.org/",
+  "bank_home": {
+   "banks": [
+    "BSI"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://slotking69.org/faq.html",
+  "bank_pay": {
+   "banks": [
+    "BSI"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 1
+ },
+ {
+  "domain": "toyoslot.biz",
+  "status": 200,
+  "final_url": "https://toyoslotvvip.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://toyoslot.biz/cara-deposit.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "toyoslot.cc",
+  "status": 200,
+  "final_url": "https://toyoslotvvip.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://toyoslot.cc/deposit.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "toyoslot.club",
+  "status": 200,
+  "final_url": "https://toyoslotvvip.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://toyoslot.club/panduan.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "toyoslot.info",
+  "status": 200,
+  "final_url": "https://toyoslot.info/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://toyoslot.info/promotion",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "toyoslot.net",
+  "status": 200,
+  "final_url": "https://toyoslotvvip.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://toyoslot.net/deposit.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "toyoslot.org",
+  "status": 200,
+  "final_url": "https://toyoslotvvip.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://toyoslot.org/promo",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "toyoslot.xyz",
+  "status": 200,
+  "final_url": "https://toyoslot.xyz/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "depoxito.org",
+  "status": 200,
+  "final_url": "https://depoxito.org/",
+  "bank_home": {
+   "banks": [
+    "BSI"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [
+    "2103658420012"
+   ],
+   "va": []
+  },
+  "pay_url": "https://www.depoxito.org/account",
+  "bank_pay": {
+   "banks": [
+    "BSI"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [
+    "2103658420012"
+   ],
+   "va": []
+  },
+  "pay_score": 4
+ },
+ {
+  "domain": "goodbola.biz",
+  "status": 200,
+  "final_url": "https://goodbola.biz/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://goodbola.biz/deposit.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "mabosbet.co",
+  "status": 200,
+  "final_url": "https://www.mabosbetmenang.shop/register",
+  "bank_home": {
+   "banks": [
+    "BRI",
+    "BSI"
+   ],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [
+    "6562260589",
+    "6562352379",
+    "6562380903",
+    "6562419220",
+    "6562505915",
+    "6562543405",
+    "6562566063",
+    "6562566078",
+    "6563482552",
+    "6563864013",
+    "6565038283",
+    "6565096093"
+   ],
+   "va": []
+  },
+  "pay_url": "https://mabosbet.co/konfirmasi.html",
+  "bank_pay": {
+   "banks": [
+    "BRI",
+    "BSI"
+   ],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [
+    "6562260589",
+    "6562352379",
+    "6562380903",
+    "6562419220",
+    "6562505915",
+    "6562543405",
+    "6562566063",
+    "6562566078",
+    "6563482552",
+    "6563864013",
+    "6565038283",
+    "6565096093"
+   ],
+   "va": []
+  },
+  "pay_score": 16
+ },
+ {
+  "domain": "mabosbet.net",
+  "status": 200,
+  "final_url": "https://slotmantap.co/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://mabosbet.net/rekening.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "mabosway.pro",
+  "status": 200,
+  "final_url": "https://www.mabosway.pro/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "bet2slot.xyz",
+  "status": 200,
+  "final_url": "https://bet2slot.xyz/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "BSI",
+    "CIMB",
+    "DANAMON",
+    "MANDIRI",
+    "PERMATA"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "hokbet.com",
+  "status": 403,
+  "final_url": "https://hokbet.com/",
+  "bank_home": {
+   "banks": [
+    "BSI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "hokbet.fun",
+  "status": 403,
+  "final_url": "https://hokweb.site/",
+  "bank_home": {
+   "banks": [
+    "BSI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "hokbet.net",
+  "status": 403,
+  "final_url": "https://hokweb.site/",
+  "bank_home": {
+   "banks": [
+    "BSI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "iconwin.bet",
+  "status": 200,
+  "final_url": "https://iconwin.bet/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BRI",
+    "BSI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "maha168.pro",
+  "status": 200,
+  "final_url": "https://maha168.pro/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "nusabet.vip",
+  "status": 200,
+  "final_url": "https://nusabet.autos/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "BLU"
+   ],
+   "holders": [],
+   "acct_like": [
+    "29181155"
+   ],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "supraslot.fun",
+  "status": 200,
+  "final_url": "https://supraslot.fun/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "BSI",
+    "JAGO",
+    "JENIUS",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "JENIUS",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [
+    "855768112167"
+   ],
+   "va": []
+  },
+  "pay_url": "https://supraslot.fun/desktop/slots/pragmaticb421.html?PromotionCategory=Jackpot+Play+Games",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "855768112167"
+   ],
+   "va": []
+  },
+  "pay_score": 1
+ },
+ {
+  "domain": "supraslot.im",
+  "status": 200,
+  "final_url": "https://supraslot.im/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "SHOPEEPAY"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://supraslot.im/faq.html",
+  "bank_pay": {
+   "banks": [
+    "CIMB",
+    "MAYBANK"
+   ],
+   "ewallets": [
+    "SHOPEEPAY"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "togel86.app",
+  "status": 200,
+  "final_url": "https://togel86.app/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BRI",
+    "BSI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "userslot.co",
+  "status": 200,
+  "final_url": "https://userslot.co/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BRI"
+   ],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "userslot.org",
+  "status": 200,
+  "final_url": "https://userslot.org/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BRI",
+    "BSI"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "aoncash.win",
+  "status": 200,
+  "final_url": "https://aoncash.win/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "bandar55.asia",
+  "status": 200,
+  "final_url": "https://bandar55.asia/",
+  "bank_home": {
+   "banks": [
+    "CIMB",
+    "MAYBANK"
+   ],
+   "ewallets": [
+    "SHOPEEPAY"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://bandar55.asia/baccarat",
+  "bank_pay": {
+   "banks": [
+    "CIMB",
+    "MAYBANK"
+   ],
+   "ewallets": [
+    "SHOPEEPAY"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "betberry.com",
+  "status": 200,
+  "final_url": "https://betberry.com/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BRI",
+    "BSI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://betberry.com/deposit.html",
+  "bank_pay": {
+   "banks": [
+    "BCA",
+    "BRI",
+    "BSI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 3
+ },
+ {
+  "domain": "depo168.app",
+  "status": 200,
+  "final_url": "https://depo168.app/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://depo168.app/",
+  "bank_pay": {
+   "banks": [
+    "BCA",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 5
+ },
+ {
+  "domain": "depo168.com",
+  "status": 200,
+  "final_url": "http://www.depo168.com/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BRI",
+    "BSI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://www.depo168.com/",
+  "bank_pay": {
+   "banks": [
+    "BCA",
+    "BRI",
+    "BSI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 3
+ },
+ {
+  "domain": "depoxito.app",
+  "status": 200,
+  "final_url": "https://depoxito.app/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://depoxito.app/",
+  "bank_pay": {
+   "banks": [
+    "BCA",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 5
+ },
+ {
+  "domain": "depoxito.cc",
+  "status": 200,
+  "final_url": "https://www.newdepoxito.com/slots/pragmatic-play",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [
+    "74165272"
+   ],
+   "va": []
+  },
+  "pay_url": "https://depoxito.cc/info-rekening.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [
+    "74165272"
+   ],
+   "va": []
+  },
+  "pay_score": 1
+ },
+ {
+  "domain": "hobi188.app",
+  "status": 200,
+  "final_url": "https://hobi188.app/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "interwin.me",
+  "status": 200,
+  "final_url": "https://myreflectionmatters.org/innovation-is-the-key/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "BSI",
+    "BTPN",
+    "CIMB",
+    "DANAMON",
+    "JAGO",
+    "JENIUS",
+    "MANDIRI",
+    "MAYBANK",
+    "PANIN",
+    "PERMATA",
+    "SEABANK",
+    "SYARIAH"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "JENIUS",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [
+    "78926374"
+   ],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "interwin.one",
+  "status": 200,
+  "final_url": "https://interwin.one/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BRI"
+   ],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "mabosway.com",
+  "status": 200,
+  "final_url": "https://www.mabosway.com/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BRI",
+    "BSI",
+    "MANDIRI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "maha168.biz",
+  "status": 200,
+  "final_url": "https://www.maha168vip.shop/promosi.html",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://maha168.biz/bank.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "maha168.one",
+  "status": 200,
+  "final_url": "https://www.maha168.one/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://maha168.one/myaccount.html?ap=1&sub=deposit",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "maha168.online",
+  "status": 200,
+  "final_url": "https://www.marimaha168.com/register.html",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [
+    "74165272"
+   ],
+   "va": []
+  },
+  "pay_url": "https://maha168.online/daftar",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [
+    "74165272"
+   ],
+   "va": []
+  },
+  "pay_score": 3
+ },
+ {
+  "domain": "nusabet.club",
+  "status": 200,
+  "final_url": "https://nusabet.club/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "BSI",
+    "CIMB",
+    "MANDIRI",
+    "PERMATA",
+    "SEABANK"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [
+    "sendiri, dibantu layanan 24 jam berbahasa Ind",
+    "sendiri. Deposit pertama mulai Rp20.000 dan c",
+    "sendiri. Apa arti",
+    "sendiri. Limit dan jeda ada di Main bertanggu"
+   ],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://nusabet.club/info-rekening.html",
+  "bank_pay": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "BSI",
+    "CIMB",
+    "MANDIRI",
+    "PERMATA",
+    "SEABANK"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [
+    "sendiri, dibantu layanan 24 jam berbahasa Ind",
+    "sendiri. Deposit pertama mulai Rp20.000 dan c",
+    "sendiri. Apa arti",
+    "sendiri. Limit dan jeda ada di Main bertanggu"
+   ],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 22
+ },
+ {
+  "domain": "oribet.site",
+  "status": 200,
+  "final_url": "https://oribet.site/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "purislot.lol",
+  "status": 200,
+  "final_url": "https://purislot.lol/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "BSI",
+    "MANDIRI",
+    "PERMATA",
+    "SEABANK"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [
+    "sendiri, didukung CS 24 jam berbahasa Indones",
+    "sendiri. Deposit pertama dan klaim bonus 100",
+    "sendiri. purislot punya aplikasi",
+    "sendiri. Batas dan jeda ada di Bermain aman ."
+   ],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://purislot.lol/./promosi.html",
+  "bank_pay": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "BSI",
+    "MANDIRI",
+    "PERMATA",
+    "SEABANK"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 9
+ },
+ {
+  "domain": "royalslot.club",
+  "status": 200,
+  "final_url": "https://royalslot.club/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "togel86.bet",
+  "status": 200,
+  "final_url": "https://togel86.bet/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "toyoslot.app",
+  "status": 200,
+  "final_url": "https://toyoslot.app/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "toyoslot.bet",
+  "status": 200,
+  "final_url": "https://toyoslot.bet/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "userslot.bet",
+  "status": 200,
+  "final_url": "https://userslot.bet/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "aoncash.fun",
+  "status": 200,
+  "final_url": "https://aoncash.fun/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "bandar55.club",
+  "status": 200,
+  "final_url": "https://bandar55.club/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "bandar55.net",
+  "status": 200,
+  "final_url": "https://13bandartogelterpercaya.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://bandar55.net/promosi",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "betberry.club",
+  "status": 200,
+  "final_url": "https://betberry.club/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "ezebet.today",
+  "status": 200,
+  "final_url": "https://ezebet.today/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "hokbet.bet",
+  "status": 200,
+  "final_url": "https://hokbet.bet/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "hokbet.win",
+  "status": 200,
+  "final_url": "https://hokbet.win/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://hokbet.win/baccarat-tanpa-komisi/",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "interwin.im",
+  "status": 200,
+  "final_url": "https://interwin.im/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "interwin.info",
+  "status": 200,
+  "final_url": "https://interwin.info/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "interwin.today",
+  "status": 200,
+  "final_url": "https://interwin.info/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "mabosbet.com",
+  "status": 200,
+  "final_url": "https://www.mabosbet.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "maha168.fun",
+  "status": 200,
+  "final_url": "https://maha168.fun/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "maha168.store",
+  "status": 200,
+  "final_url": "https://www.maha168.download/slots.html",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://maha168.store/promo",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "nusabet.lol",
+  "status": 200,
+  "final_url": "https://nusabet.lol/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "CIMB",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [
+    "sendiri. Mulai dalam 3 langkah Daftar dengan",
+    "sendiri. Deposit dan, jika mau, aktifkan bonu",
+    "sendiri. Bagaimana cara kerja cashback harian",
+    "sendiri. Batas dan jeda di Bermain bertanggun"
+   ],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://nusabet.lol/panduan.html",
+  "bank_pay": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "CIMB",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [
+    "sendiri. Mulai dalam 3 langkah Daftar dengan",
+    "sendiri. Deposit dan, jika mau, aktifkan bonu",
+    "sendiri. Bagaimana cara kerja cashback harian",
+    "sendiri. Batas dan jeda di Bermain bertanggun"
+   ],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 19
+ },
+ {
+  "domain": "purislot.online",
+  "status": 200,
+  "final_url": "https://purislot.online/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "royalslot.fun",
+  "status": 200,
+  "final_url": "https://royalslot.fun/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "userslot.com",
+  "status": 200,
+  "final_url": "https://userslot.com/",
+  "bank_home": {
+   "banks": [
+    "BTN"
+   ],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [
+    "71249954",
+    "74165272"
+   ],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "aoncash.pro",
+  "status": 200,
+  "final_url": "https://aoncash.pro/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "bet2slot.club",
+  "status": 200,
+  "final_url": "https://bet2slot.club/",
+  "bank_home": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "depo168.club",
+  "status": 200,
+  "final_url": "https://depo168.club/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://depo168.club/depo-168-casino/",
+  "bank_pay": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 3
+ },
+ {
+  "domain": "depoxito.com",
+  "status": 200,
+  "final_url": "https://www.depoxito.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [
+    "1135160439"
+   ],
+   "va": []
+  },
+  "pay_url": "https://depoxitobest.us.com/slot/",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "goodbola.net",
+  "status": 200,
+  "final_url": "https://goodbola.net/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://goodbola.net/rekening.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "hobi188.club",
+  "status": 200,
+  "final_url": "https://hobi188.club/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "ibet44.bet",
+  "status": 200,
+  "final_url": "https://ibet44.bet/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "iconwin.app",
+  "status": 200,
+  "final_url": "https://iconwin.app/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BRI",
+    "BSI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://iconwin.app/faq.html",
+  "bank_pay": {
+   "banks": [
+    "BCA",
+    "BRI",
+    "BSI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 4
+ },
+ {
+  "domain": "iconwin.one",
+  "status": 200,
+  "final_url": "https://iconwin.one/",
+  "bank_home": {
+   "banks": [
+    "CIMB",
+    "MAYBANK"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [
+    "anda sendiri, bagi memastikan keselamatan wan"
+   ],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://iconwin.one/faq.html",
+  "bank_pay": {
+   "banks": [
+    "CIMB",
+    "MAYBANK"
+   ],
+   "ewallets": [],
+   "holders": [
+    "anda sendiri demi keselamatan transaksi."
+   ],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 5
+ },
+ {
+  "domain": "interwin.net",
+  "status": 200,
+  "final_url": "https://www.interwin.net/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://interwin.net/promotions",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "interwin.org",
+  "status": 200,
+  "final_url": "https://www.interwin.org/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://interwin.org/daftar",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "interwin.vip",
+  "status": 200,
+  "final_url": "https://login.interwin.vip/register",
+  "bank_home": {
+   "banks": [
+    "BSI"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://interwin.vip/cara-deposit.html",
+  "bank_pay": {
+   "banks": [
+    "BSI"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 3
+ },
+ {
+  "domain": "liga855.bet",
+  "status": 200,
+  "final_url": "https://liga855.bet/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://liga855.bet/liga855-banking/",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "liga855.xyz",
+  "status": 200,
+  "final_url": "https://liga855.xyz/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "mabosbet.bet",
+  "status": 200,
+  "final_url": "https://mabosbet.bet/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://mabosbet.bet/ovo-deposit/",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "OVO"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "mabosway.cc",
+  "status": 200,
+  "final_url": "https://slotjoker.shop/slots/pgsoft",
+  "bank_home": {
+   "banks": [
+    "PERMATA"
+   ],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://mabosway.cc/cara-deposit.html",
+  "bank_pay": {
+   "banks": [
+    "PERMATA"
+   ],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 3
+ },
+ {
+  "domain": "oribet.fun",
+  "status": 200,
+  "final_url": "https://oribet.fun/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://oribet.fun/faq.html",
+  "bank_pay": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "CIMB",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 5
+ },
+ {
+  "domain": "oribet.online",
+  "status": 200,
+  "final_url": "https://oribet.online/",
+  "bank_home": {
+   "banks": [
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "oribet.today",
+  "status": 200,
+  "final_url": "https://oribet.today/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "purislot.live",
+  "status": 200,
+  "final_url": "https://purislot.live/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "BSI",
+    "CIMB",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "BLU",
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [
+    "sendiri, didukung CS 24 jam berbahasa Indones",
+    "sendiri. Top up pertama dan klaim bonus membe",
+    "sendiri. purislot punya app",
+    "sendiri. Batas dan jeda ada di Main aman . Kh"
+   ],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://purislot.live/bank.html",
+  "bank_pay": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "BSI",
+    "CIMB",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "BLU",
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [
+    "sendiri, didukung CS 24 jam berbahasa Indones",
+    "sendiri. Top up pertama dan klaim bonus membe",
+    "sendiri. purislot punya app",
+    "sendiri. Batas dan jeda ada di Main aman . Kh"
+   ],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 20
+ },
+ {
+  "domain": "slotking69.asia",
+  "status": 200,
+  "final_url": "https://slotking69.asia/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "supraslot.today",
+  "status": 200,
+  "final_url": "https://supraslot.today/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "supraslot.top",
+  "status": 200,
+  "final_url": "https://supraslot.top/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://supraslot.top/bank-transfer/",
+  "bank_pay": {
+   "banks": [
+    "BCA"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 1
+ },
+ {
+  "domain": "toyoslot.win",
+  "status": 200,
+  "final_url": "https://toyoslot.win/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "userslot.app",
+  "status": 200,
+  "final_url": "https://userslot.app/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "aoncash.bet",
+  "status": 200,
+  "final_url": "https://aoncash.bet/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "bandar55.app",
+  "status": 200,
+  "final_url": "https://bandar55.app/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "holders": [
+    "Anda. Anda dapat mentransfer dari rekening ba"
+   ],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "depo168.org",
+  "status": 200,
+  "final_url": "https://www.depo168.org/",
+  "bank_home": {
+   "banks": [
+    "BTN"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "71249954",
+    "74165272"
+   ],
+   "va": []
+  },
+  "pay_url": "https://www.depo168.org/",
+  "bank_pay": {
+   "banks": [
+    "BTN"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "71249954",
+    "74165272"
+   ],
+   "va": []
+  },
+  "pay_score": 3
+ },
+ {
+  "domain": "depo168.vip",
+  "status": 200,
+  "final_url": "https://depo168.vip/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://depo168.vip/faq.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "depoxito.bet",
+  "status": 200,
+  "final_url": "https://depoxito.bet/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "ezebet.io",
+  "status": 200,
+  "final_url": "https://ezebet.io/",
+  "bank_home": {
+   "banks": [
+    "BSI",
+    "SYARIAH"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "ezebet.net",
+  "status": 200,
+  "final_url": "https://ezebet.net/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "hokbet.pro",
+  "status": 200,
+  "final_url": "https://hokbet.pro/",
+  "bank_home": {
+   "banks": [
+    "BSI",
+    "MANDIRI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://hokbet.pro/faq.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "ibet44.club",
+  "status": 200,
+  "final_url": "https://ibet44.club/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://ibet44.club/vip-baccarat/",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "interwin.site",
+  "status": 200,
+  "final_url": "https://interwin.site/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [
+    "74165272"
+   ],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "liga855.pro",
+  "status": 200,
+  "final_url": "https://liga855.pro/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://liga855.pro/promosi",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "mabosbet.xyz",
+  "status": 200,
+  "final_url": "https://www.houstonjustice.org/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://mabosbet.xyz/promo",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "mabosway.bet",
+  "status": 200,
+  "final_url": "https://mabosway.bet/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "mabosway.xyz",
+  "status": 200,
+  "final_url": "https://mabosway.xyz/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "maha168.bet",
+  "status": 200,
+  "final_url": "https://maha168.bet/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "maha168.club",
+  "status": 200,
+  "final_url": "https://maha168.club/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "nusabet.im",
+  "status": 200,
+  "final_url": "https://nusabet.im/",
+  "bank_home": {
+   "banks": [
+    "CIMB",
+    "MAYBANK"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://nusabet.im/bonus-tanpa-deposit",
+  "bank_pay": {
+   "banks": [
+    "CIMB",
+    "MAYBANK"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "supraslot.gg",
+  "status": 200,
+  "final_url": "https://supraslot.gg/",
+  "bank_home": {
+   "banks": [
+    "BRI",
+    "BSI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://supraslot.gg/artikel/panduan-lengkap-bermain-gates-of-olympus-1000-untuk-pemula",
+  "bank_pay": {
+   "banks": [
+    "PERMATA"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 1
+ },
+ {
+  "domain": "supraslot.online",
+  "status": 200,
+  "final_url": "https://supraslot.online/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "BLU",
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "togel86.win",
+  "status": 200,
+  "final_url": "https://togel86.win/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI",
+    "PERMATA"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "toyoslot.top",
+  "status": 200,
+  "final_url": "https://toyoslot.top/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "userslot.cc",
+  "status": 200,
+  "final_url": "https://userslot.cc/",
+  "bank_home": {
+   "banks": [
+    "BSI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "virtusplay.net",
+  "status": 200,
+  "final_url": "https://virtusplay.net/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://virtusplay.net/rekening.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "agent855.org",
+  "status": 200,
+  "final_url": "https://agent855.org/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://agent855.org/info-rekening.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "astonbet.one",
+  "status": 200,
+  "final_url": "https://astonbet.one/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "bandar55.org",
+  "status": 200,
+  "final_url": "https://bandar55.org/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "bet2slot.bet",
+  "status": 200,
+  "final_url": "https://bet2slot.bet/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "bola99.app",
+  "status": 200,
+  "final_url": "https://bola99.app/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "depo168.bet",
+  "status": 200,
+  "final_url": "https://depo168.bet/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "depo168.net",
+  "status": 200,
+  "final_url": "https://www.depo168.net/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [
+    "1135160439"
+   ],
+   "va": []
+  },
+  "pay_url": "https://www.depo168.net/",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [
+    "1135160439"
+   ],
+   "va": []
+  },
+  "pay_score": 3
+ },
+ {
+  "domain": "ezebet.top",
+  "status": 200,
+  "final_url": "https://ezebet.top/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "ibet44.net",
+  "status": 200,
+  "final_url": "https://ibet44.net/",
+  "bank_home": {
+   "banks": [
+    "BSI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "ibet44.one",
+  "status": 200,
+  "final_url": "https://ibet44.one/",
+  "bank_home": {
+   "banks": [
+    "CIMB",
+    "MAYBANK"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "ibet44.pro",
+  "status": 200,
+  "final_url": "https://ibet44.pro/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://ibet44.pro/faq.html",
+  "bank_pay": {
+   "banks": [
+    "CIMB",
+    "MAYBANK"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "mabosbet.cc",
+  "status": 200,
+  "final_url": "https://www.mabosbetfun.shop/login",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://mabosbet.cc/promo",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "mabosbet.club",
+  "status": 200,
+  "final_url": "https://mabosbet.club/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://mabosbet.club/live-baccarat/",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "mabosway.app",
+  "status": 200,
+  "final_url": "https://mabosway.app/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BRI",
+    "BSI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "mabosway.net",
+  "status": 200,
+  "final_url": "https://www.mabosway.net/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "maha168.com",
+  "status": 200,
+  "final_url": "https://www.maha168.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "nusabet.one",
+  "status": 200,
+  "final_url": "https://nusabet.one/",
+  "bank_home": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [
+    "123456789"
+   ],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "nusabet.top",
+  "status": 200,
+  "final_url": "https://nusabet.top/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [
+    "kan NUSABET."
+   ],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "nusabet.win",
+  "status": 200,
+  "final_url": "https://nusabet.win/",
+  "bank_home": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "oribet.bet",
+  "status": 200,
+  "final_url": "https://oribet.bet/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "oribet.one",
+  "status": 200,
+  "final_url": "https://oribet.one/",
+  "bank_home": {
+   "banks": [
+    "BRI",
+    "CIMB",
+    "MAYBANK"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "purislot.co",
+  "status": 200,
+  "final_url": "https://purislot.co/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "BSI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "purislot.im",
+  "status": 200,
+  "final_url": "https://purislot.im/",
+  "bank_home": {
+   "banks": [
+    "CIMB",
+    "MAYBANK"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "royalslot.im",
+  "status": 200,
+  "final_url": "https://royalslot.im/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://royalslot.im/baccarat",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "slotking69.win",
+  "status": 200,
+  "final_url": "https://slotking69.win/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "supraslot.co",
+  "status": 200,
+  "final_url": "https://supraslot.co/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "supraslot.site",
+  "status": 200,
+  "final_url": "https://supraslot.site/",
+  "bank_home": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "toyoslot.fun",
+  "status": 200,
+  "final_url": "https://toyoslot.fun/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://toyoslot.fun/faq.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "userslot.win",
+  "status": 200,
+  "final_url": "https://userslot.win/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "virtusplay.app",
+  "status": 200,
+  "final_url": "https://virtusplay.app/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://virtusplay.app/reload-promotion/",
+  "bank_pay": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 6
+ },
+ {
+  "domain": "aoncash.app",
+  "status": 200,
+  "final_url": "https://aoncash.app/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://aoncash.app/bank-transfer/",
+  "bank_pay": {
+   "banks": [
+    "BCA",
+    "BSI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "astonbet.im",
+  "status": 200,
+  "final_url": "https://astonbet.im/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "bandar55.vip",
+  "status": 200,
+  "final_url": "https://bandar55.vip/",
+  "bank_home": {
+   "banks": [
+    "BSI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://bandar55.vip/faq.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "bola99.pro",
+  "status": 200,
+  "final_url": "https://bola99.pro/",
+  "bank_home": {
+   "banks": [
+    "CIMB",
+    "MAYBANK"
+   ],
+   "ewallets": [
+    "SHOPEEPAY"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "bola99.win",
+  "status": 200,
+  "final_url": "https://bola99.win/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [
+    "yang sama, semua akun dapat dinonaktifkan dan"
+   ],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "depo168.cc",
+  "status": 200,
+  "final_url": "https://www.depo168.cc/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [
+    "74165272"
+   ],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "ezebet.im",
+  "status": 200,
+  "final_url": "https://ezebet.im/",
+  "bank_home": {
+   "banks": [
+    "CIMB",
+    "MAYBANK"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://ezebet.im/baccarat",
+  "bank_pay": {
+   "banks": [
+    "CIMB",
+    "MAYBANK"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "ibet44.app",
+  "status": 200,
+  "final_url": "https://ibet44.app/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "BSI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "ibet44.info",
+  "status": 200,
+  "final_url": "https://ibet44.info/",
+  "bank_home": {
+   "banks": [
+    "BSI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "ibet44.online",
+  "status": 200,
+  "final_url": "https://ibet44.online/",
+  "bank_home": {
+   "banks": [
+    "BNI",
+    "BSI"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [
+    "01647362"
+   ],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "ibet44.vip",
+  "status": 200,
+  "final_url": "https://ibet44.vip/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://ibet44.vip/faq.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "idola188.app",
+  "status": 200,
+  "final_url": "https://idola188.app/",
+  "bank_home": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://idola188.app/lightning-baccarat/",
+  "bank_pay": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 1
+ },
+ {
+  "domain": "idola188.id",
+  "status": 200,
+  "final_url": "https://idola188.id/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "interwin.pro",
+  "status": 200,
+  "final_url": "https://interwin.pro/",
+  "bank_home": {
+   "banks": [
+    "CIMB",
+    "MAYBANK"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://interwin.pro/faq.html",
+  "bank_pay": {
+   "banks": [
+    "CIMB",
+    "MAYBANK"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "interwin.win",
+  "status": 200,
+  "final_url": "https://www.elitedoorne.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "maha168.cc",
+  "status": 200,
+  "final_url": "https://m.sukamaha168.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [
+    "1135160439"
+   ],
+   "va": []
+  },
+  "pay_url": "https://maha168.cc/deposit",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [
+    "1135160439"
+   ],
+   "va": []
+  },
+  "pay_score": 3
+ },
+ {
+  "domain": "maha168.win",
+  "status": 200,
+  "final_url": "https://maha168.win/",
+  "bank_home": {
+   "banks": [
+    "BTN"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [
+    "71249954",
+    "74165272"
+   ],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "oribet.co",
+  "status": 200,
+  "final_url": "https://oribet.co/",
+  "bank_home": {
+   "banks": [
+    "CIMB",
+    "MAYBANK"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://oribet.co/baccarat",
+  "bank_pay": {
+   "banks": [
+    "BRI",
+    "CIMB",
+    "MAYBANK"
+   ],
+   "ewallets": [
+    "BLU"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 3
+ },
+ {
+  "domain": "oribet.live",
+  "status": 200,
+  "final_url": "https://oribet.live/",
+  "bank_home": {
+   "banks": [
+    "CIMB",
+    "MAYBANK"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://oribet.live/deposit",
+  "bank_pay": {
+   "banks": [
+    "CIMB",
+    "MAYBANK"
+   ],
+   "ewallets": [],
+   "holders": [
+    "yang sama dengan akaun Oribet anda. Ini adala"
+   ],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 5
+ },
+ {
+  "domain": "royalslot.bet",
+  "status": 200,
+  "final_url": "https://royalslot.bet/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "slotking69.bet",
+  "status": 200,
+  "final_url": "https://slotking69.bet/",
+  "bank_home": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "slotking69.id",
+  "status": 200,
+  "final_url": "https://slotking69.id/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "betberry.bet",
+  "status": 200,
+  "final_url": "https://betberry.bet/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://betberry.bet/faq.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "hobi188.bet",
+  "status": 200,
+  "final_url": "https://hobi188.bet/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "hobi188.vip",
+  "status": 200,
+  "final_url": "https://hobi188.vip/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "iconwin.vip",
+  "status": 200,
+  "final_url": "https://iconwin.vip/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://iconwin.vip/faq.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "iconwin.win",
+  "status": 200,
+  "final_url": "https://iconwin.win/",
+  "bank_home": {
+   "banks": [
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "interwin.app",
+  "status": 200,
+  "final_url": "https://interwin.app/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BSI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://interwin.app/faq.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "mabosbet.vip",
+  "status": 200,
+  "final_url": "https://mabosbet.vip/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://mabosbet.vip/faq.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "maha168.app",
+  "status": 200,
+  "final_url": "https://maha168.app/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "maha168.vip",
+  "status": 200,
+  "final_url": "https://maha168.vip/",
+  "bank_home": {
+   "banks": [
+    "MANDIRI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://maha168.vip/faq.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "nusabet.bet",
+  "status": 200,
+  "final_url": "https://nusabet.bet/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://nusabet.bet/promotions/",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "nusabet.co",
+  "status": 200,
+  "final_url": "https://m.routebet519.com/",
+  "bank_home": {
+   "banks": [
+    "BSI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "0966291114"
+   ],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "oribet.pro",
+  "status": 200,
+  "final_url": "https://oribet.pro/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://oribet.pro/faq.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "slotking69.app",
+  "status": 200,
+  "final_url": "https://slotking69.app/",
+  "bank_home": {
+   "banks": [
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://slotking69.app/faq.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "userslot.club",
+  "status": 200,
+  "final_url": "https://userslot-3.com/desktop/e-sports",
+  "bank_home": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "968532656532"
+   ],
+   "va": []
+  },
+  "pay_url": "https://userslot.club/deposit/",
+  "bank_pay": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "968532656532"
+   ],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "userslot.site",
+  "status": 200,
+  "final_url": "https://userslot.site/",
+  "bank_home": {
+   "banks": [
+    "BRI",
+    "BSI"
+   ],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://labs.envato.com/image-gen?utm_source=elements&amp;utm_medium=promos&amp;utm_campaign=labs_elements-nav",
+  "bank_pay": {
+   "banks": [
+    "BRI",
+    "BSI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "userslot.vip",
+  "status": 200,
+  "final_url": "https://userslot.vip/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://userslot.vip/faq.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "virtusplay.bet",
+  "status": 200,
+  "final_url": "https://virtusplay.bet/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "virtusplay.com",
+  "status": 200,
+  "final_url": "https://virtusplay.com/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BSI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://virtusplay.com/deposit.html",
+  "bank_pay": {
+   "banks": [
+    "BCA",
+    "BSI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "virtusplay.win",
+  "status": 200,
+  "final_url": "https://virtusplay.win/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "LINKAJA",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "bola99.club",
+  "status": 200,
+  "final_url": "https://bola99.club/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "bola99.vip",
+  "status": 200,
+  "final_url": "https://bola99.vip/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://bola99.vip/deposit.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO",
+    "SHOPEEPAY"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "depo168.co",
+  "status": 200,
+  "final_url": "https://www.depo168.co/",
+  "bank_home": {
+   "banks": [
+    "BRI",
+    "BSI"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://www.threads.net/@DEPO168",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "depoxito.co",
+  "status": 200,
+  "final_url": "https://www.slotdepoxito.com/slots",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [
+    "1135160439"
+   ],
+   "va": []
+  },
+  "pay_url": "https://depoxito.co/promo",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [
+    "1135160439"
+   ],
+   "va": []
+  },
+  "pay_score": 3
+ },
+ {
+  "domain": "maha168.top",
+  "status": 200,
+  "final_url": "https://www.maha168mantap.shop/register.html",
+  "bank_home": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "123456789"
+   ],
+   "va": []
+  },
+  "pay_url": "https://maha168.top/deposit.html",
+  "bank_pay": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "123456789"
+   ],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "nusabet.pro",
+  "status": 200,
+  "final_url": "https://nusabet.pro/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://nusabet.pro/faq.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "purislot.site",
+  "status": 200,
+  "final_url": "https://purislot.site/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "royalslot.app",
+  "status": 200,
+  "final_url": "https://royalslot.app/",
+  "bank_home": {
+   "banks": [
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://royalslot.app/faq.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "royalslot.online",
+  "status": 200,
+  "final_url": "https://royalslot.online/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BRI"
+   ],
+   "ewallets": [
+    "BLU"
+   ],
+   "holders": [],
+   "acct_like": [
+    "6611632951"
+   ],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "royalslot.top",
+  "status": 200,
+  "final_url": "https://royalslot.top/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://royalslot.top/promotions",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "slotking69.pro",
+  "status": 200,
+  "final_url": "https://slotking69.pro/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://slotking69.pro/faq.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "astonbet.bet",
+  "status": 200,
+  "final_url": "https://astonbet.bet/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://astonbet.bet/daftar",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "bet2slot.cc",
+  "status": 200,
+  "final_url": "https://www.magicframestudios.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "bet2slot.info",
+  "status": 200,
+  "final_url": "https://www.magicframestudios.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "bet2slot.pro",
+  "status": 200,
+  "final_url": "https://bet2slot.pro/",
+  "bank_home": {
+   "banks": [
+    "BSI"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "bola99.fun",
+  "status": 200,
+  "final_url": "https://bola99.fun/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://bola99.fun/deposit",
+  "bank_pay": {
+   "banks": [
+    "CIMB",
+    "MAYBANK"
+   ],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [
+    "anda sendiri. Ini adalah untuk melindungi aka"
+   ],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 5
+ },
+ {
+  "domain": "depoxito.net",
+  "status": 200,
+  "final_url": "https://www.depoxito.net/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://depoxito.net/promo",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "hokbet.top",
+  "status": 200,
+  "final_url": "https://hokbet.top/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "iconwin.club",
+  "status": 200,
+  "final_url": "https://iconwin.club/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://iconwin.club/live-baccarat/",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "interwin.id",
+  "status": 200,
+  "final_url": "https://interwin-bears.com/",
+  "bank_home": {
+   "banks": [
+    "BRI",
+    "BSI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "01647362"
+   ],
+   "va": []
+  },
+  "pay_url": "https://interwin.id/deposit.html",
+  "bank_pay": {
+   "banks": [
+    "BRI",
+    "BSI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "01647362"
+   ],
+   "va": []
+  },
+  "pay_score": 3
+ },
+ {
+  "domain": "maha168.org",
+  "status": 200,
+  "final_url": "https://www.maha168coin.com/pm-slot.html",
+  "bank_home": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "123456789"
+   ],
+   "va": []
+  },
+  "pay_url": "https://maha168.org/depo",
+  "bank_pay": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "123456789"
+   ],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "nusabet.store",
+  "status": 200,
+  "final_url": "https://www.nusabet.store/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "74165272"
+   ],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "nusabet.today",
+  "status": 200,
+  "final_url": "https://nusabet.today/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "purislot.top",
+  "status": 200,
+  "final_url": "https://purislot.top/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "royalslot.one",
+  "status": 200,
+  "final_url": "https://royalslot.one/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "supraslot.app",
+  "status": 200,
+  "final_url": "https://supraslot.app/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "supraslot.asia",
+  "status": 200,
+  "final_url": "https://supraslot.asia/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "toyoslot.gg",
+  "status": 200,
+  "final_url": "https://toyoslotvip.cc/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://toyoslot.gg/deposit.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "toyoslot.me",
+  "status": 200,
+  "final_url": "https://toyoslotvip.cc/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://toyoslot.me/info-rekening.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "userslot.net",
+  "status": 200,
+  "final_url": "https://userslot.net/",
+  "bank_home": {
+   "banks": [
+    "BRI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "123456789"
+   ],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "betberry.co",
+  "status": 200,
+  "final_url": "https://inibetberry.com/desktop/slots",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "03621452"
+   ],
+   "va": []
+  },
+  "pay_url": "https://betberry.co/deposit",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "03621452"
+   ],
+   "va": []
+  },
+  "pay_score": 1
+ },
+ {
+  "domain": "betberry.win",
+  "status": 200,
+  "final_url": "https://betberry.win/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "BLU"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "betberry.xyz",
+  "status": 200,
+  "final_url": "https://betberry.xyz/",
+  "bank_home": {
+   "banks": [
+    "BCA",
+    "BNI",
+    "BRI",
+    "MANDIRI"
+   ],
+   "ewallets": [
+    "DANA",
+    "GOPAY",
+    "OVO"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "bola99.asia",
+  "status": 200,
+  "final_url": "https://bola99.asia/",
+  "bank_home": {
+   "banks": [
+    "MANDIRI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://bola99.asia/daftar",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "bola99.biz",
+  "status": 200,
+  "final_url": "https://bola99.biz/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "depo168.biz",
+  "status": 200,
+  "final_url": "https://depo168.biz/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://depo168.biz/",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "hobi188.asia",
+  "status": 200,
+  "final_url": "https://hobi188.asia/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://hobi188.asia/deposit",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "hobi188.co",
+  "status": 200,
+  "final_url": "https://hobi188.co/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "hokbet.org",
+  "status": 200,
+  "final_url": "https://hokbet.org/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://hokbet.org/panduan.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "interwin.biz",
+  "status": 200,
+  "final_url": "https://interwin.biz/",
+  "bank_home": {
+   "banks": [
+    "BSI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "interwin.fun",
+  "status": 200,
+  "final_url": "https://interwin.fun/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "interwin.online",
+  "status": 200,
+  "final_url": "https://interwin.online/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "mabosway.id",
+  "status": 200,
+  "final_url": "https://www.mabosway8.shop/slots/pragmatic-play",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "BLU"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://mabosway.id/deposit.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "BLU"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "mabosway.vip",
+  "status": 200,
+  "final_url": "https://www.mabosway8.shop/slots/pragmatic-play",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "BLU"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://mabosway.vip/cara-deposit.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "BLU"
+   ],
+   "qris": true,
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 2
+ },
+ {
+  "domain": "maha168.asia",
+  "status": 200,
+  "final_url": "https://maha168.asia/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "maha168.live",
+  "status": 200,
+  "final_url": "https://bandarexclusive.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [
+    "1135160439"
+   ],
+   "va": []
+  },
+  "pay_url": "https://maha168.live/depo",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [
+    "1135160439"
+   ],
+   "va": []
+  },
+  "pay_score": 3
+ },
+ {
+  "domain": "maha168.net",
+  "status": 200,
+  "final_url": "https://bandarexclusive.com/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [
+    "1135160439"
+   ],
+   "va": []
+  },
+  "pay_url": "https://maha168.net/cara-deposit.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [],
+   "qris": true,
+   "holders": [],
+   "acct_like": [
+    "1135160439"
+   ],
+   "va": []
+  },
+  "pay_score": 3
+ },
+ {
+  "domain": "oribet.app",
+  "status": 200,
+  "final_url": "https://oribet.app/",
+  "bank_home": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_url": "https://oribet.app/faq.html",
+  "bank_pay": {
+   "banks": [],
+   "ewallets": [
+    "DANA"
+   ],
+   "holders": [],
+   "acct_like": [],
+   "va": []
+  },
+  "pay_score": 0
+ },
+ {
+  "domain": "royalslot.me",
+  "status": 200,
+  "final_url": "https://m.hepsibet111.com/",
+  "bank_home": {
+   "banks": [
+    "BSI"
+   ],
+   "ewallets": [],
+   "holders": [],
+   "acct_like": [
+    "0942186399"
+   ],
+   "va": []
+  },
+  "pay_score": 0
+ }
+]

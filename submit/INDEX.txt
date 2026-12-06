@@ -1,0 +1,22 @@
+# Urutan upload (poin tertinggi dulu)
+# format: BRAND | seed | poin | claims.json | dossier.pdf | gambar p4/p7
+BETBERRY | betberry.website | 15 | D:\Projects\judol-imphnen\submit\BETBERRY_claims.json | D:\Projects\judol-imphnen\submit\BETBERRY_dossier.pdf | p4=2 p7=1
+BET2SLOT | bet2slot.xyz | 11 | D:\Projects\judol-imphnen\submit\BET2SLOT_claims.json | D:\Projects\judol-imphnen\submit\BET2SLOT_dossier.pdf | p4=2 p7=1
+BOLA99 | bola99.bet | 9 | D:\Projects\judol-imphnen\submit\BOLA99_claims.json | D:\Projects\judol-imphnen\submit\BOLA99_dossier.pdf | p4=1 p7=1
+DEPO168 | depo168.app | 9 | D:\Projects\judol-imphnen\submit\DEPO168_claims.json | D:\Projects\judol-imphnen\submit\DEPO168_dossier.pdf | p4=1 p7=1
+EZEBET | ezebet.io | 9 | D:\Projects\judol-imphnen\submit\EZEBET_claims.json | D:\Projects\judol-imphnen\submit\EZEBET_dossier.pdf | p4=2 p7=1
+HOKBET | hokbet.win | 9 | D:\Projects\judol-imphnen\submit\HOKBET_claims.json | D:\Projects\judol-imphnen\submit\HOKBET_dossier.pdf | p4=1 p7=1
+IBET44 | ibet44.app | 9 | D:\Projects\judol-imphnen\submit\IBET44_claims.json | D:\Projects\judol-imphnen\submit\IBET44_dossier.pdf | p4=1 p7=1
+LIGA855 | liga855.pro | 9 | D:\Projects\judol-imphnen\submit\LIGA855_claims.json | D:\Projects\judol-imphnen\submit\LIGA855_dossier.pdf | p4=1 p7=1
+MABOSBET | mabosbet.vip | 9 | D:\Projects\judol-imphnen\submit\MABOSBET_claims.json | D:\Projects\judol-imphnen\submit\MABOSBET_dossier.pdf | p4=1 p7=1
+MABOSWAY | mabosway.id | 9 | D:\Projects\judol-imphnen\submit\MABOSWAY_claims.json | D:\Projects\judol-imphnen\submit\MABOSWAY_dossier.pdf | p4=1 p7=1
+MAHA168 | maha168.app | 9 | D:\Projects\judol-imphnen\submit\MAHA168_claims.json | D:\Projects\judol-imphnen\submit\MAHA168_dossier.pdf | p4=1 p7=1
+ORIBET | oribet.fun | 9 | D:\Projects\judol-imphnen\submit\ORIBET_claims.json | D:\Projects\judol-imphnen\submit\ORIBET_dossier.pdf | p4=1 p7=1
+PURISLOT | purislot.co | 9 | D:\Projects\judol-imphnen\submit\PURISLOT_claims.json | D:\Projects\judol-imphnen\submit\PURISLOT_dossier.pdf | p4=1 p7=1
+SLOTKING69 | slotking69.id | 9 | D:\Projects\judol-imphnen\submit\SLOTKING69_claims.json | D:\Projects\judol-imphnen\submit\SLOTKING69_dossier.pdf | p4=1 p7=1
+SUPRASLOT | supraslot.co | 9 | D:\Projects\judol-imphnen\submit\SUPRASLOT_claims.json | D:\Projects\judol-imphnen\submit\SUPRASLOT_dossier.pdf | p4=1 p7=1
+TOGEL86 | togel86.app | 9 | D:\Projects\judol-imphnen\submit\TOGEL86_claims.json | D:\Projects\judol-imphnen\submit\TOGEL86_dossier.pdf | p4=1 p7=1
+TOYOSLOT | toyoslot.win | 9 | D:\Projects\judol-imphnen\submit\TOYOSLOT_claims.json | D:\Projects\judol-imphnen\submit\TOYOSLOT_dossier.pdf | p4=1 p7=1
+USERSLOT | userslot.co | 9 | D:\Projects\judol-imphnen\submit\USERSLOT_claims.json | D:\Projects\judol-imphnen\submit\USERSLOT_dossier.pdf | p4=2 p7=1
+VIRTUSPLAY | virtusplay.win | 9 | D:\Projects\judol-imphnen\submit\VIRTUSPLAY_claims.json | D:\Projects\judol-imphnen\submit\VIRTUSPLAY_dossier.pdf | p4=1 p7=1
+NUSABET | nusabet.app | 8 | D:\Projects\judol-imphnen\submit\NUSABET_claims.json | D:\Projects\judol-imphnen\submit\NUSABET_dossier.pdf | p4=1 p7=1

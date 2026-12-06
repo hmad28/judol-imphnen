@@ -1,0 +1,323 @@
+{
+ "rendered": [
+  {
+   "brand": "BET2SLOT",
+   "seed": "bet2slot.xyz",
+   "claims": 7,
+   "points": 11,
+   "members": 0,
+   "pay": [],
+   "deep": [],
+   "pdf": "work/deep/BET2SLOT/dossier.pdf",
+   "ai_note": "(Netra error: HTTPError)",
+   "pdf_mb": 3.53,
+   "pages": 8
+  },
+  {
+   "brand": "BETBERRY",
+   "seed": "betberry.website",
+   "claims": 8,
+   "points": 15,
+   "members": 0,
+   "pay": [],
+   "deep": [],
+   "pdf": "work/deep/BETBERRY/dossier.pdf",
+   "ai_note": "(Netra error: HTTPError)",
+   "pdf_mb": 1.33,
+   "pages": 8
+  },
+  {
+   "brand": "BOLA99",
+   "seed": "bola99.bet",
+   "claims": 6,
+   "points": 9,
+   "members": 0,
+   "pay": [],
+   "deep": [],
+   "pdf": "work/deep/BOLA99/dossier.pdf",
+   "ai_note": "(Netra error: HTTPError)",
+   "pdf_mb": 1.13,
+   "pages": 8
+  },
+  {
+   "brand": "DEPO168",
+   "seed": "depo168.app",
+   "claims": 6,
+   "points": 9,
+   "members": 0,
+   "pay": [
+    "PAY_MAP"
+   ],
+   "deep": [],
+   "pdf": "work/deep/DEPO168/dossier.pdf",
+   "ai_note": "(Netra error: HTTPError)",
+   "pdf_mb": 0.64,
+   "pages": 8
+  },
+  {
+   "brand": "EZEBET",
+   "seed": "ezebet.io",
+   "claims": 6,
+   "points": 9,
+   "members": 0,
+   "pay": [
+    "PAY_QRIS"
+   ],
+   "deep": [],
+   "pdf": "work/deep/EZEBET/dossier.pdf",
+   "ai_note": "(Netra error: HTTPError)",
+   "pdf_mb": 2.32,
+   "pages": 8
+  },
+  {
+   "brand": "HOKBET",
+   "seed": "hokbet.win",
+   "claims": 6,
+   "points": 9,
+   "members": 0,
+   "pay": [
+    "PAY_MAP",
+    "PAY_QRIS"
+   ],
+   "deep": [],
+   "pdf": "work/deep/HOKBET/dossier.pdf",
+   "ai_note": "Ya, hokbet.win adalah situs judi online berbahasa Indonesia, terbukti dari penggunaan kata kunci seperti \"Poker Indonesia,\" \"Togel Jakarta,\" \"Liburan Bali,\" \"Taruhan Pertandingan,\" \"Baccarat Tanpa Komisi,\" dan \"anggota.\" Situs ini juga menyebut pasaran sepak bola \"Liga 1\" dan \"Piala AFF\" yang relevan bagi pemain Indonesia.",
+   "pdf_mb": 0.88,
+   "pages": 8
+  },
+  {
+   "brand": "IBET44",
+   "seed": "ibet44.app",
+   "claims": 6,
+   "points": 9,
+   "members": 0,
+   "pay": [
+    "PAY_MAP"
+   ],
+   "deep": [],
+   "pdf": "work/deep/IBET44/dossier.pdf",
+   "ai_note": "ibet44.app adalah situs judi online yang menyasar pengguna Indonesia, terlihat dari dukungan metode pembayaran lokal seperti QRIS, DANA, OVO, GoPay, ShopeePay, LinkAja, serta bank BCA, Mandiri, BRI, dan BNI. Namun, teks situsnya sebagian besar berbahasa Inggris, sehingga belum dapat dipastikan sepenuhnya berbahasa Indonesia hanya dari konten ini.",
+   "pdf_mb": 1.03,
+   "pages": 8
+  },
+  {
+   "brand": "LIGA855",
+   "seed": "liga855.pro",
+   "claims": 6,
+   "points": 9,
+   "members": 0,
+   "pay": [
+    "PAY_MAP"
+   ],
+   "deep": [],
+   "pdf": "work/deep/LIGA855/dossier.pdf",
+   "ai_note": "(Netra error: HTTPError)",
+   "pdf_mb": 1.32,
+   "pages": 8
+  },
+  {
+   "brand": "MABOSBET",
+   "seed": "mabosbet.vip",
+   "claims": 6,
+   "points": 9,
+   "members": 0,
+   "pay": [
+    "PAY_MAP"
+   ],
+   "deep": [],
+   "pdf": "work/deep/MABOSBET/dossier.pdf",
+   "ai_note": "(Netra error: HTTPError)",
+   "pdf_mb": 0.32,
+   "pages": 8
+  },
+  {
+   "brand": "MABOSWAY",
+   "seed": "mabosway.id",
+   "claims": 6,
+   "points": 9,
+   "members": 0,
+   "pay": [],
+   "deep": [],
+   "pdf": "work/deep/MABOSWAY/dossier.pdf",
+   "ai_note": "(Netra error: HTTPError)",
+   "pdf_mb": 0.3,
+   "pages": 8
+  },
+  {
+   "brand": "MAHA168",
+   "seed": "maha168.app",
+   "claims": 6,
+   "points": 9,
+   "members": 0,
+   "pay": [
+    "PAY_MAP"
+   ],
+   "deep": [],
+   "pdf": "work/deep/MAHA168/dossier.pdf",
+   "ai_note": "(Netra error: HTTPError)",
+   "pdf_mb": 0.94,
+   "pages": 8
+  },
+  {
+   "brand": "NUSABET",
+   "seed": "nusabet.app",
+   "claims": 5,
+   "points": 8,
+   "members": 0,
+   "pay": [],
+   "deep": [],
+   "pdf": "work/deep/NUSABET/dossier.pdf",
+   "ai_note": "(Netra error: HTTPError)",
+   "pdf_mb": 1.13,
+   "pages": 8
+  },
+  {
+   "brand": "ORIBET",
+   "seed": "oribet.fun",
+   "claims": 6,
+   "points": 9,
+   "members": 0,
+   "pay": [],
+   "deep": [],
+   "pdf": "work/deep/ORIBET/dossier.pdf",
+   "ai_note": "(Netra error: HTTPError)",
+   "pdf_mb": 2.18,
+   "pages": 8
+  },
+  {
+   "brand": "PURISLOT",
+   "seed": "purislot.co",
+   "claims": 6,
+   "points": 9,
+   "members": 0,
+   "pay": [
+    "PAY_MAP"
+   ],
+   "deep": [],
+   "pdf": "work/deep/PURISLOT/dossier.pdf",
+   "ai_note": "(Netra error: HTTPError)",
+   "pdf_mb": 1.16,
+   "pages": 8
+  },
+  {
+   "brand": "SLOTKING69",
+   "seed": "slotking69.id",
+   "claims": 6,
+   "points": 9,
+   "members": 0,
+   "pay": [
+    "PAY_MAP"
+   ],
+   "deep": [],
+   "pdf": "work/deep/SLOTKING69/dossier.pdf",
+   "ai_note": "(Netra error: HTTPError)",
+   "pdf_mb": 1.88,
+   "pages": 8
+  },
+  {
+   "brand": "SUPRASLOT",
+   "seed": "supraslot.co",
+   "claims": 6,
+   "points": 9,
+   "members": 0,
+   "pay": [
+    "PAY_MAP"
+   ],
+   "deep": [],
+   "pdf": "work/deep/SUPRASLOT/dossier.pdf",
+   "ai_note": "(Netra error: HTTPError)",
+   "pdf_mb": 1.44,
+   "pages": 8
+  },
+  {
+   "brand": "TOGEL86",
+   "seed": "togel86.app",
+   "claims": 6,
+   "points": 9,
+   "members": 0,
+   "pay": [
+    "PAY_MAP"
+   ],
+   "deep": [],
+   "pdf": "work/deep/TOGEL86/dossier.pdf",
+   "ai_note": "(Netra error: HTTPError)",
+   "pdf_mb": 2.02,
+   "pages": 8
+  },
+  {
+   "brand": "TOYOSLOT",
+   "seed": "toyoslot.win",
+   "claims": 6,
+   "points": 9,
+   "members": 0,
+   "pay": [
+    "PAY_MAP"
+   ],
+   "deep": [],
+   "pdf": "work/deep/TOYOSLOT/dossier.pdf",
+   "ai_note": "(Netra error: HTTPError)",
+   "pdf_mb": 1.11,
+   "pages": 8
+  },
+  {
+   "brand": "USERSLOT",
+   "seed": "userslot.co",
+   "claims": 6,
+   "points": 9,
+   "members": 0,
+   "pay": [],
+   "deep": [],
+   "pdf": "work/deep/USERSLOT/dossier.pdf",
+   "ai_note": "(Netra error: HTTPError)",
+   "pdf_mb": 2.7,
+   "pages": 8
+  },
+  {
+   "brand": "VIRTUSPLAY",
+   "seed": "virtusplay.win",
+   "claims": 6,
+   "points": 9,
+   "members": 0,
+   "pay": [
+    "PAY_MAP"
+   ],
+   "deep": [],
+   "pdf": "work/deep/VIRTUSPLAY/dossier.pdf",
+   "ai_note": "(Netra error: HTTPError)",
+   "pdf_mb": 0.86,
+   "pages": 8
+  }
+ ],
+ "skipped": {
+  "AONCASH": {
+   "seed": "aoncash.win",
+   "id": 11,
+   "my": 50
+  },
+  "BANDAR55": {
+   "seed": "bandar55.asia",
+   "id": 39,
+   "my": 39
+  },
+  "HOBI188": {
+   "seed": "hobi188.co",
+   "id": 0,
+   "my": 0
+  },
+  "ICONWIN": {
+   "seed": "iconwin.one",
+   "id": 39,
+   "my": 38
+  },
+  "INTERWIN": {
+   "seed": "interwin.im",
+   "id": 10,
+   "my": 34
+  },
+  "ROYALSLOT": {
+   "seed": "royalslot.im",
+   "id": 0,
+   "my": 1
+  }
+ }
+}

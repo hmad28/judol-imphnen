@@ -1,0 +1,461 @@
+{
+ "brand": "DEPO168",
+ "seed": "depo168.net",
+ "members": [
+  {
+   "domain": "depo168.app",
+   "signals": {
+    "ns": {
+     "value": [
+      "ophelia.ns.cloudflare.com",
+      "tom.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.im",
+      "bola99.app",
+      "depoxito.app",
+      "hokbet.bet",
+      "iconwin.bet",
+      "liga855.bet"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "depo168.bet",
+   "signals": {
+    "ns": {
+     "value": [
+      "lovisa.ns.cloudflare.com",
+      "rudy.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "aoncash.bet",
+      "aoncash.win",
+      "bandar55.app",
+      "bola99.win",
+      "hokbet.win",
+      "maha168.bet"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "depo168.cc",
+   "signals": {
+    "favicon": {
+     "value": -49065774,
+     "shared_with": [
+      "depo168.co",
+      "depo168.com",
+      "depo168.net",
+      "depo168.org"
+     ]
+    },
+    "tracker": {
+     "value": [
+      "GTM-KL7BC3L"
+     ],
+     "shared_with": [
+      "depo168.org",
+      "depoxito.cc",
+      "interwin.me",
+      "interwin.site",
+      "nusabet.store"
+     ]
+    },
+    "ns": {
+     "value": [
+      "hazel.ns.cloudflare.com",
+      "vicky.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "depo168.co"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "depo168.club",
+   "signals": {
+    "ns": {
+     "value": [
+      "gerardo.ns.cloudflare.com",
+      "teagan.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "bola99.club",
+      "ibet44.club"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "depo168.co",
+   "signals": {
+    "favicon": {
+     "value": -49065774,
+     "shared_with": [
+      "depo168.cc",
+      "depo168.com",
+      "depo168.net",
+      "depo168.org"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "www.envato.com",
+      "labs.envato.com",
+      "help.elements.envato.com"
+     ],
+     "shared_with": [
+      "userslot.site"
+     ]
+    },
+    "ns": {
+     "value": [
+      "hazel.ns.cloudflare.com",
+      "vicky.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "depo168.cc"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "depo168.com",
+   "signals": {
+    "favicon": {
+     "value": -49065774,
+     "shared_with": [
+      "depo168.cc",
+      "depo168.co",
+      "depo168.net",
+      "depo168.org"
+     ]
+    },
+    "tracker": {
+     "value": [
+      "G-V3RHCPZTVJ",
+      "1048294223511789"
+     ],
+     "shared_with": [
+      "betberry.com",
+      "mabosbet.org",
+      "mabosway.com",
+      "userslot.org"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "via.placeholder.com",
+      "linkku.vip"
+     ],
+     "shared_with": [
+      "betberry.com",
+      "interwin.one",
+      "mabosbet.com",
+      "mabosbet.org",
+      "mabosway.cc",
+      "mabosway.co"
+     ]
+    },
+    "ns": {
+     "value": [
+      "sydney.ns.cloudflare.com",
+      "trey.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "betberry.co",
+      "betberry.com",
+      "betberry.net",
+      "mabosbet.org",
+      "mabosbet.xyz",
+      "maha168.biz"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "depo168.live",
+   "signals": {
+    "favicon": {
+     "value": 433842173,
+     "shared_with": [
+      "depo168.store"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "jsodep168p.cloudcdnetw.com",
+      "direct.lc.chat",
+      "www.emailmeform.com",
+      "t.me",
+      "twitter.com",
+      "www.depo168ku.com"
+     ],
+     "shared_with": [
+      "depo168.store",
+      "depoxito.net",
+      "interwin.net",
+      "interwin.org",
+      "maha168.one",
+      "nusabet.top"
+     ]
+    },
+    "ns": {
+     "value": [
+      "bayan.ns.cloudflare.com",
+      "pat.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "maha168.one"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "depo168.net",
+   "signals": {
+    "favicon": {
+     "value": -49065774,
+     "shared_with": [
+      "depo168.cc",
+      "depo168.co",
+      "depo168.com",
+      "depo168.org"
+     ]
+    },
+    "tracker": {
+     "value": [
+      "GTM-W5P9CP"
+     ],
+     "shared_with": [
+      "depoxito.co",
+      "depoxito.com",
+      "maha168.cc",
+      "maha168.live",
+      "maha168.net"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "t.co",
+      "imgstore.io",
+      "bat.bing.com",
+      "www.yesstyle.comhttps"
+     ],
+     "shared_with": [
+      "agent855.org",
+      "depoxito.co",
+      "depoxito.com",
+      "ezebet.co",
+      "mabosway.cc",
+      "maha168.cc"
+     ]
+    },
+    "ns": {
+     "value": [
+      "destiny.ns.cloudflare.com",
+      "theo.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "mabosbet.net",
+      "maha168.co",
+      "maha168.live",
+      "maha168.online"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "depo168.org",
+   "signals": {
+    "favicon": {
+     "value": -49065774,
+     "shared_with": [
+      "depo168.cc",
+      "depo168.co",
+      "depo168.com",
+      "depo168.net"
+     ]
+    },
+    "tracker": {
+     "value": [
+      "GTM-KL7BC3L"
+     ],
+     "shared_with": [
+      "depo168.cc",
+      "depoxito.cc",
+      "interwin.me",
+      "interwin.site",
+      "nusabet.store"
+     ]
+    },
+    "ns": {
+     "value": [
+      "aurora.ns.cloudflare.com",
+      "hunts.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "mabosway.pro"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "depo168.store",
+   "signals": {
+    "favicon": {
+     "value": 433842173,
+     "shared_with": [
+      "depo168.live"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "jsodep168p.cloudcdnetw.com",
+      "direct.lc.chat",
+      "www.emailmeform.com",
+      "t.me",
+      "twitter.com",
+      "www.depo168ku.com"
+     ],
+     "shared_with": [
+      "depo168.live",
+      "depoxito.net",
+      "interwin.net",
+      "interwin.org",
+      "maha168.one",
+      "nusabet.top"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "depo168.vip",
+   "signals": {
+    "ns": {
+     "value": [
+      "irma.ns.cloudflare.com",
+      "jasper.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "hobi188.vip",
+      "ibet44.vip",
+      "liga855.pro",
+      "mabosbet.vip",
+      "maha168.vip",
+      "oribet.fun"
+     ]
+    }
+   }
+  }
+ ],
+ "home": {
+  "url": "https://depo168.net/",
+  "status": 200,
+  "path": "work/shots/depo168.net_home.png",
+  "text": "Login\nDaftar\nDEPO168\nSLOT DEPO168\nSITUS DEPO168\nAKSES SLOT DEPO168\nLINK SLOT DEPO168\nPORTAL SLOT ONLINE\nFree Express Shipping with any US$ 59 purchase\nNew Bundle Drop: Snag more, save more\n🔥\nDownload YS App & Get 50 YS Points\nHome\nBeauty\nDevices & Tools\nMakeup Tools\nMakeup Sponges\nMilleFee\nMOST POPULAR\nView Gallery\nVideo\n1\nDepo168 Pusat Hiburan Online Paling Dicari Saat Ini!\n133\nUS$ 4.04\nUS$ 5.0520% OFF3d 19:53:07\n1 set\nIn-Stock\nLogin Disini\nSAVE\nEnjoy EXTRA 15% OFF your first order (See details)\nIndonesia\nFree Express Shipping with any US$ 59 purchase ( 3 - 5 business days )\nReturns and Exchanges\nSave with the 5-pack!\nUS$ 19.19 – You save US$ 1.01!\nSave with the 10-pack!\nUS$ 35.55 – You save US$ 4.85!\nBestseller Rank\n#8 in\nMakeup Sponges\n#34 in\nMakeup Tools\n#60 in\nDevices & Tools\nINFORMASI LENGKAP DEPO168\nNama Situs\nDEPO168\nJenis Situs\nSitus Togel Online, Situs Slot Online, Dan Permainan Lain Nya\nMinimal Deposit\nIDR 10,000\nMinimal Withdraw\nIDR 50,000\nTransaksi Pembayaran\nTransfer Bank Lokal • E-wallet • QRIS\nRating\n9.6 / 10\nPromo & Bonus Menarik\nDetails\n100% SatisfactionCustoms Fee RefundsShopping Notes\nGAME POPULER DEPO168\n\nPilihan game populer dengan tampilan carousel bergerak.\n\nSweet Bonanza 2500\nGates of Olympus Super Scatter\nMahjong Ways\nGates of Gatot Kaca 1000\nWild Bounty Showdown\nWild Bandito\nMahjong Wins 3 – Black Scatter\nJelly Express\nCandy Rush\n\n\n\nDepo168 Pusat Hiburan Online Paling Dicari Saat Ini!\n\nPerkembangan teknologi digital telah mengubah lanskap hiburan modern secara signifikan. Di tengah tingginya permintaan akan platform rekreasi yang aman dan responsif, Depo168 muncul sebagai pusat hiburan online paling dicari saat ini. Melalui komitmen pada standar keamanan siber tinggi, antarmuka yang ramah pengguna, serta transparansi sistem, Depo168 berhasil membangun reputasi sebagai platform digital yang tepercaya dan tepercaya.\n\nMengapa Depo168 Menjadi Pusat Hiburan Online Paling Populer Saat Ini?\n\nKepopuleran Depo168 tidak lepas dari fokus utamanya dalam memberikan kenyamanan maksimal bagi para pengguna. Platform ini dirancang dengan teknologi pemrosesan data mutakhir yang memungkinkan navigasi cepat tanpa kendala teknis (lag). Selain itu, ketersediaan sertifikasi enkripsi SSL/TLS berstandar internasional memastikan seluruh kerahasiaan data pribadi dan riwayat aktivitas pengguna terlindungi dari risiko siber. Transparansi aturan main dan penyediaan fitur pendukung menjadi daya tarik utama yang membedakannya dari platform hiburan lainnya.\n\nSiapa Yang Memastikan Keadilan dan Kualitas Sistem di Depo168?\n\nSeluruh operasional Depo168 didukung oleh pengembang lunak profesional serta kemitraan resmi dengan penyedia konten game berskala global. Setiap mekanisme permainan diuji secara berkala oleh penguji independen untuk memverifikasi algoritma Random Number Generator (RNG). Hal ini menjamin bahwa setiap hasil permainan berjalan secara adil, acak, dan bebas dari manipulasi pihak mana pun, memberikan rasa tenang kepada pengguna dalam menikmati setiap sesi.\n\nDimana Pengguna Dapat Menjangkau Layanan Resmi Depo168?\n\nEkosistem Depo168 dapat diakses dengan mudah melalui domain utama maupun rute alternatif resmi yang selalu diperbarui. Dikembangkan menggunakan arsitektur HTML5 yang fleksibel, pengguna dapat menikmati seluruh fasilitas permainan dari mana saja melalui berbagai perangkat—seperti smartphone (Android & iOS), tablet, maupun PC desktop—tanpa perlu melakukan pengunduhan aplikasi yang membebani memori.\n\nApa Saja Fitur Unggulan Yang Tersedia di Depo168?\n\nSebagai destinasi hiburan terdepan, Depo168 menyediakan berbagai fasilitas utama:\n\nPilihan Hiburan Lengkap: Menyajikan beragam pilihan genre permainan digital dengan grafis definisi tinggi.\n\nAksesibilitas 24/7: Tim layanan pelanggan yang profesional siap membantu pertanyaan teknis kapan saja secara responsif.\n\nMode Simulasi: Fasilitas latihan gratis bagi pengguna untuk mempelajari mekanisme permainan sebelum berpartisipasi penuh.\n\nTransparansi Informasi: Menyajikan panduan bermain, kriteria fitur, serta riwayat transaksi secara terbuka.\n\nKapan Waktu Yang Tepat Untuk Memanfaatkan Fitur Bermain Bertanggung Jawab?\n\nPenerapan prinsip Responsible Gaming harus dilakukan sejak pertama kali pengguna mengakses platform. Depo168 menyediakan fitur pembatasan waktu dan evaluasi sesi untuk membantu pengguna menjaga keseimbangan antara aktivitas rekreasi dan kehidupan sehari-hari. Menggunakan fitur ini secara berkala sangat disarankan agar pengalaman bermain tetap menjadi sarana hiburan yang positif.\n\nBagaimana Depo168 Menjaga Konsistensi Kualitas Layanan Digitalnya?\n\nDepo168 secara rutin melakukan pembaruan infrastruktur server dan penyempurnaan antarmuka pengguna (user interface). Dengan mendengarkan masukan dari komunitas dan menerapkan standar audit internal yang ketat, platform ini terus berinovasi untuk menghadirkan lingkungan hiburan digital yang stabil, aman, dan relevan dengan perkembangan tren.\n\nKesimpulan\n\nDepo168 membuktikan dirinya sebagai pusat hiburan online terdepan dengan mengutamakan keamanan, transparansi, dan kenyamanan pengguna. Dukungan teknologi modern serta komitmen pada tata kelola platform yang adil menjadikannya pilihan utama bagi pencari hiburan digital di era saat ini.\n\n🎰\nMesin RTP Slot Gacor\n\nPantau simulasi RTP dan pola spin dari daftar slot.\n\nMODE SIMULASI SLOT\nGAME TAMPIL\n4 / 12\nRATA-RATA RTP\n96.8%\nRTP TERTINGGI\nGates of Olympus\nPEMBARUAN\n10.29.07\nSemua Provider\nPragmatic Play\nPG Soft\nHabanero\n↻ Perbarui RTP\nDaftar RTP & Pola Slot\nGO\nGates of Olympus\nPRAGMATIC PLAY\n97.3%\nSANGAT GACOR\nPOLA SPIN\nDC ON\n22x Turbo · 35x Cepat · 12x Manual\nDiperbarui 10.29.07\nCek Pola\nSP\nStarlight Princess\nPRAGMATIC PLAY\n96.6%\nSANGAT GACOR\nPOLA SPIN\nDC ON\n19x Turbo · 40x Cepat · 15x Manual\nDiperbarui 10.29.07\nCek Pola\nMW\nMahjong Ways\nPG SOFT\n96.7%\nSANGAT GACOR\nPOLA SPIN\nDC ON\n21x Turbo · 38x Cepat · 14x Manual\nDiperbarui 10.29.07\nCek Pola\nSB\nSweet Bonanza\nPRAGMATIC PLAY\n96.3%\nSANGAT GACOR\nPOLA SPIN\nDC ON\n17x Turbo · 42x Cepat · 11x Manual\nDiperbarui 10.29.07\nCek Pola\n⚠ Persentase RTP dan pola spin di dashboard ini merupakan simulasi visual, bukan data resmi server provider. Daftar berganti otomatis setiap 15 detik.\nSimilar items\nYesStyle Mystery Product - K-Beauty Skin Care Lucky Deal\nUS$ 10.00\nCLIO - Kill Cover Mesh Glow Essential Cushion Puff\nUS$ 2.82\nUS$ 3.13\n272\nPuremantis - Set of 2: Marshmallow Cushion Puff\nUS$ 3.72\nUS$ 4.65\n1078\nAMORTALS - Perfect Powder Puff Set with Case\nUS$ 11.80\nUS$ 14.75\n94\nMilleFee - San-X Rilakkuma Marshmallow Fit Puff\nUS$ 4.44\nUS$ 5.56\n93\nMilleFee - San-X Rilakkuma Chairoikoguma Airy Powder Puff\nUS$ 4.44\nUS$ 5.56\n129\nFAQ DEPO168\nMengapa DEPO168 menjadi pusat hiburan online yang paling dicari saat ini?\nLayanan hiburan apa saja yang tersedia di platform DEPO168?\nBagaimana cara memastikan bahwa saya mengakses platform hiburan DEPO168 yang asli?\nApakah seluruh permainan di pusat hiburan DEPO168 terjamin adil?\nApakah platform DEPO168 dapat diakses dengan mudah melalui HP?\nUlasan Pengguna DEPO168\nPaling Relevan\n​\nSemua Ulasan\n​\nDimas – Bandung\nAgustus 2, 2026\n\nMenurut saya informasi pilihan gamenya cukup jelas dan lengkap, terutama panduan fitur responsifnya. Tidak heran kalau platform ini jadi pusat hiburan yang paling dicari. Sekarang saya lebih nyaman dan terbiasa main lewat rute akses resminya.\n\n3\nRian – Jakarta\nJuli 25, 2026\n\nSaya suka sistem keamanannya yang transparan dan penjelasannya yang sederhana. Waktu mau coba berbagai jenis hiburan digital, tampilannya cepat dan gampang dipahami, jadi nggak perlu bingung cari platform lain.\n\n2\nDjaya - Medan\nJuly 27, 2026\n\nYang paling membantu justru stabilitas akses dan layanan pelanggannya yang responsif. Tidak cuma lengkap koleksi gamenya, tapi dijelaskan juga tips bermain yang aman dan bertanggung jawab. Jadi lebih nyaman dan tidak asal main.\n\n1\nMUAT LEBIH BANYAK\nEXTRA 15% OFF & FREE SHIPPING*\nFREE GIFT WITH FIRST PURCHASE\n*Minimum purchase required\nREGISTER\nBy clicking the 'REGISTER' button, you confirm that you are aged 18 years or above and agree to be bound by our Privacy Policy and Terms of Use.\nFollow us\nDownload our app and earn 50 YS Points\nDEPO168\nSITUS DEPO168\nSLOT DEPO168\nAKSES SLOT DEPO168\nPROGRAMS\nLINK SLOT DEPO168\nFriend Rewards\nStudent Program\nPARTNERSHIPS\nYesStyle Influencers\nAffiliate Program\nSITEMAP\nCategory Sitemap\nProduct Sitemap\nABOUT US\n20 Years of YES!\nAbout YesStyle\nInvestor Relations\nWholesale\nJobs & Business Opportunities\nEnglish\nFrançais\nDeutsch\nEspañol\nItaliano\nNederlands\nPolski\nPortuguês\nРусский\nعربي\nTerms of Use Privacy Policy Cookie Preferences\nCopyright © 2006-2026 DEPO168. All rights reserved.\nHackathon 303 | https://www.depo168.net/ | 6/12/2026, 03.28.47 WIB | 2026-12-05T20:28:47.703Z\nHackathon 303 | https://www.depo168.net/ | 6/12/2026, 03.28.47 WIB | 2026-12-05T20:28:47.760Z"
+ },
+ "pay": null,
+ "alt": null,
+ "pay_url": null,
+ "alt_url": null,
+ "alt_doms": [],
+ "headers": "GET https://depo168.net/ HTTP/1.1\nHost: depo168.net\n\nHTTP/1.1 200 OK\nDate: Sat, 05 Dec 2026 20:28:41 GMT\nContent-Type: text/html\nvary: Accept-Encoding\nNel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}\nServer: cloudflare\ncf-cache-status: DYNAMIC\nCF-RAY: a655cc785a50a3ec-SIN\nalt-svc: h3=\":443\"; ma=86400",
+ "inf": {
+  "domain": "depo168.net",
+  "a": [
+   "104.21.6.161",
+   "172.67.135.4"
+  ],
+  "ns": [
+   "destiny.ns.cloudflare.com",
+   "theo.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "c23205e86801562012547f16eecb9c5b8b68ef04a6980756722b28d75df67f84",
+   "san": [
+    "*.depo168.net",
+    "depo168.net"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-09",
+   "alt_count": 2
+  },
+  "favicon": {}
+ },
+ "en": {
+  "domain": "depo168.net",
+  "status": 200,
+  "server": "cloudflare",
+  "powered": "",
+  "cf_ray": "a6555303fa86a3ec-SIN",
+  "title": "Depo168 Pusat Hiburan Online Paling Dicari Saat Ini!",
+  "desc": "Temukan alasan Depo168 menjadi pusat hiburan online paling dicari. Nikmati akses cepat, sistem keamanan canggih, dan ragam permainan digital terpercaya.",
+  "asset_hosts": [
+   "terbaik.depo168net.com",
+   "t.co",
+   "static.cloudflareinsights.com",
+   "imgstore.io",
+   "bat.bing.com",
+   "www.yesstyle.comhttps"
+  ],
+  "ga": [],
+  "gtm": [
+   "GTM-W5P9CP"
+  ],
+  "adsense": [],
+  "pixel": [],
+  "tiktok": [],
+  "judol": [
+   "slot",
+   "gacor",
+   "rtp",
+   "deposit",
+   "withdraw",
+   "wd",
+   "bonus",
+   "togel",
+   "scatter"
+  ],
+  "legal": [
+   "terms",
+   "privacy",
+   "copyright",
+   "resmi"
+  ],
+  "mirrors": [
+   "apple.com",
+   "bing.com",
+   "cloudflareinsights.com",
+   "cloudfront.net",
+   "depo168net.com",
+   "facebook.com",
+   "google.com",
+   "instagram.com",
+   "panel.id",
+   "pinterest.com",
+   "roeye.com",
+   "schema.org",
+   "tiktok.com",
+   "w3.org",
+   "yesstyle.com",
+   "youtube.com"
+  ],
+  "favicon": {
+   "url": "https://depo168.net/images/depo-favicon.png",
+   "mmh3": -49065774,
+   "sha": "c6359c4f96f33953104ae8fa",
+   "size": 140591
+  },
+  "has_linkalt": true
+ },
+ "status": 200,
+ "fetched_at": "2026-12-06T03:28:48+07:00"
+}

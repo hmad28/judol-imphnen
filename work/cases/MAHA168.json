@@ -1,0 +1,652 @@
+{
+ "brand": "MAHA168",
+ "seed": "maha168.net",
+ "members": [
+  {
+   "domain": "maha168.app",
+   "signals": {
+    "ns": {
+     "value": [
+      "ophelia.ns.cloudflare.com",
+      "tom.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "astonbet.im",
+      "bola99.app",
+      "depo168.app",
+      "depoxito.app",
+      "hokbet.bet",
+      "iconwin.bet"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "maha168.asia",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "dd2097353823-debug.github.io"
+     ],
+     "shared_with": [
+      "bola99.asia",
+      "hobi188.asia"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "maha168.bet",
+   "signals": {
+    "ns": {
+     "value": [
+      "lovisa.ns.cloudflare.com",
+      "rudy.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "aoncash.bet",
+      "aoncash.win",
+      "bandar55.app",
+      "bola99.win",
+      "depo168.bet",
+      "hokbet.win"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "maha168.biz",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "znxmhbte2.cloudcdnetw.com"
+     ],
+     "shared_with": [
+      "maha168.one",
+      "maha168.store"
+     ]
+    },
+    "ns": {
+     "value": [
+      "sydney.ns.cloudflare.com",
+      "trey.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "betberry.co",
+      "betberry.com",
+      "betberry.net",
+      "depo168.com",
+      "mabosbet.org",
+      "mabosbet.xyz"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "maha168.cc",
+   "signals": {
+    "tracker": {
+     "value": [
+      "GTM-W5P9CP"
+     ],
+     "shared_with": [
+      "depo168.net",
+      "depoxito.co",
+      "depoxito.com",
+      "maha168.live",
+      "maha168.net"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "t.co",
+      "bat.bing.com"
+     ],
+     "shared_with": [
+      "agent855.org",
+      "depo168.net",
+      "depoxito.co",
+      "depoxito.com",
+      "ezebet.co",
+      "maha168.live"
+     ]
+    },
+    "ip": {
+     "value": [
+      "104.21.47.156",
+      "172.67.148.222"
+     ],
+     "shared_with": [
+      "ezebet.top"
+     ]
+    },
+    "ns": {
+     "value": [
+      "celine.ns.cloudflare.com",
+      "yahir.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "depoxito.co",
+      "mabosway.cc"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "maha168.club",
+   "signals": {
+    "ns": {
+     "value": [
+      "greg.ns.cloudflare.com",
+      "lisa.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "oribet.today"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "maha168.co",
+   "signals": {
+    "ns": {
+     "value": [
+      "destiny.ns.cloudflare.com",
+      "theo.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "depo168.net",
+      "mabosbet.net",
+      "maha168.live",
+      "maha168.online"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "maha168.com",
+   "signals": {
+    "favicon": {
+     "value": -44886508,
+     "shared_with": [
+      "maha168.win"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "files.sitestatic.net"
+     ],
+     "shared_with": [
+      "interwin.net",
+      "interwin.org",
+      "liga855.net",
+      "nusabet.top",
+      "slotking69.com"
+     ]
+    },
+    "ns": {
+     "value": [
+      "ace.ns.cloudflare.com",
+      "jade.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "maha168.win",
+      "userslot.site"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "maha168.fun",
+   "signals": {
+    "ns": {
+     "value": [
+      "garret.ns.cloudflare.com",
+      "teresa.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "aoncash.fun",
+      "betberry.club",
+      "interwin.im",
+      "oribet.site"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "maha168.live",
+   "signals": {
+    "favicon": {
+     "value": 1022733282,
+     "shared_with": [
+      "maha168.net"
+     ]
+    },
+    "tracker": {
+     "value": [
+      "GTM-W5P9CP"
+     ],
+     "shared_with": [
+      "depo168.net",
+      "depoxito.co",
+      "depoxito.com",
+      "maha168.cc",
+      "maha168.net"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "bandarexclusive.com",
+      "slot.bandarexclusive-maha168.com",
+      "t.co",
+      "bat.bing.com",
+      "www.yesstyle.comhttps"
+     ],
+     "shared_with": [
+      "agent855.org",
+      "depo168.net",
+      "depoxito.co",
+      "depoxito.com",
+      "ezebet.co",
+      "maha168.cc"
+     ]
+    },
+    "ns": {
+     "value": [
+      "destiny.ns.cloudflare.com",
+      "theo.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "depo168.net",
+      "mabosbet.net",
+      "maha168.co",
+      "maha168.online"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "maha168.net",
+   "signals": {
+    "favicon": {
+     "value": 1022733282,
+     "shared_with": [
+      "maha168.live"
+     ]
+    },
+    "tracker": {
+     "value": [
+      "GTM-W5P9CP"
+     ],
+     "shared_with": [
+      "depo168.net",
+      "depoxito.co",
+      "depoxito.com",
+      "maha168.cc",
+      "maha168.live"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "bandarexclusive.com",
+      "slot.bandarexclusive-maha168.com",
+      "t.co",
+      "bat.bing.com",
+      "www.yesstyle.comhttps"
+     ],
+     "shared_with": [
+      "agent855.org",
+      "depo168.net",
+      "depoxito.co",
+      "depoxito.com",
+      "ezebet.co",
+      "maha168.cc"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "maha168.one",
+   "signals": {
+    "favicon": {
+     "value": 501815964,
+     "shared_with": [
+      "maha168.store"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "znxmhbte2.cloudcdnetw.com",
+      "www.maha168.download",
+      "tawk.to",
+      "www.emailmeform.com",
+      "direct.lc.chat",
+      "t.me"
+     ],
+     "shared_with": [
+      "depo168.live",
+      "depo168.store",
+      "interwin.net",
+      "interwin.org",
+      "maha168.biz",
+      "maha168.store"
+     ]
+    },
+    "ns": {
+     "value": [
+      "bayan.ns.cloudflare.com",
+      "pat.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "depo168.live"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "maha168.online",
+   "signals": {
+    "ns": {
+     "value": [
+      "destiny.ns.cloudflare.com",
+      "theo.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "depo168.net",
+      "mabosbet.net",
+      "maha168.co",
+      "maha168.live"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "maha168.org",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "www.mothercare.co.id",
+      "platform-api.sharethis.com",
+      "js.klevu.com"
+     ],
+     "shared_with": [
+      "maha168.top",
+      "nusabet.one",
+      "nusabet.vip",
+      "userslot.net"
+     ]
+    },
+    "ns": {
+     "value": [
+      "mario.ns.cloudflare.com",
+      "rose.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "maha168.store"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "maha168.pro",
+   "signals": {
+    "ns": {
+     "value": [
+      "lovisa.ns.cloudflare.com",
+      "rudy.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "aoncash.bet",
+      "aoncash.win",
+      "bandar55.app",
+      "bola99.win",
+      "depo168.bet",
+      "hokbet.win"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "maha168.store",
+   "signals": {
+    "favicon": {
+     "value": 501815964,
+     "shared_with": [
+      "maha168.one"
+     ]
+    },
+    "asset_host": {
+     "value": [
+      "znxmhbte2.cloudcdnetw.com",
+      "www.maha168.download",
+      "tawk.to"
+     ],
+     "shared_with": [
+      "maha168.biz",
+      "maha168.one"
+     ]
+    },
+    "ns": {
+     "value": [
+      "mario.ns.cloudflare.com",
+      "rose.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "maha168.org"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "maha168.top",
+   "signals": {
+    "asset_host": {
+     "value": [
+      "www.mothercare.co.id",
+      "platform-api.sharethis.com",
+      "app.link"
+     ],
+     "shared_with": [
+      "maha168.org",
+      "nusabet.one",
+      "nusabet.vip",
+      "userslot.net"
+     ]
+    },
+    "ns": {
+     "value": [
+      "henrik.ns.cloudflare.com",
+      "sonia.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "depoxito.cc",
+      "depoxito.org",
+      "mabosway.co",
+      "userslot.cc",
+      "userslot.org"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "maha168.vip",
+   "signals": {
+    "ns": {
+     "value": [
+      "irma.ns.cloudflare.com",
+      "jasper.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "depo168.vip",
+      "hobi188.vip",
+      "ibet44.vip",
+      "liga855.pro",
+      "mabosbet.vip",
+      "oribet.fun"
+     ]
+    }
+   }
+  },
+  {
+   "domain": "maha168.win",
+   "signals": {
+    "favicon": {
+     "value": -44886508,
+     "shared_with": [
+      "maha168.com"
+     ]
+    },
+    "ns": {
+     "value": [
+      "ace.ns.cloudflare.com",
+      "jade.ns.cloudflare.com"
+     ],
+     "shared_with": [
+      "maha168.com",
+      "userslot.site"
+     ]
+    }
+   }
+  }
+ ],
+ "home": {
+  "url": "https://maha168.net/",
+  "status": 200,
+  "path": "work/shots/maha168.net_home.png",
+  "text": "\\\nLogin\nDaftar\nMAHA168\nSLOT MAHA168\nSITUS MAHA168\nAKSES SLOT MAHA168\nLINK SLOT MAHA168\nPORTAL SLOT ONLINE\nFree Express Shipping with any US$ 59 purchase\nNew Bundle Drop: Snag more, save more\n🔥\nDownload YS App & Get 50 YS Points\nHome\nBeauty\nDevices & Tools\nMakeup Tools\nMakeup Sponges\nMilleFee\nMOST POPULAR\nView Gallery\nVideo\n1\nMAHA168 # Platform Tempat Bermain Game Online Live Setiap Hari\n 133\nUS$ 5.55\nUS$ 5.0520% OFF3d 19:53:07\n1 set\nIn-Stock\nLogin Disini\nSAVE\nEnjoy EXTRA 15% OFF your first order (See details)\nIndonesia\nFree Express Shipping with any US$ 59 purchase ( 3 - 5 business days )\nReturns and Exchanges\nSave with the 5-pack!\nUS$ 19.19 – You save US$ 1.01!\nSave with the 10-pack!\nUS$ 35.55 – You save US$ 4.85!\nBestseller Rank\n#8 in\nMakeup Sponges\n#34 in\nMakeup Tools\n#60 in\nDevices & Tools\nINFORMASI LENGKAP MAHA168\nNama Situs\nMAHA168\nJenis Situs\nSitus Togel Online, Situs Slot Online, Dan Permainan Lain Nya\nMinimal Deposit\nIDR 10,000\nMinimal Withdraw\nIDR 50,000\nTransaksi Pembayaran\nTransfer Bank Lokal • E-wallet • QRIS\nRating\n9.6 / 10\nPromo & Bonus Menarik\nDetails\n100% SatisfactionCustoms Fee RefundsShopping Notes\nGAME POPULER MAHA168\n\nPilihan game populer dengan tampilan carousel bergerak.\n\nSweet Bonanza 2500\nGates of Olympus Super Scatter\nMahjong Ways\nGates of Gatot Kaca 1000\nWild Bounty Showdown\nWild Bandito\nMahjong Wins 3 – Black Scatter\nJelly Express\nCandy Rush\n🎰\nSistem Pemrosesan Sinyal & Render Vektor MAHA168\n\nPantau analisis sinyal terisolasi dan modul akselerasi transmisi data secara real-time.\n\nMODE AKSELERASI VISTOR\nMODUL AKTIF\n4 / 12\nEFISIENSI SINYAL\n96.8%\nRESPON TERCEPAT\nGates of Olympus\nSINKRONISASI\n03.27.13\nSemua Saluran\nPragmatic Play\nPG Soft\nHabanero\n↻ Perbarui Sinyal\nMatriks Transmisi & Indikator Sinyal Vektor\nGO\nGates of Olympus\nPRAGMATIC PLAY\n97.9%\nSANGAT GACOR\nPOLA SPIN\nDC ON\n22x Turbo · 35x Cepat · 12x Manual\nDiperbarui 03.27.13\nCek Pola\nSP\nStarlight Princess\nPRAGMATIC PLAY\n96.5%\nSANGAT GACOR\nPOLA SPIN\nDC ON\n19x Turbo · 40x Cepat · 15x Manual\nDiperbarui 03.27.13\nCek Pola\nMW\nMahjong Ways\nPG SOFT\n97.7%\nSANGAT GACOR\nPOLA SPIN\nDC ON\n21x Turbo · 38x Cepat · 14x Manual\nDiperbarui 03.27.13\nCek Pola\nSB\nSweet Bonanza\nPRAGMATIC PLAY\n95.6%\nSANGAT GACOR\nPOLA SPIN\nDC ON\n17x Turbo · 42x Cepat · 11x Manual\nDiperbarui 03.27.13\nCek Pola\n⚠ Informasi efisiensi sinyal dan modul akselerasi merupakan simulasi visual pengolahan data vektor terisolasi. Matriks diperbarui otomatis setiap 15 detik.\nSimilar items\nYesStyle Mystery Product - K-Beauty Skin Care Lucky Deal\nUS$ 10.00\nCLIO - Kill Cover Mesh Glow Essential Cushion Puff\nUS$ 2.82\nUS$ 3.13\n272\nPuremantis - Set of 2: Marshmallow Cushion Puff\nUS$ 3.72\nUS$ 4.65\n1078\nAMORTALS - Perfect Powder Puff Set with Case\nUS$ 11.80\nUS$ 14.75\n94\nMilleFee - San-X Rilakkuma Marshmallow Fit Puff\nUS$ 4.44\nUS$ 5.56\n93\nMilleFee - San-X Rilakkuma Chairoikoguma Airy Powder Puff\nUS$ 4.44\nUS$ 5.56\n129\nFAQ MAHA168\nApa itu MAHA168?\nApa yang dimaksud dengan game online live setiap hari?\nBagaimana cara mengakses informasi resmi MAHA168?\nApakah MAHA168 dapat dibuka melalui ponsel?\nApa yang perlu diperhatikan sebelum memilih permainan online?\nBagaimana menggunakan platform permainan online secara bijak?\nUlasan Pengguna MAHA168\nPaling Relevan\n​\nSemua Ulasan\n​\n4.9\n\n4 reviews\n\n100% pengguna puas\n5\n\n2\n\n4\n\n2\n\n3\n\n0\n\n2\n\n0\n\n1\n\n0\n\nMardi – Jakarta\n\nYang saya suka tampilannya cukup simpel. Cari game tidak ribet dan pindah dari satu permainan ke permainan lain juga cepat. Biasanya saya coba beberapa game dulu baru lanjut yang paling nyaman.\n\n3\nSugianto – Surabaya\n\nSaya lebih lihat kenyamanan platform daripada cuma cari game yang katanya gacor. Sejauh saya pakai, navigasinya mudah dipahami dan pilihan gamenya cukup banyak.\n\n3\nKevin – Bandung\n\nEnak dipakai lewat HP karena halaman tidak terasa terlalu ramai. Saya biasanya pilih permainan berdasarkan volatilitas dan fitur bonusnya, jadi tidak asal ikut rekomendasi orang.\n\n2\nDimas – Medan\n\nPilihan game lumayan lengkap. Menurut saya yang penting tetap punya batas sendiri waktu bermain karena hasil setiap game tidak selalu sama walaupun sedang ramai dimainkan.\n\n1\nMUAT LEBIH BANYAK\nEXTRA 15% OFF & FREE SHIPPING*\nFREE GIFT WITH FIRST PURCHASE\n*Minimum purchase required\nREGISTER\nBy clicking the 'REGISTER' button, you confirm that you are aged 18 years or above and agree to be bound by our Privacy Policy and Terms of Use.\nFollow us\nDownload our app and earn 50 YS Points\nMAHA168\nSITUS MAHA168\nSLOT MAHA168\nAKSES SLOT MAHA168\nPROGRAMS\nLINK SLOT MAHA168\nFriend Rewards\nStudent Program\nPARTNERSHIPS\nYesStyle Influencers\nAffiliate Program\nSITEMAP\nCategory Sitemap\nProduct Sitemap\nABOUT US\n20 Years of YES!\nAbout YesStyle\nInvestor Relations\nWholesale\nJobs & Business Opportunities\nEnglish\nFrançais\nDeutsch\nEspañol\nItaliano\nNederlands\nPolski\nPortuguês\nРусский\nعربي\nTerms of Use Privacy Policy Cookie Preferences\nCopyright © 2026 MAHA168. All rights reserved.\nHackathon 303 | https://bandarexclusive.com/ | 6/12/2026, 03.27.18 WIB | 2026-12-05T20:27:18.008Z\nHackathon 303 | https://bandarexclusive.com/ | 6/12/2026, 03.27.18 WIB | 2026-12-05T20:27:18.031Z"
+ },
+ "pay": null,
+ "alt": {
+  "url": "https://maha168.net/alternatif",
+  "status": 200,
+  "path": "work/shots/maha168.net_alt.png",
+  "text": "\\\nLogin\nDaftar\nMAHA168\nSLOT MAHA168\nSITUS MAHA168\nAKSES SLOT MAHA168\nLINK SLOT MAHA168\nPORTAL SLOT ONLINE\nFree Express Shipping with any US$ 59 purchase\nNew Bundle Drop: Snag more, save more\n🔥\nDownload YS App & Get 50 YS Points\nHome\nBeauty\nDevices & Tools\nMakeup Tools\nMakeup Sponges\nMilleFee\nMOST POPULAR\nView Gallery\nVideo\n1\nMAHA168 # Platform Tempat Bermain Game Online Live Setiap Hari\n 133\nUS$ 5.55\nUS$ 5.0520% OFF3d 19:53:07\n1 set\nIn-Stock\nLogin Disini\nSAVE\nEnjoy EXTRA 15% OFF your first order (See details)\nIndonesia\nFree Express Shipping with any US$ 59 purchase ( 3 - 5 business days )\nReturns and Exchanges\nSave with the 5-pack!\nUS$ 19.19 – You save US$ 1.01!\nSave with the 10-pack!\nUS$ 35.55 – You save US$ 4.85!\nBestseller Rank\n#8 in\nMakeup Sponges\n#34 in\nMakeup Tools\n#60 in\nDevices & Tools\nINFORMASI LENGKAP MAHA168\nNama Situs\nMAHA168\nJenis Situs\nSitus Togel Online, Situs Slot Online, Dan Permainan Lain Nya\nMinimal Deposit\nIDR 10,000\nMinimal Withdraw\nIDR 50,000\nTransaksi Pembayaran\nTransfer Bank Lokal • E-wallet • QRIS\nRating\n9.6 / 10\nPromo & Bonus Menarik\nDetails\n100% SatisfactionCustoms Fee RefundsShopping Notes\nGAME POPULER MAHA168\n\nPilihan game populer dengan tampilan carousel bergerak.\n\nSweet Bonanza 2500\nGates of Olympus Super Scatter\nMahjong Ways\nGates of Gatot Kaca 1000\nWild Bounty Showdown\nWild Bandito\nMahjong Wins 3 – Black Scatter\nJelly Express\nCandy Rush\n🎰\nSistem Pemrosesan Sinyal & Render Vektor MAHA168\n\nPantau analisis sinyal terisolasi dan modul akselerasi transmisi data secara real-time.\n\nMODE AKSELERASI VISTOR\nMODUL AKTIF\n4 / 12\nEFISIENSI SINYAL\n96.8%\nRESPON TERCEPAT\nGates of Olympus\nSINKRONISASI\n03.27.19\nSemua Saluran\nPragmatic Play\nPG Soft\nHabanero\n↻ Perbarui Sinyal\nMatriks Transmisi & Indikator Sinyal Vektor\nGO\nGates of Olympus\nPRAGMATIC PLAY\n98.3%\nSANGAT GACOR\nPOLA SPIN\nDC ON\n22x Turbo · 35x Cepat · 12x Manual\nDiperbarui 03.27.19\nCek Pola\nSP\nStarlight Princess\nPRAGMATIC PLAY\n96.6%\nSANGAT GACOR\nPOLA SPIN\nDC ON\n19x Turbo · 40x Cepat · 15x Manual\nDiperbarui 03.27.19\nCek Pola\nMW\nMahjong Ways\nPG SOFT\n96.7%\nSANGAT GACOR\nPOLA SPIN\nDC ON\n21x Turbo · 38x Cepat · 14x Manual\nDiperbarui 03.27.19\nCek Pola\nSB\nSweet Bonanza\nPRAGMATIC PLAY\n95.5%\nSANGAT GACOR\nPOLA SPIN\nDC ON\n17x Turbo · 42x Cepat · 11x Manual\nDiperbarui 03.27.19\nCek Pola\n⚠ Informasi efisiensi sinyal dan modul akselerasi merupakan simulasi visual pengolahan data vektor terisolasi. Matriks diperbarui otomatis setiap 15 detik.\nSimilar items\nYesStyle Mystery Product - K-Beauty Skin Care Lucky Deal\nUS$ 10.00\nCLIO - Kill Cover Mesh Glow Essential Cushion Puff\nUS$ 2.82\nUS$ 3.13\n272\nPuremantis - Set of 2: Marshmallow Cushion Puff\nUS$ 3.72\nUS$ 4.65\n1078\nAMORTALS - Perfect Powder Puff Set with Case\nUS$ 11.80\nUS$ 14.75\n94\nMilleFee - San-X Rilakkuma Marshmallow Fit Puff\nUS$ 4.44\nUS$ 5.56\n93\nMilleFee - San-X Rilakkuma Chairoikoguma Airy Powder Puff\nUS$ 4.44\nUS$ 5.56\n129\nFAQ MAHA168\nApa itu MAHA168?\nApa yang dimaksud dengan game online live setiap hari?\nBagaimana cara mengakses informasi resmi MAHA168?\nApakah MAHA168 dapat dibuka melalui ponsel?\nApa yang perlu diperhatikan sebelum memilih permainan online?\nBagaimana menggunakan platform permainan online secara bijak?\nUlasan Pengguna MAHA168\nPaling Relevan\n​\nSemua Ulasan\n​\n4.9\n\n4 reviews\n\n100% pengguna puas\n5\n\n2\n\n4\n\n2\n\n3\n\n0\n\n2\n\n0\n\n1\n\n0\n\nMardi – Jakarta\n\nYang saya suka tampilannya cukup simpel. Cari game tidak ribet dan pindah dari satu permainan ke permainan lain juga cepat. Biasanya saya coba beberapa game dulu baru lanjut yang paling nyaman.\n\n3\nSugianto – Surabaya\n\nSaya lebih lihat kenyamanan platform daripada cuma cari game yang katanya gacor. Sejauh saya pakai, navigasinya mudah dipahami dan pilihan gamenya cukup banyak.\n\n3\nKevin – Bandung\n\nEnak dipakai lewat HP karena halaman tidak terasa terlalu ramai. Saya biasanya pilih permainan berdasarkan volatilitas dan fitur bonusnya, jadi tidak asal ikut rekomendasi orang.\n\n2\nDimas – Medan\n\nPilihan game lumayan lengkap. Menurut saya yang penting tetap punya batas sendiri waktu bermain karena hasil setiap game tidak selalu sama walaupun sedang ramai dimainkan.\n\n1\nMUAT LEBIH BANYAK\nEXTRA 15% OFF & FREE SHIPPING*\nFREE GIFT WITH FIRST PURCHASE\n*Minimum purchase required\nREGISTER\nBy clicking the 'REGISTER' button, you confirm that you are aged 18 years or above and agree to be bound by our Privacy Policy and Terms of Use.\nFollow us\nDownload our app and earn 50 YS Points\nMAHA168\nSITUS MAHA168\nSLOT MAHA168\nAKSES SLOT MAHA168\nPROGRAMS\nLINK SLOT MAHA168\nFriend Rewards\nStudent Program\nPARTNERSHIPS\nYesStyle Influencers\nAffiliate Program\nSITEMAP\nCategory Sitemap\nProduct Sitemap\nABOUT US\n20 Years of YES!\nAbout YesStyle\nInvestor Relations\nWholesale\nJobs & Business Opportunities\nEnglish\nFrançais\nDeutsch\nEspañol\nItaliano\nNederlands\nPolski\nPortuguês\nРусский\nعربي\nTerms of Use Privacy Policy Cookie Preferences\nCopyright © 2026 MAHA168. All rights reserved.\nHackathon 303 | https://bandarexclusive.com/ | 6/12/2026, 03.27.23 WIB | 2026-12-05T20:27:23.201Z\nHackathon 303 | https://bandarexclusive.com/ | 6/12/2026, 03.27.23 WIB | 2026-12-05T20:27:23.204Z"
+ },
+ "pay_url": null,
+ "alt_url": "https://maha168.net/alternatif",
+ "alt_doms": [
+  "apple.com",
+  "bandarexclusive-maha168.com",
+  "bandarexclusive.com",
+  "bing.com",
+  "cloudfront.net",
+  "dropbox.com",
+  "khosrosadeghy.com",
+  "obj.id",
+  "page.id",
+  "panel.id",
+  "pinterest.com",
+  "roeye.com",
+  "schema.org",
+  "tiktok.com",
+  "window.top",
+  "yesstyle.com",
+  "youtube.com"
+ ],
+ "headers": "GET https://maha168.net/ HTTP/1.1\nHost: maha168.net\n\nHTTP/1.1 200 OK\nDate: Sat, 05 Dec 2026 20:27:11 GMT\nContent-Type: text/html\nServer: cloudflare\nNel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}\ncf-cache-status: DYNAMIC\nCF-RAY: a655ca45fdc9a3ec-SIN\nalt-svc: h3=\":443\"; ma=86400",
+ "inf": {
+  "domain": "maha168.net",
+  "a": [
+   "104.21.6.166",
+   "172.67.135.9"
+  ],
+  "ns": [
+   "mariah.ns.cloudflare.com",
+   "osmar.ns.cloudflare.com"
+  ],
+  "cert": {
+   "sha256": "bacfdcadd66313b4b4905402e949a739a092d6ba4df30d55e6ffdf30e892c3f7",
+   "san": [
+    "*.maha168.net",
+    "maha168.net"
+   ],
+   "issuer": {
+    "organizationName": "Google Trust Services",
+    "commonName": "WE1"
+   },
+   "not_after": "2027-02-03",
+   "alt_count": 2
+  },
+  "favicon": {
+   "url": "https://maha168.net/favicon.ico",
+   "sha256": "f4cc73bb726e5ebd9737e61d2936ae64",
+   "bytes": 1538968,
+   "mmh3": 2127495215
+  }
+ },
+ "en": {
+  "domain": "maha168.net",
+  "status": 200,
+  "server": "cloudflare",
+  "powered": "",
+  "cf_ray": "a6555407ae62a3ec-SIN",
+  "title": "MAHA168 # Platform Tempat Bermain Game Online Live Setiap Hari",
+  "desc": "MAHA168 menghadirkan akses permainan slot online dengan pilihan game yang beragam, tampilan yang ringan, serta navigasi yang mudah digunakan. Berdasarkan pengalaman saat menjelajahi platform, proses membuka permainan terasa cukup praktis da",
+  "asset_hosts": [
+   "bandarexclusive.com",
+   "slot.bandarexclusive-maha168.com",
+   "t.co",
+   "bat.bing.com",
+   "cdnjs.cloudflare.com",
+   "www.yesstyle.comhttps"
+  ],
+  "ga": [],
+  "gtm": [
+   "GTM-W5P9CP"
+  ],
+  "adsense": [],
+  "pixel": [],
+  "tiktok": [],
+  "judol": [
+   "slot",
+   "gacor",
+   "rtp",
+   "deposit",
+   "withdraw",
+   "wd",
+   "bonus",
+   "togel",
+   "scatter"
+  ],
+  "legal": [
+   "ketentuan",
+   "terms",
+   "privacy",
+   "copyright",
+   "resmi"
+  ],
+  "mirrors": [
+   "apple.com",
+   "bandarexclusive-maha168.com",
+   "bing.com",
+   "cloudflare.com",
+   "cloudfront.net",
+   "dropbox.com",
+   "facebook.com",
+   "google.com",
+   "instagram.com",
+   "khosrosadeghy.com",
+   "obj.id",
+   "page.id",
+   "panel.id",
+   "pinterest.com",
+   "roeye.com",
+   "schema.org",
+   "tiktok.com",
+   "w3.org",
+   "whatsapp.com",
+   "window.top",
+   "yesstyle.com",
+   "youtube.com"
+  ],
+  "favicon": {
+   "url": "https://bandarexclusive.com/assets/maha168-favicon.ico",
+   "mmh3": 1022733282,
+   "sha": "9dbd500be72671fd2566692a",
+   "size": 15406
+  },
+  "has_linkalt": true
+ },
+ "status": 200,
+ "fetched_at": "2026-12-06T03:27:23+07:00"
+}
