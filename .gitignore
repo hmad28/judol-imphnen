@@ -28,3 +28,6 @@ work/*.log
 Thumbs.db
 .idea/
 .vscode/
+
+# Local search cache
+work/skill_hits.json
