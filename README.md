@@ -39,7 +39,8 @@ Dossier final menyoroti:
 judol-imphnen/
 ├─ README.md
 ├─ docs/
-│  └─ redteam-hunting-playbook.md   # playbook lengkap: seed → cluster → evidence → report
+│  ├─ redteam-hunting-playbook.md   # playbook lengkap: seed → cluster → evidence → report
+│  └─ skills-security-catalog.md    # katalog skill red team / pentest / bug bounty / OSINT
 ├─ submit/
 │  ├─ INDEX.txt                     # urutan upload + poin
 │  ├─ <BRAND>_claims.json           # 21 claims.json
